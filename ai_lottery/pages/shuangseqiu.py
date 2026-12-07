@@ -119,15 +119,15 @@ def _donut_chart(labels, values, colors, div_id, hover_template):
         )
     )
     fig.update_layout(
-        height=320,
-        margin=dict(l=20, r=20, t=18, b=52),
+        height=340,
+        margin=dict(l=20, r=20, t=18, b=84),
         paper_bgcolor="rgba(0,0,0,0)",
         font=dict(
             family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif",
             size=12,
             color="#475569",
         ),
-        legend=dict(orientation="h", yanchor="bottom", y=-0.16, x=0.5, xanchor="center"),
+        legend=dict(orientation="h", yanchor="top", y=-0.03, x=0.5, xanchor="center"),
     )
     return fig_to_html(fig, div_id)
 
