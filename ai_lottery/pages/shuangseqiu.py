@@ -2,17 +2,17 @@
 
 import json
 from collections import Counter
-from pathlib import Path
 from statistics import mean
 
 import plotly.graph_objects as go
 from flask import Blueprint, render_template
 
+from data_source import DATA_FILE
+
 from .plotly_utils import apply_theme, fig_to_html
 
 bp = Blueprint("shuangseqiu", __name__)
 
-DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "shuangseqiu.json"
 RECENT_COUNT = 5
 
 

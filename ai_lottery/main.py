@@ -5,6 +5,7 @@ import webbrowser
 
 from flask import Flask, redirect, url_for
 
+from data_source import refresh_latest
 from pages import daletou, shuangseqiu, zuqiu
 from pages.plotly_utils import ensure_plotly_js
 
@@ -36,6 +37,7 @@ def format_money(value):
 
 
 if __name__ == "__main__":
+    refresh_latest()
     url = "http://127.0.0.1:8000"
     threading.Timer(1.2, lambda: webbrowser.open(url)).start()
     print(f"彩票分析软件已启动：{url}")
