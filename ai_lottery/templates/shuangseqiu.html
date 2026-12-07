@@ -99,7 +99,7 @@
     <span class="hint">上期预测对照第 {{ prediction.latest_issue }} 期开奖 · {{ prediction.strategies|length }} 种策略</span>
   </div>
   <p class="disclaimer">
-    彩票开奖为独立随机事件，号码由历史统计规则生成，仅供娱乐参考。上期中奖金额 = 上期预测号码对照第 {{ prediction.latest_issue }} 期开奖结果的奖金；累计中奖金额 = 最近 {{ prediction.backtest_periods }} 期按同一策略逐期模拟选号、兑奖后，将历次上期奖金累加（回测模拟，非真实历史预测记录），未扣除购彩成本。
+    彩票开奖为独立随机事件，号码由历史统计规则生成，仅供娱乐参考。上期中奖金额 = 上期预测号码对照第 {{ prediction.latest_issue }} 期开奖结果的奖金；累计中奖金额 = 程序首次运行后，每期上期预测号码兑奖结果的累加（当前已累计 {{ prediction.tracked_periods }} 期，不回填运行前的历史期次），未扣除购彩成本。
   </p>
 
   <div class="strategy-grid">
@@ -128,7 +128,7 @@
       </div>
       <div class="prize-line">
         <span>上期中奖金额 <b>{{ s.current_prize|money }} 元</b><small>命中 {{ s.current_red_hits }} 红 {{ s.current_blue_hit }} 蓝</small></span>
-        <span>累计中奖金额 <b>{{ s.cumulative_prize|money }} 元</b><small>近 {{ prediction.backtest_periods }} 期回测</small></span>
+        <span>累计中奖金额 <b>{{ s.cumulative_prize|money }} 元</b><small>已累计 {{ prediction.tracked_periods }} 期</small></span>
       </div>
       <div class="strategy-meta">
         <span>和值 <b>{{ s.sum }}</b></span>
@@ -150,7 +150,7 @@
     </p>
     <div class="combined-prizes">
       <span>上期中奖金额 <b>{{ prediction.combined_current_prize|money }} 元</b><small>上期 5 注合计</small></span>
-      <span>累计中奖金额 <b>{{ prediction.combined_cumulative_prize|money }} 元</b><small>近 {{ prediction.backtest_periods }} 期回测 · 每期 5 注合计</small></span>
+      <span>累计中奖金额 <b>{{ prediction.combined_cumulative_prize|money }} 元</b><small>已累计 {{ prediction.tracked_periods }} 期 · 每期 5 注合计</small></span>
     </div>
 
     <div class="combined-set-label">上期综合推荐（对照第 {{ prediction.latest_issue }} 期开奖）</div>
