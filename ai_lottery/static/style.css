@@ -507,6 +507,76 @@ th.num, td.num {
   line-height: 1.6;
 }
 
+.number-line {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.number-label {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.number-label.current {
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.prize-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: var(--muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.prize-line b {
+  color: #b91c1c;
+  font-weight: 650;
+}
+
+.prize-line small {
+  margin-left: 4px;
+  color: var(--muted);
+}
+
+.combined-prizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff1f2;
+  color: #9f1239;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.combined-prizes b {
+  font-weight: 700;
+}
+
+.combined-prizes small {
+  margin-left: 6px;
+  color: #be7c8a;
+  font-size: 10.5px;
+}
+
+.combined-set-label {
+  margin: 16px 0 2px;
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+}
+
 .balls.preset { gap: 6px; }
 
 .balls.preset .ball {

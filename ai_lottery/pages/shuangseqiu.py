@@ -10,7 +10,7 @@ from flask import Blueprint, render_template
 from data_source import DATA_FILE
 
 from .plotly_utils import apply_theme, fig_to_html
-from .prediction import build_predictions
+from .prediction import build_prediction_view
 
 bp = Blueprint("shuangseqiu", __name__)
 
@@ -214,5 +214,5 @@ def page():
         zone_chart=_zone_chart(draws),
         odd_even_chart=_odd_even_chart(draws),
         big_small_chart=_big_small_chart(draws),
-        prediction=build_predictions(draws),
+        prediction=build_prediction_view(draws),
     )

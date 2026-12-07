@@ -26,6 +26,7 @@ def _to_int(value):
 def _normalize(record):
     prize_grades = {p.get("type"): p for p in record.get("prizegrades", [])}
     first_prize = prize_grades.get(1, {})
+    second_prize = prize_grades.get(2, {})
     return {
         "issue": record["code"].strip(),
         "date": record["date"].split("(")[0],
@@ -35,6 +36,7 @@ def _normalize(record):
         "pool": _to_int(record.get("poolmoney")),
         "first_prize_count": _to_int(first_prize.get("typenum")),
         "first_prize_amount": _to_int(first_prize.get("typemoney")),
+        "second_prize_amount": _to_int(second_prize.get("typemoney")),
     }
 
 
@@ -108,6 +110,7 @@ def refresh_latest():
         and cached.get("draws")
         and len(cached["draws"]) >= len(draws)
         and cached["draws"][0]["issue"] == draws[0]["issue"]
+        and all("second_prize_amount" in d for d in cached["draws"])
     ):
         print(f"[data] 本地数据已是最新（最新 {draws[0]['issue']} 期）")
         return False

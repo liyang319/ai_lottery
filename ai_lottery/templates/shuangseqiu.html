@@ -96,9 +96,11 @@
 <section class="panel strategy-panel">
   <div class="panel-head">
     <h2>选号策略与预测</h2>
-    <span class="hint">基于最近 {{ prediction.issue }} 期数据 · {{ prediction.strategies|length }} 种策略</span>
+    <span class="hint">上期预测对照第 {{ prediction.latest_issue }} 期开奖 · {{ prediction.strategies|length }} 种策略</span>
   </div>
-  <p class="disclaimer">彩票开奖为独立随机事件，以下号码由历史统计规则生成，仅供娱乐参考，不代表中奖概率提升。</p>
+  <p class="disclaimer">
+    彩票开奖为独立随机事件，号码由历史统计规则生成，仅供娱乐参考。上期中奖金额 = 上期预测号码对照第 {{ prediction.latest_issue }} 期开奖结果的奖金；累计中奖金额 = 最近 {{ prediction.backtest_periods }} 期按同一策略逐期模拟选号、兑奖后，将历次上期奖金累加（回测模拟，非真实历史预测记录），未扣除购彩成本。
+  </p>
 
   <div class="strategy-grid">
     {% for s in prediction.strategies %}
@@ -108,10 +110,25 @@
         <span class="strategy-tag {{ s.tag_class }}">{{ s.category }}</span>
       </div>
       <p class="strategy-desc">{{ s.description }}</p>
-      <div class="balls preset">
-        {% for n in s.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
-        <span class="ball-sep"></span>
-        <span class="ball blue">{{ "%02d"|format(s.blue) }}</span>
+      <div class="number-line">
+        <span class="number-label">上期预测</span>
+        <div class="balls preset">
+          {% for n in s.previous_red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+          <span class="ball-sep"></span>
+          <span class="ball blue">{{ "%02d"|format(s.previous_blue) }}</span>
+        </div>
+      </div>
+      <div class="number-line">
+        <span class="number-label current">本期预测</span>
+        <div class="balls preset">
+          {% for n in s.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+          <span class="ball-sep"></span>
+          <span class="ball blue">{{ "%02d"|format(s.blue) }}</span>
+        </div>
+      </div>
+      <div class="prize-line">
+        <span>上期中奖金额 <b>{{ s.current_prize|money }} 元</b><small>命中 {{ s.current_red_hits }} 红 {{ s.current_blue_hit }} 蓝</small></span>
+        <span>累计中奖金额 <b>{{ s.cumulative_prize|money }} 元</b><small>近 {{ prediction.backtest_periods }} 期回测</small></span>
       </div>
       <div class="strategy-meta">
         <span>和值 <b>{{ s.sum }}</b></span>
@@ -131,6 +148,27 @@
     <p class="strategy-desc">
       按近 100 期热度与遗漏期数加权评分选号，再经和值、奇偶、大小、三区、跨度、连号、重号过滤，输出 {{ prediction.combined|length }} 注候选。
     </p>
+    <div class="combined-prizes">
+      <span>上期中奖金额 <b>{{ prediction.combined_current_prize|money }} 元</b><small>上期 5 注合计</small></span>
+      <span>累计中奖金额 <b>{{ prediction.combined_cumulative_prize|money }} 元</b><small>近 {{ prediction.backtest_periods }} 期回测 · 每期 5 注合计</small></span>
+    </div>
+
+    <div class="combined-set-label">上期综合推荐（对照第 {{ prediction.latest_issue }} 期开奖）</div>
+    <div class="combined-list">
+      {% for p in prediction.combined %}
+      <div class="combined-row">
+        <span class="combined-index">{{ loop.index }}</span>
+        <div class="balls preset">
+          {% for n in p.previous_red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+          <span class="ball-sep"></span>
+          <span class="ball blue">{{ "%02d"|format(p.previous_blue) }}</span>
+        </div>
+        <div class="combined-meta">上期奖金 {{ p.current_prize|money }} 元</div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="combined-set-label">本期综合推荐（待开奖）</div>
     <div class="combined-list">
       {% for p in prediction.combined %}
       <div class="combined-row">

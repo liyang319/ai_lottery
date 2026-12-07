@@ -1,6 +1,6 @@
 {
   "lottery": "双色球",
-  "note": "数据来源：中国福利彩票官方开奖结果（最近 300 期，抓取于 2026-12-07）。",
+  "note": "数据来源：中国福利彩票官方开奖结果（最近 300 期，更新于 2026-12-07 17:17）。",
   "draws": [
     {
       "issue": "2026140",
@@ -17,7 +17,8 @@
       "sales": 433581256,
       "pool": 1202681238,
       "first_prize_count": 7,
-      "first_prize_amount": 8279442
+      "first_prize_amount": 8279442,
+      "second_prize_amount": 177130
     },
     {
       "issue": "2026139",
@@ -34,7 +35,8 @@
       "sales": 416088038,
       "pool": 1174551972,
       "first_prize_count": 15,
-      "first_prize_amount": 6003455
+      "first_prize_amount": 6003455,
+      "second_prize_amount": 52118
     },
     {
       "issue": "2026138",
@@ -51,7 +53,8 @@
       "sales": 415603464,
       "pool": 1208159416,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 324314
     },
     {
       "issue": "2026137",
@@ -68,7 +71,8 @@
       "sales": 450203166,
       "pool": 1162269780,
       "first_prize_count": 12,
-      "first_prize_amount": 6755991
+      "first_prize_amount": 6755991,
+      "second_prize_amount": 71381
     },
     {
       "issue": "2026136",
@@ -85,7 +89,8 @@
       "sales": 417083012,
       "pool": 1164322060,
       "first_prize_count": 7,
-      "first_prize_amount": 7654058
+      "first_prize_amount": 7654058,
+      "second_prize_amount": 168282
     },
     {
       "issue": "2026135",
@@ -102,7 +107,8 @@
       "sales": 409302648,
       "pool": 1148231435,
       "first_prize_count": 13,
-      "first_prize_amount": 6629354
+      "first_prize_amount": 6629354,
+      "second_prize_amount": 140835
     },
     {
       "issue": "2026134",
@@ -119,7 +125,8 @@
       "sales": 435713586,
       "pool": 1154982023,
       "first_prize_count": 13,
-      "first_prize_amount": 6115183
+      "first_prize_amount": 6115183,
+      "second_prize_amount": 102382
     },
     {
       "issue": "2026133",
@@ -136,7 +143,8 @@
       "sales": 404226736,
       "pool": 1180114197,
       "first_prize_count": 17,
-      "first_prize_amount": 5882352
+      "first_prize_amount": 5882352,
+      "second_prize_amount": 152892
     },
     {
       "issue": "2026132",
@@ -153,7 +161,8 @@
       "sales": 402998740,
       "pool": 1215899380,
       "first_prize_count": 11,
-      "first_prize_amount": 6848394
+      "first_prize_amount": 6848394,
+      "second_prize_amount": 132372
     },
     {
       "issue": "2026131",
@@ -170,7 +179,8 @@
       "sales": 438881432,
       "pool": 1214985444,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 335881
     },
     {
       "issue": "2026130",
@@ -187,7 +197,8 @@
       "sales": 415319170,
       "pool": 1157243790,
       "first_prize_count": 9,
-      "first_prize_amount": 7754218
+      "first_prize_amount": 7754218,
+      "second_prize_amount": 193655
     },
     {
       "issue": "2026129",
@@ -204,7 +215,8 @@
       "sales": 409899552,
       "pool": 1134076885,
       "first_prize_count": 47,
-      "first_prize_amount": 2127659
+      "first_prize_amount": 2127659,
+      "second_prize_amount": 65451
     },
     {
       "issue": "2026128",
@@ -221,7 +233,8 @@
       "sales": 442016354,
       "pool": 1174385127,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 175266
     },
     {
       "issue": "2026127",
@@ -238,7 +251,8 @@
       "sales": 346422846,
       "pool": 1129731594,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 360377
     },
     {
       "issue": "2026126",
@@ -255,7 +269,8 @@
       "sales": 342910496,
       "pool": 1074322050,
       "first_prize_count": 5,
-      "first_prize_amount": 9014860
+      "first_prize_amount": 9014860,
+      "second_prize_amount": 157816
     },
     {
       "issue": "2026125",
@@ -272,7 +287,8 @@
       "sales": 374042920,
       "pool": 1044117721,
       "first_prize_count": 16,
-      "first_prize_amount": 6100438
+      "first_prize_amount": 6100438,
+      "second_prize_amount": 117693
     },
     {
       "issue": "2026124",
@@ -289,7 +305,8 @@
       "sales": 346568144,
       "pool": 1075698427,
       "first_prize_count": 8,
-      "first_prize_amount": 6656899
+      "first_prize_amount": 6656899,
+      "second_prize_amount": 75313
     },
     {
       "issue": "2026123",
@@ -306,7 +323,8 @@
       "sales": 334118378,
       "pool": 1079246630,
       "first_prize_count": 5,
-      "first_prize_amount": 8447916
+      "first_prize_amount": 8447916,
+      "second_prize_amount": 224473
     },
     {
       "issue": "2026122",
@@ -323,7 +341,8 @@
       "sales": 364308228,
       "pool": 1056837777,
       "first_prize_count": 7,
-      "first_prize_amount": 6823202
+      "first_prize_amount": 6823202,
+      "second_prize_amount": 138721
     },
     {
       "issue": "2026121",
@@ -340,7 +359,8 @@
       "sales": 336574558,
       "pool": 1056741122,
       "first_prize_count": 6,
-      "first_prize_amount": 8113808
+      "first_prize_amount": 8113808,
+      "second_prize_amount": 324355
     },
     {
       "issue": "2026120",
@@ -357,7 +377,8 @@
       "sales": 332731798,
       "pool": 1035363275,
       "first_prize_count": 9,
-      "first_prize_amount": 7232345
+      "first_prize_amount": 7232345,
+      "second_prize_amount": 344025
     },
     {
       "issue": "2026119",
@@ -374,7 +395,8 @@
       "sales": 364378528,
       "pool": 1025112736,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 472442
     },
     {
       "issue": "2026118",
@@ -391,7 +413,8 @@
       "sales": 340890776,
       "pool": 958655708,
       "first_prize_count": 5,
-      "first_prize_amount": 8783740
+      "first_prize_amount": 8783740,
+      "second_prize_amount": 295604
     },
     {
       "issue": "2026117",
@@ -408,7 +431,8 @@
       "sales": 332237260,
       "pool": 931629281,
       "first_prize_count": 9,
-      "first_prize_amount": 6640325
+      "first_prize_amount": 6640325,
+      "second_prize_amount": 122209
     },
     {
       "issue": "2026116",
@@ -425,7 +449,8 @@
       "sales": 363128812,
       "pool": 936031217,
       "first_prize_count": 5,
-      "first_prize_amount": 8754806
+      "first_prize_amount": 8754806,
+      "second_prize_amount": 366680
     },
     {
       "issue": "2026115",
@@ -442,7 +467,8 @@
       "sales": 337573290,
       "pool": 909402631,
       "first_prize_count": 15,
-      "first_prize_amount": 6031127
+      "first_prize_amount": 6031127,
+      "second_prize_amount": 147585
     },
     {
       "issue": "2026114",
@@ -459,7 +485,8 @@
       "sales": 339993172,
       "pool": 941868611,
       "first_prize_count": 11,
-      "first_prize_amount": 5775578
+      "first_prize_amount": 5775578,
+      "second_prize_amount": 80181
     },
     {
       "issue": "2026113",
@@ -476,7 +503,8 @@
       "sales": 338536676,
       "pool": 973407364,
       "first_prize_count": 10,
-      "first_prize_amount": 6845689
+      "first_prize_amount": 6845689,
+      "second_prize_amount": 139824
     },
     {
       "issue": "2026112",
@@ -493,7 +521,8 @@
       "sales": 351384920,
       "pool": 972650894,
       "first_prize_count": 6,
-      "first_prize_amount": 7218903
+      "first_prize_amount": 7218903,
+      "second_prize_amount": 135299
     },
     {
       "issue": "2026111",
@@ -510,7 +539,8 @@
       "sales": 325191464,
       "pool": 966038984,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 179971
     },
     {
       "issue": "2026110",
@@ -527,7 +557,8 @@
       "sales": 327624764,
       "pool": 930967826,
       "first_prize_count": 12,
-      "first_prize_amount": 6654980
+      "first_prize_amount": 6654980,
+      "second_prize_amount": 143495
     },
     {
       "issue": "2026109",
@@ -544,7 +575,8 @@
       "sales": 359008756,
       "pool": 936353465,
       "first_prize_count": 5,
-      "first_prize_amount": 8207986
+      "first_prize_amount": 8207986,
+      "second_prize_amount": 175876
     },
     {
       "issue": "2026108",
@@ -561,7 +593,8 @@
       "sales": 335294274,
       "pool": 917243647,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 276194
     },
     {
       "issue": "2026107",
@@ -578,7 +611,8 @@
       "sales": 328194638,
       "pool": 858528126,
       "first_prize_count": 9,
-      "first_prize_amount": 6900239
+      "first_prize_amount": 6900239,
+      "second_prize_amount": 85854
     },
     {
       "issue": "2026106",
@@ -595,7 +629,8 @@
       "sales": 361568656,
       "pool": 856497196,
       "first_prize_count": 4,
-      "first_prize_amount": 8953611
+      "first_prize_amount": 8953611,
+      "second_prize_amount": 188267
     },
     {
       "issue": "2026105",
@@ -612,7 +647,8 @@
       "sales": 333874688,
       "pool": 833007469,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 148168
     },
     {
       "issue": "2026104",
@@ -629,7 +665,8 @@
       "sales": 333116798,
       "pool": 798557035,
       "first_prize_count": 11,
-      "first_prize_amount": 6596605
+      "first_prize_amount": 6596605,
+      "second_prize_amount": 128382
     },
     {
       "issue": "2026103",
@@ -646,7 +683,8 @@
       "sales": 362416068,
       "pool": 805259723,
       "first_prize_count": 7,
-      "first_prize_amount": 8013753
+      "first_prize_amount": 8013753,
+      "second_prize_amount": 210962
     },
     {
       "issue": "2026102",
@@ -663,7 +701,8 @@
       "sales": 335960988,
       "pool": 782244968,
       "first_prize_count": 4,
-      "first_prize_amount": 8286261
+      "first_prize_amount": 8286261,
+      "second_prize_amount": 176680
     },
     {
       "issue": "2026101",
@@ -680,7 +719,8 @@
       "sales": 329493946,
       "pool": 766096090,
       "first_prize_count": 4,
-      "first_prize_amount": 8881916
+      "first_prize_amount": 8881916,
+      "second_prize_amount": 106063
     },
     {
       "issue": "2026100",
@@ -697,7 +737,8 @@
       "sales": 357107230,
       "pool": 743395010,
       "first_prize_count": 40,
-      "first_prize_amount": 2500000
+      "first_prize_amount": 2500000,
+      "second_prize_amount": 102830
     },
     {
       "issue": "2026099",
@@ -714,7 +755,8 @@
       "sales": 344486222,
       "pool": 776452438,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 379034
     },
     {
       "issue": "2026098",
@@ -731,7 +773,8 @@
       "sales": 337464770,
       "pool": 711169786,
       "first_prize_count": 7,
-      "first_prize_amount": 6866583
+      "first_prize_amount": 6866583,
+      "second_prize_amount": 133873
     },
     {
       "issue": "2026097",
@@ -748,7 +791,8 @@
       "sales": 369897178,
       "pool": 710238057,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 264245
     },
     {
       "issue": "2026096",
@@ -765,7 +809,8 @@
       "sales": 344932190,
       "pool": 654135395,
       "first_prize_count": 6,
-      "first_prize_amount": 8348282
+      "first_prize_amount": 8348282,
+      "second_prize_amount": 212814
     },
     {
       "issue": "2026095",
@@ -782,7 +827,8 @@
       "sales": 347737104,
       "pool": 628888733,
       "first_prize_count": 7,
-      "first_prize_amount": 7475143
+      "first_prize_amount": 7475143,
+      "second_prize_amount": 193370
     },
     {
       "issue": "2026094",
@@ -799,7 +845,8 @@
       "sales": 373881722,
       "pool": 616242219,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 210861
     },
     {
       "issue": "2026093",
@@ -816,7 +863,8 @@
       "sales": 348046564,
       "pool": 566415284,
       "first_prize_count": 8,
-      "first_prize_amount": 6581443
+      "first_prize_amount": 6581443,
+      "second_prize_amount": 145086
     },
     {
       "issue": "2026092",
@@ -833,7 +881,8 @@
       "sales": 339633672,
       "pool": 571623532,
       "first_prize_count": 12,
-      "first_prize_amount": 6466298
+      "first_prize_amount": 6466298,
+      "second_prize_amount": 278411
     },
     {
       "issue": "2026091",
@@ -850,7 +899,8 @@
       "sales": 367362274,
       "pool": 583235682,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 328709
     },
     {
       "issue": "2026090",
@@ -867,7 +917,8 @@
       "sales": 348980318,
       "pool": 545331466,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 332528
     },
     {
       "issue": "2026089",
@@ -884,7 +935,8 @@
       "sales": 345041020,
       "pool": 489539135,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 293109
     },
     {
       "issue": "2026088",
@@ -901,7 +953,8 @@
       "sales": 373747432,
       "pool": 442158322,
       "first_prize_count": 34,
-      "first_prize_amount": 2941176
+      "first_prize_amount": 2941176,
+      "second_prize_amount": 45037
     },
     {
       "issue": "2026087",
@@ -918,7 +971,8 @@
       "sales": 349545040,
       "pool": 473791046,
       "first_prize_count": 8,
-      "first_prize_amount": 7296989
+      "first_prize_amount": 7296989,
+      "second_prize_amount": 212684
     },
     {
       "issue": "2026086",
@@ -935,7 +989,8 @@
       "sales": 345608568,
       "pool": 463257269,
       "first_prize_count": 7,
-      "first_prize_amount": 7501853
+      "first_prize_amount": 7501853,
+      "second_prize_amount": 112262
     },
     {
       "issue": "2026085",
@@ -952,7 +1007,8 @@
       "sales": 368292652,
       "pool": 450096595,
       "first_prize_count": 17,
-      "first_prize_amount": 5882352
+      "first_prize_amount": 5882352,
+      "second_prize_amount": 71094
     },
     {
       "issue": "2026084",
@@ -969,7 +1025,8 @@
       "sales": 348718788,
       "pool": 480566551,
       "first_prize_count": 10,
-      "first_prize_amount": 6809591
+      "first_prize_amount": 6809591,
+      "second_prize_amount": 211400
     },
     {
       "issue": "2026083",
@@ -986,7 +1043,8 @@
       "sales": 348240258,
       "pool": 480802779,
       "first_prize_count": 0,
-      "first_prize_amount": 0
+      "first_prize_amount": 0,
+      "second_prize_amount": 214159
     },
     {
       "issue": "2026082",
@@ -1003,7 +1061,8 @@
       "sales": 375000824,
       "pool": 409487566,
       "first_prize_count": 10,
-      "first_prize_amount": 7104774
+      "first_prize_amount": 7104774,
+      "second_prize_amount": 122370
     },
     {
       "issue": "2026081",
@@ -1020,7 +1079,8 @@
       "sales": 350765488,
       "pool": 401606257,
       "first_prize_count": 5,
-      "first_prize_amount": 8082773
+      "first_prize_amount": 8082773,
+      "second_prize_amount": 140637
     },
     {
       "issue": "2026080",
@@ -1037,7 +1097,8 @@
       "sales": 344697650,
       "pool": 384218118,
       "first_prize_count": 8,
-      "first_prize_amount": 7579965
+      "first_prize_amount": 7579965,
+      "second_prize_amount": 195451
     },
     {
       "issue": "2026079",
@@ -1054,7 +1115,8 @@
       "sales": 373452200,
       "pool": 367458887,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 280814
     },
     {
       "issue": "2026078",
@@ -1071,7 +1133,8 @@
       "sales": 355852948,
       "pool": 285632700,
       "first_prize_count": 15,
-      "first_prize_amount": 5983174
+      "first_prize_amount": 5983174,
+      "second_prize_amount": 104741
     },
     {
       "issue": "2026077",
@@ -1088,7 +1151,8 @@
       "sales": 353662546,
       "pool": 320076738,
       "first_prize_count": 6,
-      "first_prize_amount": 8516882
+      "first_prize_amount": 8516882,
+      "second_prize_amount": 231373
     },
     {
       "issue": "2026076",
@@ -1105,7 +1169,8 @@
       "sales": 382507054,
       "pool": 292048181,
       "first_prize_count": 6,
-      "first_prize_amount": 7355406
+      "first_prize_amount": 7355406,
+      "second_prize_amount": 117770
     },
     {
       "issue": "2026075",
@@ -1122,7 +1187,8 @@
       "sales": 370657052,
       "pool": 283183968,
       "first_prize_count": 5,
-      "first_prize_amount": 7840223
+      "first_prize_amount": 7840223,
+      "second_prize_amount": 556906
     },
     {
       "issue": "2026074",
@@ -1139,7 +1205,8 @@
       "sales": 370952514,
       "pool": 308183968,
       "first_prize_count": 4,
-      "first_prize_amount": 8277839
+      "first_prize_amount": 8277839,
+      "second_prize_amount": 535157
     },
     {
       "issue": "2026073",
@@ -1156,7 +1223,8 @@
       "sales": 398594042,
       "pool": 328183968,
       "first_prize_count": 10,
-      "first_prize_amount": 6111492
+      "first_prize_amount": 6111492,
+      "second_prize_amount": 326909
     },
     {
       "issue": "2026072",
@@ -1173,7 +1241,8 @@
       "sales": 377591844,
       "pool": 378183968,
       "first_prize_count": 4,
-      "first_prize_amount": 8287457
+      "first_prize_amount": 8287457,
+      "second_prize_amount": 367827
     },
     {
       "issue": "2026071",
@@ -1190,7 +1259,8 @@
       "sales": 373089958,
       "pool": 398183968,
       "first_prize_count": 8,
-      "first_prize_amount": 5867768
+      "first_prize_amount": 5867768,
+      "second_prize_amount": 229492
     },
     {
       "issue": "2026070",
@@ -1207,7 +1277,8 @@
       "sales": 398555946,
       "pool": 438183968,
       "first_prize_count": 11,
-      "first_prize_amount": 5811271
+      "first_prize_amount": 5811271,
+      "second_prize_amount": 165258
     },
     {
       "issue": "2026069",
@@ -1224,7 +1295,8 @@
       "sales": 373992648,
       "pool": 493183968,
       "first_prize_count": 22,
-      "first_prize_amount": 4545454
+      "first_prize_amount": 4545454,
+      "second_prize_amount": 19746
     },
     {
       "issue": "2026068",
@@ -1241,7 +1313,8 @@
       "sales": 379517740,
       "pool": 588469423,
       "first_prize_count": 14,
-      "first_prize_amount": 5649404
+      "first_prize_amount": 5649404,
+      "second_prize_amount": 295664
     },
     {
       "issue": "2026067",
@@ -1258,7 +1331,8 @@
       "sales": 414869642,
       "pool": 658469423,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 747481
     },
     {
       "issue": "2026066",
@@ -1275,7 +1349,8 @@
       "sales": 392786646,
       "pool": 671837950,
       "first_prize_count": 7,
-      "first_prize_amount": 6728458
+      "first_prize_amount": 6728458,
+      "second_prize_amount": 384101
     },
     {
       "issue": "2026065",
@@ -1292,7 +1367,8 @@
       "sales": 386314046,
       "pool": 706837950,
       "first_prize_count": 7,
-      "first_prize_amount": 6944530
+      "first_prize_amount": 6944530,
+      "second_prize_amount": 286562
     },
     {
       "issue": "2026064",
@@ -1309,7 +1385,8 @@
       "sales": 427210484,
       "pool": 741837950,
       "first_prize_count": 15,
-      "first_prize_amount": 6021460
+      "first_prize_amount": 6021460,
+      "second_prize_amount": 364807
     },
     {
       "issue": "2026063",
@@ -1326,7 +1403,8 @@
       "sales": 393294950,
       "pool": 816837950,
       "first_prize_count": 20,
-      "first_prize_amount": 5000000
+      "first_prize_amount": 5000000,
+      "second_prize_amount": 234108
     },
     {
       "issue": "2026062",
@@ -1343,7 +1421,8 @@
       "sales": 402189304,
       "pool": 909990283,
       "first_prize_count": 30,
-      "first_prize_amount": 3333333
+      "first_prize_amount": 3333333,
+      "second_prize_amount": 6000
     },
     {
       "issue": "2026061",
@@ -1360,7 +1439,8 @@
       "sales": 429422172,
       "pool": 1009990273,
       "first_prize_count": 8,
-      "first_prize_amount": 6130798
+      "first_prize_amount": 6130798,
+      "second_prize_amount": 268041
     },
     {
       "issue": "2026060",
@@ -1377,7 +1457,8 @@
       "sales": 398771788,
       "pool": 1049990273,
       "first_prize_count": 18,
-      "first_prize_amount": 5502014
+      "first_prize_amount": 5502014,
+      "second_prize_amount": 159933
     },
     {
       "issue": "2026059",
@@ -1394,7 +1475,8 @@
       "sales": 392773558,
       "pool": 1139990273,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 441123
     },
     {
       "issue": "2026058",
@@ -1411,7 +1493,8 @@
       "sales": 425121686,
       "pool": 1154771516,
       "first_prize_count": 9,
-      "first_prize_amount": 6504451
+      "first_prize_amount": 6504451,
+      "second_prize_amount": 351689
     },
     {
       "issue": "2026057",
@@ -1428,7 +1511,8 @@
       "sales": 397400020,
       "pool": 1199771516,
       "first_prize_count": 6,
-      "first_prize_amount": 6920687
+      "first_prize_amount": 6920687,
+      "second_prize_amount": 422903
     },
     {
       "issue": "2026056",
@@ -1445,7 +1529,8 @@
       "sales": 391304582,
       "pool": 1229771516,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 589039
     },
     {
       "issue": "2026055",
@@ -1462,7 +1547,8 @@
       "sales": 422769486,
       "pool": 1237107160,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 392861
     },
     {
       "issue": "2026054",
@@ -1479,7 +1565,8 @@
       "sales": 391858874,
       "pool": 1251883761,
       "first_prize_count": 5,
-      "first_prize_amount": 8421032
+      "first_prize_amount": 8421032,
+      "second_prize_amount": 1021203
     },
     {
       "issue": "2026053",
@@ -1496,7 +1583,8 @@
       "sales": 395029142,
       "pool": 1276883761,
       "first_prize_count": 6,
-      "first_prize_amount": 7002350
+      "first_prize_amount": 7002350,
+      "second_prize_amount": 353355
     },
     {
       "issue": "2026052",
@@ -1513,7 +1601,8 @@
       "sales": 417267288,
       "pool": 1306883761,
       "first_prize_count": 24,
-      "first_prize_amount": 4166666
+      "first_prize_amount": 4166666,
+      "second_prize_amount": 103058
     },
     {
       "issue": "2026051",
@@ -1530,7 +1619,8 @@
       "sales": 386809756,
       "pool": 1400262206,
       "first_prize_count": 14,
-      "first_prize_amount": 5728242
+      "first_prize_amount": 5728242,
+      "second_prize_amount": 215775
     },
     {
       "issue": "2026050",
@@ -1547,7 +1637,8 @@
       "sales": 368215788,
       "pool": 1470262206,
       "first_prize_count": 4,
-      "first_prize_amount": 7220345
+      "first_prize_amount": 7220345,
+      "second_prize_amount": 408339
     },
     {
       "issue": "2026049",
@@ -1564,7 +1655,8 @@
       "sales": 378548054,
       "pool": 1490262206,
       "first_prize_count": 6,
-      "first_prize_amount": 6941614
+      "first_prize_amount": 6941614,
+      "second_prize_amount": 416060
     },
     {
       "issue": "2026048",
@@ -1581,7 +1673,8 @@
       "sales": 381163108,
       "pool": 1520262206,
       "first_prize_count": 0,
-      "first_prize_amount": 0
+      "first_prize_amount": 0,
+      "second_prize_amount": 473459
     },
     {
       "issue": "2026047",
@@ -1598,7 +1691,8 @@
       "sales": 383992530,
       "pool": 1505111504,
       "first_prize_count": 6,
-      "first_prize_amount": 6564632
+      "first_prize_amount": 6564632,
+      "second_prize_amount": 139595
     },
     {
       "issue": "2026046",
@@ -1615,7 +1709,8 @@
       "sales": 425615512,
       "pool": 1535111504,
       "first_prize_count": 5,
-      "first_prize_amount": 8506512
+      "first_prize_amount": 8506512,
+      "second_prize_amount": 614035
     },
     {
       "issue": "2026045",
@@ -1632,7 +1727,8 @@
       "sales": 395637026,
       "pool": 1559981238,
       "first_prize_count": 12,
-      "first_prize_amount": 6214166
+      "first_prize_amount": 6214166,
+      "second_prize_amount": 444885
     },
     {
       "issue": "2026044",
@@ -1649,7 +1745,8 @@
       "sales": 395282770,
       "pool": 1619981238,
       "first_prize_count": 6,
-      "first_prize_amount": 7298375
+      "first_prize_amount": 7298375,
+      "second_prize_amount": 483868
     },
     {
       "issue": "2026043",
@@ -1666,7 +1763,8 @@
       "sales": 423102342,
       "pool": 1649981238,
       "first_prize_count": 16,
-      "first_prize_amount": 5364612
+      "first_prize_amount": 5364612,
+      "second_prize_amount": 89065
     },
     {
       "issue": "2026042",
@@ -1683,7 +1781,8 @@
       "sales": 400801534,
       "pool": 1729981238,
       "first_prize_count": 14,
-      "first_prize_amount": 5706863
+      "first_prize_amount": 5706863,
+      "second_prize_amount": 113098
     },
     {
       "issue": "2026041",
@@ -1700,7 +1799,8 @@
       "sales": 396284492,
       "pool": 1799981238,
       "first_prize_count": 14,
-      "first_prize_amount": 5761961
+      "first_prize_amount": 5761961,
+      "second_prize_amount": 249531
     },
     {
       "issue": "2026040",
@@ -1717,7 +1817,8 @@
       "sales": 421923472,
       "pool": 1869981238,
       "first_prize_count": 13,
-      "first_prize_amount": 6070223
+      "first_prize_amount": 6070223,
+      "second_prize_amount": 250682
     },
     {
       "issue": "2026039",
@@ -1734,7 +1835,8 @@
       "sales": 393444014,
       "pool": 1934981238,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 257555
     },
     {
       "issue": "2026038",
@@ -1751,7 +1853,8 @@
       "sales": 382309000,
       "pool": 1933841973,
       "first_prize_count": 8,
-      "first_prize_amount": 6202609
+      "first_prize_amount": 6202609,
+      "second_prize_amount": 276859
     },
     {
       "issue": "2026037",
@@ -1768,7 +1871,8 @@
       "sales": 398672542,
       "pool": 1973841973,
       "first_prize_count": 72,
-      "first_prize_amount": 1388888
+      "first_prize_amount": 1388888,
+      "second_prize_amount": 235251
     },
     {
       "issue": "2026036",
@@ -1785,7 +1889,8 @@
       "sales": 398552206,
       "pool": 2063784926,
       "first_prize_count": 9,
-      "first_prize_amount": 5684766
+      "first_prize_amount": 5684766,
+      "second_prize_amount": 139274
     },
     {
       "issue": "2026035",
@@ -1802,7 +1907,8 @@
       "sales": 389527084,
       "pool": 2108784926,
       "first_prize_count": 6,
-      "first_prize_amount": 7153892
+      "first_prize_amount": 7153892,
+      "second_prize_amount": 192885
     },
     {
       "issue": "2026034",
@@ -1819,7 +1925,8 @@
       "sales": 425726210,
       "pool": 2138784926,
       "first_prize_count": 13,
-      "first_prize_amount": 5653247
+      "first_prize_amount": 5653247,
+      "second_prize_amount": 185622
     },
     {
       "issue": "2026033",
@@ -1836,7 +1943,8 @@
       "sales": 397739574,
       "pool": 2203784926,
       "first_prize_count": 15,
-      "first_prize_amount": 5619305
+      "first_prize_amount": 5619305,
+      "second_prize_amount": 230797
     },
     {
       "issue": "2026032",
@@ -1853,7 +1961,8 @@
       "sales": 392702390,
       "pool": 2278784926,
       "first_prize_count": 6,
-      "first_prize_amount": 7330318
+      "first_prize_amount": 7330318,
+      "second_prize_amount": 466063
     },
     {
       "issue": "2026031",
@@ -1870,7 +1979,8 @@
       "sales": 430685136,
       "pool": 2308784926,
       "first_prize_count": 10,
-      "first_prize_amount": 5408805
+      "first_prize_amount": 5408805,
+      "second_prize_amount": 165174
     },
     {
       "issue": "2026030",
@@ -1887,7 +1997,8 @@
       "sales": 401991268,
       "pool": 2358784926,
       "first_prize_count": 5,
-      "first_prize_amount": 7573704
+      "first_prize_amount": 7573704,
+      "second_prize_amount": 598535
     },
     {
       "issue": "2026029",
@@ -1904,7 +2015,8 @@
       "sales": 390925844,
       "pool": 2383784926,
       "first_prize_count": 4,
-      "first_prize_amount": 7239119
+      "first_prize_amount": 7239119,
+      "second_prize_amount": 337980
     },
     {
       "issue": "2026028",
@@ -1921,7 +2033,8 @@
       "sales": 425241582,
       "pool": 2403784926,
       "first_prize_count": 5,
-      "first_prize_amount": 7757204
+      "first_prize_amount": 7757204,
+      "second_prize_amount": 219697
     },
     {
       "issue": "2026027",
@@ -1938,7 +2051,8 @@
       "sales": 397777968,
       "pool": 2428784926,
       "first_prize_count": 23,
-      "first_prize_amount": 4347826
+      "first_prize_amount": 4347826,
+      "second_prize_amount": 301031
     },
     {
       "issue": "2026026",
@@ -1955,7 +2069,8 @@
       "sales": 377828982,
       "pool": 2518926159,
       "first_prize_count": 7,
-      "first_prize_amount": 6119470
+      "first_prize_amount": 6119470,
+      "second_prize_amount": 186578
     },
     {
       "issue": "2026025",
@@ -1972,7 +2087,8 @@
       "sales": 404403816,
       "pool": 2553926159,
       "first_prize_count": 7,
-      "first_prize_amount": 6639739
+      "first_prize_amount": 6639739,
+      "second_prize_amount": 249525
     },
     {
       "issue": "2026024",
@@ -1989,7 +2105,8 @@
       "sales": 370443834,
       "pool": 2588926159,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 843179
     },
     {
       "issue": "2026023",
@@ -2006,7 +2123,8 @@
       "sales": 361967792,
       "pool": 2592273374,
       "first_prize_count": 12,
-      "first_prize_amount": 5612828
+      "first_prize_amount": 5612828,
+      "second_prize_amount": 221171
     },
     {
       "issue": "2026022",
@@ -2023,7 +2141,8 @@
       "sales": 380507698,
       "pool": 2652273374,
       "first_prize_count": 6,
-      "first_prize_amount": 6366973
+      "first_prize_amount": 6366973,
+      "second_prize_amount": 215837
     },
     {
       "issue": "2026021",
@@ -2040,7 +2159,8 @@
       "sales": 351619166,
       "pool": 2682273374,
       "first_prize_count": 6,
-      "first_prize_amount": 7076614
+      "first_prize_amount": 7076614,
+      "second_prize_amount": 441050
     },
     {
       "issue": "2026020",
@@ -2057,7 +2177,8 @@
       "sales": 381989060,
       "pool": 2712273374,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 994080
     },
     {
       "issue": "2026019",
@@ -2074,7 +2195,8 @@
       "sales": 428387634,
       "pool": 2716368081,
       "first_prize_count": 7,
-      "first_prize_amount": 6673652
+      "first_prize_amount": 6673652,
+      "second_prize_amount": 213010
     },
     {
       "issue": "2026018",
@@ -2091,7 +2213,8 @@
       "sales": 365733450,
       "pool": 2751368081,
       "first_prize_count": 6,
-      "first_prize_amount": 5577851
+      "first_prize_amount": 5577851,
+      "second_prize_amount": 169127
     },
     {
       "issue": "2026017",
@@ -2108,7 +2231,8 @@
       "sales": 387896530,
       "pool": 2781368081,
       "first_prize_count": 6,
-      "first_prize_amount": 6934706
+      "first_prize_amount": 6934706,
+      "second_prize_amount": 357176
     },
     {
       "issue": "2026016",
@@ -2125,7 +2249,8 @@
       "sales": 364669398,
       "pool": 2811368081,
       "first_prize_count": 8,
-      "first_prize_amount": 5687274
+      "first_prize_amount": 5687274,
+      "second_prize_amount": 89039
     },
     {
       "issue": "2026015",
@@ -2142,7 +2267,8 @@
       "sales": 359738534,
       "pool": 2851368081,
       "first_prize_count": 5,
-      "first_prize_amount": 7580431
+      "first_prize_amount": 7580431,
+      "second_prize_amount": 348706
     },
     {
       "issue": "2026014",
@@ -2159,7 +2285,8 @@
       "sales": 386492580,
       "pool": 2876368081,
       "first_prize_count": 17,
-      "first_prize_amount": 5882352
+      "first_prize_amount": 5882352,
+      "second_prize_amount": 299554
     },
     {
       "issue": "2026013",
@@ -2176,7 +2303,8 @@
       "sales": 380549690,
       "pool": 2961315457,
       "first_prize_count": 5,
-      "first_prize_amount": 9433203
+      "first_prize_amount": 9433203,
+      "second_prize_amount": 269005
     },
     {
       "issue": "2026012",
@@ -2193,7 +2321,8 @@
       "sales": 358422924,
       "pool": 2925358915,
       "first_prize_count": 8,
-      "first_prize_amount": 6799445
+      "first_prize_amount": 6799445,
+      "second_prize_amount": 276837
     },
     {
       "issue": "2026011",
@@ -2210,7 +2339,8 @@
       "sales": 394441490,
       "pool": 2925771107,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 388911
     },
     {
       "issue": "2026010",
@@ -2227,7 +2357,8 @@
       "sales": 358486254,
       "pool": 2865932466,
       "first_prize_count": 19,
-      "first_prize_amount": 5702151
+      "first_prize_amount": 5702151,
+      "second_prize_amount": 74780
     },
     {
       "issue": "2026009",
@@ -2244,7 +2375,8 @@
       "sales": 347159860,
       "pool": 2924245047,
       "first_prize_count": 9,
-      "first_prize_amount": 6911676
+      "first_prize_amount": 6911676,
+      "second_prize_amount": 77921
     },
     {
       "issue": "2026008",
@@ -2261,7 +2393,8 @@
       "sales": 388652642,
       "pool": 2921931052,
       "first_prize_count": 6,
-      "first_prize_amount": 8725252
+      "first_prize_amount": 8725252,
+      "second_prize_amount": 261115
     },
     {
       "issue": "2026007",
@@ -2278,7 +2411,8 @@
       "sales": 360236814,
       "pool": 2890464389,
       "first_prize_count": 7,
-      "first_prize_amount": 7349262
+      "first_prize_amount": 7349262,
+      "second_prize_amount": 137960
     },
     {
       "issue": "2026006",
@@ -2295,7 +2429,8 @@
       "sales": 352228044,
       "pool": 2880241083,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 178496
     },
     {
       "issue": "2026005",
@@ -2312,7 +2447,8 @@
       "sales": 387903486,
       "pool": 2821524165,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 400264
     },
     {
       "issue": "2026004",
@@ -2329,7 +2465,8 @@
       "sales": 361167416,
       "pool": 2782271788,
       "first_prize_count": 4,
-      "first_prize_amount": 8704419
+      "first_prize_amount": 8704419,
+      "second_prize_amount": 144703
     },
     {
       "issue": "2026003",
@@ -2346,7 +2483,8 @@
       "sales": 352267432,
       "pool": 2761523177,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 190247
     },
     {
       "issue": "2026002",
@@ -2363,7 +2501,8 @@
       "sales": 377330734,
       "pool": 2717326577,
       "first_prize_count": 12,
-      "first_prize_amount": 6797096
+      "first_prize_amount": 6797096,
+      "second_prize_amount": 226524
     },
     {
       "issue": "2026001",
@@ -2380,7 +2519,8 @@
       "sales": 348080190,
       "pool": 2718022399,
       "first_prize_count": 4,
-      "first_prize_amount": 9520395
+      "first_prize_amount": 9520395,
+      "second_prize_amount": 146766
     },
     {
       "issue": "2025151",
@@ -2397,7 +2537,8 @@
       "sales": 369383528,
       "pool": 2688298050,
       "first_prize_count": 6,
-      "first_prize_amount": 7732391
+      "first_prize_amount": 7732391,
+      "second_prize_amount": 163943
     },
     {
       "issue": "2025150",
@@ -2414,7 +2555,8 @@
       "sales": 388447078,
       "pool": 2673213583,
       "first_prize_count": 7,
-      "first_prize_amount": 7756937
+      "first_prize_amount": 7756937,
+      "second_prize_amount": 115976
     },
     {
       "issue": "2025149",
@@ -2431,7 +2573,8 @@
       "sales": 355328424,
       "pool": 2655142533,
       "first_prize_count": 13,
-      "first_prize_amount": 6418616
+      "first_prize_amount": 6418616,
+      "second_prize_amount": 177327
     },
     {
       "issue": "2025148",
@@ -2448,7 +2591,8 @@
       "sales": 353582370,
       "pool": 2669426999,
       "first_prize_count": 8,
-      "first_prize_amount": 7480485
+      "first_prize_amount": 7480485,
+      "second_prize_amount": 178452
     },
     {
       "issue": "2025147",
@@ -2465,7 +2609,8 @@
       "sales": 392695744,
       "pool": 2654856315,
       "first_prize_count": 21,
-      "first_prize_amount": 5719540
+      "first_prize_amount": 5719540,
+      "second_prize_amount": 160067
     },
     {
       "issue": "2025146",
@@ -2482,7 +2627,8 @@
       "sales": 365633358,
       "pool": 2718302859,
       "first_prize_count": 9,
-      "first_prize_amount": 7076977
+      "first_prize_amount": 7076977,
+      "second_prize_amount": 121697
     },
     {
       "issue": "2025145",
@@ -2499,7 +2645,8 @@
       "sales": 356306424,
       "pool": 2711897665,
       "first_prize_count": 15,
-      "first_prize_amount": 6220919
+      "first_prize_amount": 6220919,
+      "second_prize_amount": 257216
     },
     {
       "issue": "2025144",
@@ -2516,7 +2663,8 @@
       "sales": 379272340,
       "pool": 2736534730,
       "first_prize_count": 18,
-      "first_prize_amount": 6211544
+      "first_prize_amount": 6211544,
+      "second_prize_amount": 151443
     },
     {
       "issue": "2025143",
@@ -2533,7 +2681,8 @@
       "sales": 357498010,
       "pool": 2766563293,
       "first_prize_count": 7,
-      "first_prize_amount": 8038443
+      "first_prize_amount": 8038443,
+      "second_prize_amount": 328226
     },
     {
       "issue": "2025142",
@@ -2550,7 +2699,8 @@
       "sales": 353205678,
       "pool": 2743073255,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 317297
     },
     {
       "issue": "2025141",
@@ -2567,7 +2717,8 @@
       "sales": 390055596,
       "pool": 2697873796,
       "first_prize_count": 10,
-      "first_prize_amount": 7082448
+      "first_prize_amount": 7082448,
+      "second_prize_amount": 232416
     },
     {
       "issue": "2025140",
@@ -2584,7 +2735,8 @@
       "sales": 362437084,
       "pool": 2690606470,
       "first_prize_count": 4,
-      "first_prize_amount": 9980899
+      "first_prize_amount": 9980899,
+      "second_prize_amount": 197654
     },
     {
       "issue": "2025139",
@@ -2601,7 +2753,8 @@
       "sales": 358264332,
       "pool": 2655816573,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 154433
     },
     {
       "issue": "2025138",
@@ -2618,7 +2771,8 @@
       "sales": 396317254,
       "pool": 2620027948,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 326226
     },
     {
       "issue": "2025137",
@@ -2635,7 +2789,8 @@
       "sales": 364942202,
       "pool": 2563690940,
       "first_prize_count": 12,
-      "first_prize_amount": 6227322
+      "first_prize_amount": 6227322,
+      "second_prize_amount": 161489
     },
     {
       "issue": "2025136",
@@ -2652,7 +2807,8 @@
       "sales": 361034006,
       "pool": 2583189299,
       "first_prize_count": 43,
-      "first_prize_amount": 5467124
+      "first_prize_amount": 5467124,
+      "second_prize_amount": 248593
     },
     {
       "issue": "2025135",
@@ -2669,7 +2825,8 @@
       "sales": 400247838,
       "pool": 2742951835,
       "first_prize_count": 7,
-      "first_prize_amount": 7811499
+      "first_prize_amount": 7811499,
+      "second_prize_amount": 236544
     },
     {
       "issue": "2025134",
@@ -2686,7 +2843,8 @@
       "sales": 374640566,
       "pool": 2723830474,
       "first_prize_count": 12,
-      "first_prize_amount": 6386866
+      "first_prize_amount": 6386866,
+      "second_prize_amount": 169130
     },
     {
       "issue": "2025133",
@@ -2703,7 +2861,8 @@
       "sales": 363914948,
       "pool": 2738063876,
       "first_prize_count": 21,
-      "first_prize_amount": 5571098
+      "first_prize_amount": 5571098,
+      "second_prize_amount": 101292
     },
     {
       "issue": "2025132",
@@ -2720,7 +2879,8 @@
       "sales": 409235610,
       "pool": 2810082951,
       "first_prize_count": 8,
-      "first_prize_amount": 7322334
+      "first_prize_amount": 7322334,
+      "second_prize_amount": 172024
     },
     {
       "issue": "2025131",
@@ -2737,7 +2897,8 @@
       "sales": 385122072,
       "pool": 2798991596,
       "first_prize_count": 8,
-      "first_prize_amount": 7835944
+      "first_prize_amount": 7835944,
+      "second_prize_amount": 289382
     },
     {
       "issue": "2025130",
@@ -2754,7 +2915,8 @@
       "sales": 377466594,
       "pool": 2776600809,
       "first_prize_count": 14,
-      "first_prize_amount": 5638811
+      "first_prize_amount": 5638811,
+      "second_prize_amount": 61088
     },
     {
       "issue": "2025129",
@@ -2771,7 +2933,8 @@
       "sales": 403899176,
       "pool": 2822006563,
       "first_prize_count": 16,
-      "first_prize_amount": 6390891
+      "first_prize_amount": 6390891,
+      "second_prize_amount": 143390
     },
     {
       "issue": "2025128",
@@ -2788,7 +2951,8 @@
       "sales": 371066844,
       "pool": 2840807340,
       "first_prize_count": 7,
-      "first_prize_amount": 6365206
+      "first_prize_amount": 6365206,
+      "second_prize_amount": 84123
     },
     {
       "issue": "2025127",
@@ -2805,7 +2969,8 @@
       "sales": 360915142,
       "pool": 2849527123,
       "first_prize_count": 8,
-      "first_prize_amount": 6934963
+      "first_prize_amount": 6934963,
+      "second_prize_amount": 151169
     },
     {
       "issue": "2025126",
@@ -2822,7 +2987,8 @@
       "sales": 399441700,
       "pool": 2846957929,
       "first_prize_count": 7,
-      "first_prize_amount": 8140985
+      "first_prize_amount": 8140985,
+      "second_prize_amount": 274836
     },
     {
       "issue": "2025125",
@@ -2839,7 +3005,8 @@
       "sales": 358732158,
       "pool": 2821493961,
       "first_prize_count": 17,
-      "first_prize_amount": 5742924
+      "first_prize_amount": 5742924,
+      "second_prize_amount": 63657
     },
     {
       "issue": "2025124",
@@ -2856,7 +3023,8 @@
       "sales": 354991248,
       "pool": 2871762236,
       "first_prize_count": 14,
-      "first_prize_amount": 6708770
+      "first_prize_amount": 6708770,
+      "second_prize_amount": 194178
     },
     {
       "issue": "2025123",
@@ -2873,7 +3041,8 @@
       "sales": 386747886,
       "pool": 2875974569,
       "first_prize_count": 11,
-      "first_prize_amount": 6848170
+      "first_prize_amount": 6848170,
+      "second_prize_amount": 153086
     },
     {
       "issue": "2025122",
@@ -2890,7 +3059,8 @@
       "sales": 363694232,
       "pool": 2875067397,
       "first_prize_count": 6,
-      "first_prize_amount": 8503343
+      "first_prize_amount": 8503343,
+      "second_prize_amount": 174007
     },
     {
       "issue": "2025121",
@@ -2907,7 +3077,8 @@
       "sales": 354466956,
       "pool": 2847262236,
       "first_prize_count": 13,
-      "first_prize_amount": 5876512
+      "first_prize_amount": 5876512,
+      "second_prize_amount": 81858
     },
     {
       "issue": "2025120",
@@ -2924,7 +3095,8 @@
       "sales": 385873150,
       "pool": 2880926922,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 508032
     },
     {
       "issue": "2025119",
@@ -2941,7 +3113,8 @@
       "sales": 364080712,
       "pool": 2819294293,
       "first_prize_count": 11,
-      "first_prize_amount": 6119693
+      "first_prize_amount": 6119693,
+      "second_prize_amount": 27297
     },
     {
       "issue": "2025118",
@@ -2958,7 +3131,8 @@
       "sales": 357347556,
       "pool": 2840423562,
       "first_prize_count": 6,
-      "first_prize_amount": 8065036
+      "first_prize_amount": 8065036,
+      "second_prize_amount": 287347
     },
     {
       "issue": "2025117",
@@ -2975,7 +3149,8 @@
       "sales": 389301568,
       "pool": 2819850462,
       "first_prize_count": 9,
-      "first_prize_amount": 7503776
+      "first_prize_amount": 7503776,
+      "second_prize_amount": 159138
     },
     {
       "issue": "2025116",
@@ -2992,7 +3167,8 @@
       "sales": 363037044,
       "pool": 2802882002,
       "first_prize_count": 3,
-      "first_prize_amount": 7424040
+      "first_prize_amount": 7424040,
+      "second_prize_amount": 146615
     },
     {
       "issue": "2025115",
@@ -3009,7 +3185,8 @@
       "sales": 330722178,
       "pool": 2797883669,
       "first_prize_count": 39,
-      "first_prize_amount": 5465649
+      "first_prize_amount": 5465649,
+      "second_prize_amount": 37583
     },
     {
       "issue": "2025114",
@@ -3026,7 +3203,8 @@
       "sales": 306235982,
       "pool": 2942942799,
       "first_prize_count": 7,
-      "first_prize_amount": 7433630
+      "first_prize_amount": 7433630,
+      "second_prize_amount": 244761
     },
     {
       "issue": "2025113",
@@ -3043,7 +3221,8 @@
       "sales": 376311750,
       "pool": 2931095408,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 242380
     },
     {
       "issue": "2025112",
@@ -3060,7 +3239,8 @@
       "sales": 398243350,
       "pool": 2882384020,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 213163
     },
     {
       "issue": "2025111",
@@ -3077,7 +3257,8 @@
       "sales": 366420958,
       "pool": 2846924292,
       "first_prize_count": 4,
-      "first_prize_amount": 9473106
+      "first_prize_amount": 9473106,
+      "second_prize_amount": 333813
     },
     {
       "issue": "2025110",
@@ -3094,7 +3275,8 @@
       "sales": 364932922,
       "pool": 2817720121,
       "first_prize_count": 6,
-      "first_prize_amount": 7963794
+      "first_prize_amount": 7963794,
+      "second_prize_amount": 331768
     },
     {
       "issue": "2025109",
@@ -3111,7 +3293,8 @@
       "sales": 398851460,
       "pool": 2798817511,
       "first_prize_count": 12,
-      "first_prize_amount": 6182854
+      "first_prize_amount": 6182854,
+      "second_prize_amount": 93383
     },
     {
       "issue": "2025108",
@@ -3128,7 +3311,8 @@
       "sales": 359262232,
       "pool": 2819783316,
       "first_prize_count": 5,
-      "first_prize_amount": 8303235
+      "first_prize_amount": 8303235,
+      "second_prize_amount": 160040
     },
     {
       "issue": "2025107",
@@ -3145,7 +3329,8 @@
       "sales": 352042890,
       "pool": 2799363828,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 173697
     },
     {
       "issue": "2025106",
@@ -3162,7 +3347,8 @@
       "sales": 383828310,
       "pool": 2754326369,
       "first_prize_count": 8,
-      "first_prize_amount": 7761349
+      "first_prize_amount": 7761349,
+      "second_prize_amount": 104201
     },
     {
       "issue": "2025105",
@@ -3179,7 +3365,8 @@
       "sales": 357186846,
       "pool": 2733576679,
       "first_prize_count": 5,
-      "first_prize_amount": 7802184
+      "first_prize_amount": 7802184,
+      "second_prize_amount": 109460
     },
     {
       "issue": "2025104",
@@ -3196,7 +3383,8 @@
       "sales": 348590986,
       "pool": 2720046642,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 204798
     },
     {
       "issue": "2025103",
@@ -3213,7 +3401,8 @@
       "sales": 385480320,
       "pool": 2655260007,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 282173
     },
     {
       "issue": "2025102",
@@ -3230,7 +3419,8 @@
       "sales": 351383918,
       "pool": 2587063782,
       "first_prize_count": 12,
-      "first_prize_amount": 5969509
+      "first_prize_amount": 5969509,
+      "second_prize_amount": 106931
     },
     {
       "issue": "2025101",
@@ -3247,7 +3437,8 @@
       "sales": 350895240,
       "pool": 2615069983,
       "first_prize_count": 5,
-      "first_prize_amount": 8116321
+      "first_prize_amount": 8116321,
+      "second_prize_amount": 182028
     },
     {
       "issue": "2025100",
@@ -3264,7 +3455,8 @@
       "sales": 383791808,
       "pool": 2597220563,
       "first_prize_count": 11,
-      "first_prize_amount": 7099632
+      "first_prize_amount": 7099632,
+      "second_prize_amount": 269812
     },
     {
       "issue": "2025099",
@@ -3281,7 +3473,8 @@
       "sales": 353036232,
       "pool": 2588706689,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 193182
     },
     {
       "issue": "2025098",
@@ -3298,7 +3491,8 @@
       "sales": 348777356,
       "pool": 2518876889,
       "first_prize_count": 22,
-      "first_prize_amount": 5510882
+      "first_prize_amount": 5510882,
+      "second_prize_amount": 52227
     },
     {
       "issue": "2025097",
@@ -3315,7 +3509,8 @@
       "sales": 380958632,
       "pool": 2597968523,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 161344
     },
     {
       "issue": "2025096",
@@ -3332,7 +3527,8 @@
       "sales": 350353036,
       "pool": 2531810580,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 148472
     },
     {
       "issue": "2025095",
@@ -3349,7 +3545,8 @@
       "sales": 347483168,
       "pool": 2468316703,
       "first_prize_count": 8,
-      "first_prize_amount": 7368773
+      "first_prize_amount": 7368773,
+      "second_prize_amount": 303688
     },
     {
       "issue": "2025094",
@@ -3366,7 +3563,8 @@
       "sales": 378464962,
       "pool": 2456203693,
       "first_prize_count": 8,
-      "first_prize_amount": 7778083
+      "first_prize_amount": 7778083,
+      "second_prize_amount": 141738
     },
     {
       "issue": "2025093",
@@ -3383,7 +3581,8 @@
       "sales": 356349402,
       "pool": 2435085847,
       "first_prize_count": 12,
-      "first_prize_amount": 6161412
+      "first_prize_amount": 6161412,
+      "second_prize_amount": 128096
     },
     {
       "issue": "2025092",
@@ -3400,7 +3599,8 @@
       "sales": 350909082,
       "pool": 2456759248,
       "first_prize_count": 7,
-      "first_prize_amount": 7508266
+      "first_prize_amount": 7508266,
+      "second_prize_amount": 199521
     },
     {
       "issue": "2025091",
@@ -3417,7 +3617,8 @@
       "sales": 381527438,
       "pool": 2443475122,
       "first_prize_count": 8,
-      "first_prize_amount": 7525259
+      "first_prize_amount": 7525259,
+      "second_prize_amount": 221513
     },
     {
       "issue": "2025090",
@@ -3434,7 +3635,8 @@
       "sales": 358843770,
       "pool": 2427919422,
       "first_prize_count": 51,
-      "first_prize_amount": 5406061
+      "first_prize_amount": 5406061,
+      "second_prize_amount": 131403
     },
     {
       "issue": "2025089",
@@ -3451,7 +3653,8 @@
       "sales": 346126366,
       "pool": 2625969286,
       "first_prize_count": 5,
-      "first_prize_amount": 8555036
+      "first_prize_amount": 8555036,
+      "second_prize_amount": 270963
     },
     {
       "issue": "2025088",
@@ -3468,7 +3671,8 @@
       "sales": 378870024,
       "pool": 2602087534,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 404098
     },
     {
       "issue": "2025087",
@@ -3485,7 +3689,8 @@
       "sales": 350994188,
       "pool": 2559651509,
       "first_prize_count": 3,
-      "first_prize_amount": 9688475
+      "first_prize_amount": 9688475,
+      "second_prize_amount": 167445
     },
     {
       "issue": "2025086",
@@ -3502,7 +3707,8 @@
       "sales": 345276906,
       "pool": 2535971590,
       "first_prize_count": 16,
-      "first_prize_amount": 5994098
+      "first_prize_amount": 5994098,
+      "second_prize_amount": 168491
     },
     {
       "issue": "2025085",
@@ -3519,7 +3725,8 @@
       "sales": 373432674,
       "pool": 2572231246,
       "first_prize_count": 17,
-      "first_prize_amount": 6339546
+      "first_prize_amount": 6339546,
+      "second_prize_amount": 306079
     },
     {
       "issue": "2025084",
@@ -3536,7 +3743,8 @@
       "sales": 350903250,
       "pool": 2594607446,
       "first_prize_count": 6,
-      "first_prize_amount": 8609555
+      "first_prize_amount": 8609555,
+      "second_prize_amount": 225597
     },
     {
       "issue": "2025083",
@@ -3553,7 +3761,8 @@
       "sales": 352801672,
       "pool": 2565049782,
       "first_prize_count": 8,
-      "first_prize_amount": 7106890
+      "first_prize_amount": 7106890,
+      "second_prize_amount": 145302
     },
     {
       "issue": "2025082",
@@ -3570,7 +3779,8 @@
       "sales": 378156970,
       "pool": 2558698192,
       "first_prize_count": 4,
-      "first_prize_amount": 9506526
+      "first_prize_amount": 9506526,
+      "second_prize_amount": 187771
     },
     {
       "issue": "2025081",
@@ -3587,7 +3797,8 @@
       "sales": 353894972,
       "pool": 2529126398,
       "first_prize_count": 6,
-      "first_prize_amount": 8415835
+      "first_prize_amount": 8415835,
+      "second_prize_amount": 171938
     },
     {
       "issue": "2025080",
@@ -3604,7 +3815,8 @@
       "sales": 350614738,
       "pool": 2502765112,
       "first_prize_count": 13,
-      "first_prize_amount": 6390774
+      "first_prize_amount": 6390774,
+      "second_prize_amount": 125556
     },
     {
       "issue": "2025079",
@@ -3621,7 +3833,8 @@
       "sales": 380647944,
       "pool": 2518044933,
       "first_prize_count": 6,
-      "first_prize_amount": 8447936
+      "first_prize_amount": 8447936,
+      "second_prize_amount": 241677
     },
     {
       "issue": "2025078",
@@ -3638,7 +3851,8 @@
       "sales": 350559496,
       "pool": 2491153983,
       "first_prize_count": 0,
-      "first_prize_amount": 0
+      "first_prize_amount": 0,
+      "second_prize_amount": 237198
     },
     {
       "issue": "2025077",
@@ -3655,7 +3869,8 @@
       "sales": 354913968,
       "pool": 2412167034,
       "first_prize_count": 9,
-      "first_prize_amount": 7448353
+      "first_prize_amount": 7448353,
+      "second_prize_amount": 180025
     },
     {
       "issue": "2025076",
@@ -3672,7 +3887,8 @@
       "sales": 380376886,
       "pool": 2396570293,
       "first_prize_count": 4,
-      "first_prize_amount": 7403293
+      "first_prize_amount": 7403293,
+      "second_prize_amount": 63579
     },
     {
       "issue": "2025075",
@@ -3689,7 +3905,8 @@
       "sales": 356433094,
       "pool": 2390134063,
       "first_prize_count": 12,
-      "first_prize_amount": 6293619
+      "first_prize_amount": 6293619,
+      "second_prize_amount": 110881
     },
     {
       "issue": "2025074",
@@ -3706,7 +3923,8 @@
       "sales": 357617458,
       "pool": 2407444608,
       "first_prize_count": 5,
-      "first_prize_amount": 9211242
+      "first_prize_amount": 9211242,
+      "second_prize_amount": 337439
     },
     {
       "issue": "2025073",
@@ -3723,7 +3941,8 @@
       "sales": 388648778,
       "pool": 2374540018,
       "first_prize_count": 19,
-      "first_prize_amount": 5914846
+      "first_prize_amount": 5914846,
+      "second_prize_amount": 132485
     },
     {
       "issue": "2025072",
@@ -3740,7 +3959,8 @@
       "sales": 359396990,
       "pool": 2421739287,
       "first_prize_count": 8,
-      "first_prize_amount": 7489467
+      "first_prize_amount": 7489467,
+      "second_prize_amount": 205741
     },
     {
       "issue": "2025071",
@@ -3757,7 +3977,8 @@
       "sales": 357410052,
       "pool": 2406971013,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 196923
     },
     {
       "issue": "2025070",
@@ -3774,7 +3995,8 @@
       "sales": 388014508,
       "pool": 2371986371,
       "first_prize_count": 5,
-      "first_prize_amount": 8940684
+      "first_prize_amount": 8940684,
+      "second_prize_amount": 112462
     },
     {
       "issue": "2025069",
@@ -3791,7 +4013,8 @@
       "sales": 367456356,
       "pool": 2342801953,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 293223
     },
     {
       "issue": "2025068",
@@ -3808,7 +4031,8 @@
       "sales": 356576372,
       "pool": 2290992555,
       "first_prize_count": 24,
-      "first_prize_amount": 5500308
+      "first_prize_amount": 5500308,
+      "second_prize_amount": 51578
     },
     {
       "issue": "2025067",
@@ -3825,7 +4049,8 @@
       "sales": 389127714,
       "pool": 2377972199,
       "first_prize_count": 13,
-      "first_prize_amount": 6200625
+      "first_prize_amount": 6200625,
+      "second_prize_amount": 124268
     },
     {
       "issue": "2025066",
@@ -3842,7 +4067,8 @@
       "sales": 366359214,
       "pool": 2400049823,
       "first_prize_count": 10,
-      "first_prize_amount": 6441022
+      "first_prize_amount": 6441022,
+      "second_prize_amount": 191625
     },
     {
       "issue": "2025065",
@@ -3859,7 +4085,8 @@
       "sales": 357848508,
       "pool": 2410421705,
       "first_prize_count": 4,
-      "first_prize_amount": 8851267
+      "first_prize_amount": 8851267,
+      "second_prize_amount": 181663
     },
     {
       "issue": "2025064",
@@ -3876,7 +4103,8 @@
       "sales": 389225746,
       "pool": 2388057766,
       "first_prize_count": 10,
-      "first_prize_amount": 7204019
+      "first_prize_amount": 7204019,
+      "second_prize_amount": 207144
     },
     {
       "issue": "2025063",
@@ -3893,7 +4121,8 @@
       "sales": 366105242,
       "pool": 2377447244,
       "first_prize_count": 12,
-      "first_prize_amount": 7110664
+      "first_prize_amount": 7110664,
+      "second_prize_amount": 411168
     },
     {
       "issue": "2025062",
@@ -3910,7 +4139,8 @@
       "sales": 353685018,
       "pool": 2367795314,
       "first_prize_count": 6,
-      "first_prize_amount": 8384899
+      "first_prize_amount": 8384899,
+      "second_prize_amount": 220754
     },
     {
       "issue": "2025061",
@@ -3927,7 +4157,8 @@
       "sales": 366761624,
       "pool": 2341944468,
       "first_prize_count": 6,
-      "first_prize_amount": 7568637
+      "first_prize_amount": 7568637,
+      "second_prize_amount": 143766
     },
     {
       "issue": "2025060",
@@ -3944,7 +4175,8 @@
       "sales": 358070626,
       "pool": 2329561958,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 186489
     },
     {
       "issue": "2025059",
@@ -3961,7 +4193,8 @@
       "sales": 357078086,
       "pool": 2266201070,
       "first_prize_count": 4,
-      "first_prize_amount": 9759733
+      "first_prize_amount": 9759733,
+      "second_prize_amount": 108175
     },
     {
       "issue": "2025058",
@@ -3978,7 +4211,8 @@
       "sales": 393500536,
       "pool": 2233844001,
       "first_prize_count": 10,
-      "first_prize_amount": 6759537
+      "first_prize_amount": 6759537,
+      "second_prize_amount": 97752
     },
     {
       "issue": "2025057",
@@ -3995,7 +4229,8 @@
       "sales": 362960216,
       "pool": 2235456730,
       "first_prize_count": 22,
-      "first_prize_amount": 5814433
+      "first_prize_amount": 5814433,
+      "second_prize_amount": 25773
     },
     {
       "issue": "2025056",
@@ -4012,7 +4247,8 @@
       "sales": 366700300,
       "pool": 2296183528,
       "first_prize_count": 7,
-      "first_prize_amount": 7790128
+      "first_prize_amount": 7790128,
+      "second_prize_amount": 301402
     },
     {
       "issue": "2025055",
@@ -4029,7 +4265,8 @@
       "sales": 396605082,
       "pool": 2277473550,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 411621
     },
     {
       "issue": "2025054",
@@ -4046,7 +4283,8 @@
       "sales": 374131396,
       "pool": 2224737559,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 163217
     },
     {
       "issue": "2025053",
@@ -4063,7 +4301,8 @@
       "sales": 367998390,
       "pool": 2148558912,
       "first_prize_count": 5,
-      "first_prize_amount": 8240120
+      "first_prize_amount": 8240120,
+      "second_prize_amount": 202507
     },
     {
       "issue": "2025052",
@@ -4080,7 +4319,8 @@
       "sales": 390015600,
       "pool": 2129007256,
       "first_prize_count": 27,
-      "first_prize_amount": 5520724
+      "first_prize_amount": 5520724,
+      "second_prize_amount": 109158
     },
     {
       "issue": "2025051",
@@ -4097,7 +4337,8 @@
       "sales": 365959336,
       "pool": 2225343467,
       "first_prize_count": 12,
-      "first_prize_amount": 6678989
+      "first_prize_amount": 6678989,
+      "second_prize_amount": 129818
     },
     {
       "issue": "2025050",
@@ -4114,7 +4355,8 @@
       "sales": 366315720,
       "pool": 2229936825,
       "first_prize_count": 15,
-      "first_prize_amount": 6373049
+      "first_prize_amount": 6373049,
+      "second_prize_amount": 183890
     },
     {
       "issue": "2025049",
@@ -4131,7 +4373,8 @@
       "sales": 359533236,
       "pool": 2248298531,
       "first_prize_count": 10,
-      "first_prize_amount": 6194553
+      "first_prize_amount": 6194553,
+      "second_prize_amount": 114860
     },
     {
       "issue": "2025048",
@@ -4148,7 +4391,8 @@
       "sales": 326832578,
       "pool": 2265448315,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 376639
     },
     {
       "issue": "2025047",
@@ -4165,7 +4409,8 @@
       "sales": 364051920,
       "pool": 2211042881,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 152770
     },
     {
       "issue": "2025046",
@@ -4182,7 +4427,8 @@
       "sales": 399679256,
       "pool": 2171296641,
       "first_prize_count": 6,
-      "first_prize_amount": 9453057
+      "first_prize_amount": 9453057,
+      "second_prize_amount": 433739
     },
     {
       "issue": "2025045",
@@ -4199,7 +4445,8 @@
       "sales": 373242104,
       "pool": 2127821193,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 439210
     },
     {
       "issue": "2025044",
@@ -4216,7 +4463,8 @@
       "sales": 373270898,
       "pool": 2048222162,
       "first_prize_count": 11,
-      "first_prize_amount": 6794761
+      "first_prize_amount": 6794761,
+      "second_prize_amount": 200633
     },
     {
       "issue": "2025043",
@@ -4233,7 +4481,8 @@
       "sales": 409814910,
       "pool": 2048930620,
       "first_prize_count": 8,
-      "first_prize_amount": 7088604
+      "first_prize_amount": 7088604,
+      "second_prize_amount": 157037
     },
     {
       "issue": "2025042",
@@ -4250,7 +4499,8 @@
       "sales": 385795918,
       "pool": 2042981318,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 158989
     },
     {
       "issue": "2025041",
@@ -4267,7 +4517,8 @@
       "sales": 377141604,
       "pool": 2002373802,
       "first_prize_count": 8,
-      "first_prize_amount": 6972893
+      "first_prize_amount": 6972893,
+      "second_prize_amount": 173060
     },
     {
       "issue": "2025040",
@@ -4284,7 +4535,8 @@
       "sales": 399308858,
       "pool": 1998970150,
       "first_prize_count": 34,
-      "first_prize_amount": 5493186
+      "first_prize_amount": 5493186,
+      "second_prize_amount": 123296
     },
     {
       "issue": "2025039",
@@ -4301,7 +4553,8 @@
       "sales": 381434232,
       "pool": 2122857171,
       "first_prize_count": 5,
-      "first_prize_amount": 8314352
+      "first_prize_amount": 8314352,
+      "second_prize_amount": 186618
     },
     {
       "issue": "2025038",
@@ -4318,7 +4571,8 @@
       "sales": 378571560,
       "pool": 2102284821,
       "first_prize_count": 7,
-      "first_prize_amount": 6616319
+      "first_prize_amount": 6616319,
+      "second_prize_amount": 118847
     },
     {
       "issue": "2025037",
@@ -4335,7 +4589,8 @@
       "sales": 406066676,
       "pool": 2106170670,
       "first_prize_count": 10,
-      "first_prize_amount": 7139219
+      "first_prize_amount": 7139219,
+      "second_prize_amount": 167126
     },
     {
       "issue": "2025036",
@@ -4352,7 +4607,8 @@
       "sales": 372292440,
       "pool": 2097342123,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 269951
     },
     {
       "issue": "2025035",
@@ -4369,7 +4625,8 @@
       "sales": 375726786,
       "pool": 2060934078,
       "first_prize_count": 6,
-      "first_prize_amount": 8732214
+      "first_prize_amount": 8732214,
+      "second_prize_amount": 198522
     },
     {
       "issue": "2025034",
@@ -4386,7 +4643,8 @@
       "sales": 400660020,
       "pool": 2029352539,
       "first_prize_count": 8,
-      "first_prize_amount": 7066451
+      "first_prize_amount": 7066451,
+      "second_prize_amount": 126776
     },
     {
       "issue": "2025033",
@@ -4403,7 +4661,8 @@
       "sales": 379779720,
       "pool": 2023890601,
       "first_prize_count": 11,
-      "first_prize_amount": 6214385
+      "first_prize_amount": 6214385,
+      "second_prize_amount": 165324
     },
     {
       "issue": "2025032",
@@ -4420,7 +4679,8 @@
       "sales": 374535064,
       "pool": 2042155440,
       "first_prize_count": 6,
-      "first_prize_amount": 7944765
+      "first_prize_amount": 7944765,
+      "second_prize_amount": 97294
     },
     {
       "issue": "2025031",
@@ -4437,7 +4697,8 @@
       "sales": 419594048,
       "pool": 2023566815,
       "first_prize_count": 18,
-      "first_prize_amount": 6040821
+      "first_prize_amount": 6040821,
+      "second_prize_amount": 125905
     },
     {
       "issue": "2025030",
@@ -4454,7 +4715,8 @@
       "sales": 395500258,
       "pool": 2062046163,
       "first_prize_count": 5,
-      "first_prize_amount": 9287344
+      "first_prize_amount": 9287344,
+      "second_prize_amount": 237131
     },
     {
       "issue": "2025029",
@@ -4471,7 +4733,8 @@
       "sales": 393060268,
       "pool": 2028095174,
       "first_prize_count": 11,
-      "first_prize_amount": 7159104
+      "first_prize_amount": 7159104,
+      "second_prize_amount": 203340
     },
     {
       "issue": "2025028",
@@ -4488,7 +4751,8 @@
       "sales": 417970572,
       "pool": 2017782256,
       "first_prize_count": 1,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 193255
     },
     {
       "issue": "2025027",
@@ -4505,7 +4769,8 @@
       "sales": 394720204,
       "pool": 1938498165,
       "first_prize_count": 13,
-      "first_prize_amount": 6419699
+      "first_prize_amount": 6419699,
+      "second_prize_amount": 109337
     },
     {
       "issue": "2025026",
@@ -4522,7 +4787,8 @@
       "sales": 392951650,
       "pool": 1952743893,
       "first_prize_count": 7,
-      "first_prize_amount": 7683139
+      "first_prize_amount": 7683139,
+      "second_prize_amount": 355719
     },
     {
       "issue": "2025025",
@@ -4539,7 +4805,8 @@
       "sales": 429174194,
       "pool": 1936093458,
       "first_prize_count": 6,
-      "first_prize_amount": 8975261
+      "first_prize_amount": 8975261,
+      "second_prize_amount": 327631
     },
     {
       "issue": "2025024",
@@ -4556,7 +4823,8 @@
       "sales": 390568100,
       "pool": 1900501646,
       "first_prize_count": 6,
-      "first_prize_amount": 8868303
+      "first_prize_amount": 8868303,
+      "second_prize_amount": 171670
     },
     {
       "issue": "2025023",
@@ -4573,7 +4841,8 @@
       "sales": 386827864,
       "pool": 1866674645,
       "first_prize_count": 11,
-      "first_prize_amount": 6103914
+      "first_prize_amount": 6103914,
+      "second_prize_amount": 89815
     },
     {
       "issue": "2025022",
@@ -4590,7 +4859,8 @@
       "sales": 439339144,
       "pool": 1888281245,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 372332
     },
     {
       "issue": "2025021",
@@ -4607,7 +4877,8 @@
       "sales": 406699544,
       "pool": 1838921415,
       "first_prize_count": 21,
-      "first_prize_amount": 6057831
+      "first_prize_amount": 6057831,
+      "second_prize_amount": 122867
     },
     {
       "issue": "2025020",
@@ -4624,7 +4895,8 @@
       "sales": 397475096,
       "pool": 1882831619,
       "first_prize_count": 11,
-      "first_prize_amount": 6958943
+      "first_prize_amount": 6958943,
+      "second_prize_amount": 84969
     },
     {
       "issue": "2025019",
@@ -4641,7 +4913,8 @@
       "sales": 426478858,
       "pool": 1878573590,
       "first_prize_count": 5,
-      "first_prize_amount": 9446148
+      "first_prize_amount": 9446148,
+      "second_prize_amount": 165407
     },
     {
       "issue": "2025018",
@@ -4658,7 +4931,8 @@
       "sales": 389691430,
       "pool": 1842439055,
       "first_prize_count": 14,
-      "first_prize_amount": 6438850
+      "first_prize_amount": 6438850,
+      "second_prize_amount": 168992
     },
     {
       "issue": "2025017",
@@ -4675,7 +4949,8 @@
       "sales": 385907866,
       "pool": 1857043294,
       "first_prize_count": 4,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 226470
     },
     {
       "issue": "2025016",
@@ -4692,7 +4967,8 @@
       "sales": 422332862,
       "pool": 1818910823,
       "first_prize_count": 7,
-      "first_prize_amount": 8917598
+      "first_prize_amount": 8917598,
+      "second_prize_amount": 211598
     },
     {
       "issue": "2025015",
@@ -4709,7 +4985,8 @@
       "sales": 381850646,
       "pool": 1778497050,
       "first_prize_count": 25,
-      "first_prize_amount": 5807839
+      "first_prize_amount": 5807839,
+      "second_prize_amount": 73386
     },
     {
       "issue": "2025014",
@@ -4726,7 +5003,8 @@
       "sales": 376048608,
       "pool": 1847958110,
       "first_prize_count": 10,
-      "first_prize_amount": 6143205
+      "first_prize_amount": 6143205,
+      "second_prize_amount": 128739
     },
     {
       "issue": "2025013",
@@ -4743,7 +5021,8 @@
       "sales": 400862420,
       "pool": 1866519971,
       "first_prize_count": 8,
-      "first_prize_amount": 7973397
+      "first_prize_amount": 7973397,
+      "second_prize_amount": 239790
     },
     {
       "issue": "2025012",
@@ -4760,7 +5039,8 @@
       "sales": 384392632,
       "pool": 1841105218,
       "first_prize_count": 6,
-      "first_prize_amount": 8641191
+      "first_prize_amount": 8641191,
+      "second_prize_amount": 206885
     },
     {
       "issue": "2025011",
@@ -4777,7 +5057,8 @@
       "sales": 460490078,
       "pool": 1811025553,
       "first_prize_count": 6,
-      "first_prize_amount": 9443761
+      "first_prize_amount": 9443761,
+      "second_prize_amount": 164991
     },
     {
       "issue": "2025010",
@@ -4794,7 +5075,8 @@
       "sales": 385376562,
       "pool": 1767703481,
       "first_prize_count": 38,
-      "first_prize_amount": 5347610
+      "first_prize_amount": 5347610,
+      "second_prize_amount": 127996
     },
     {
       "issue": "2025009",
@@ -4811,7 +5093,8 @@
       "sales": 375791606,
       "pool": 1921378198,
       "first_prize_count": 14,
-      "first_prize_amount": 6272287
+      "first_prize_amount": 6272287,
+      "second_prize_amount": 66661
     },
     {
       "issue": "2025008",
@@ -4828,7 +5111,8 @@
       "sales": 419205612,
       "pool": 1942395126,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 216873
     },
     {
       "issue": "2025007",
@@ -4845,7 +5129,8 @@
       "sales": 388819806,
       "pool": 1861548871,
       "first_prize_count": 3,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 197325
     },
     {
       "issue": "2025006",
@@ -4862,7 +5147,8 @@
       "sales": 388340672,
       "pool": 1824655469,
       "first_prize_count": 16,
-      "first_prize_amount": 6058887
+      "first_prize_amount": 6058887,
+      "second_prize_amount": 64566
     },
     {
       "issue": "2025005",
@@ -4879,7 +5165,8 @@
       "sales": 424386010,
       "pool": 1858064417,
       "first_prize_count": 13,
-      "first_prize_amount": 5996460
+      "first_prize_amount": 5996460,
+      "second_prize_amount": 116492
     },
     {
       "issue": "2025004",
@@ -4896,7 +5183,8 @@
       "sales": 391221400,
       "pool": 1887440945,
       "first_prize_count": 9,
-      "first_prize_amount": 6908281
+      "first_prize_amount": 6908281,
+      "second_prize_amount": 181933
     },
     {
       "issue": "2025003",
@@ -4913,7 +5201,8 @@
       "sales": 396515706,
       "pool": 1885210987,
       "first_prize_count": 7,
-      "first_prize_amount": 8424488
+      "first_prize_amount": 8424488,
+      "second_prize_amount": 221957
     },
     {
       "issue": "2025002",
@@ -4930,7 +5219,8 @@
       "sales": 439670530,
       "pool": 1854289576,
       "first_prize_count": 2,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 233876
     },
     {
       "issue": "2025001",
@@ -4947,7 +5237,8 @@
       "sales": 404437376,
       "pool": 1792900594,
       "first_prize_count": 108,
-      "first_prize_amount": 5234395
+      "first_prize_amount": 5234395,
+      "second_prize_amount": 155114
     },
     {
       "issue": "2024151",
@@ -4964,7 +5255,8 @@
       "sales": 428356574,
       "pool": 2263285189,
       "first_prize_count": 14,
-      "first_prize_amount": 6744515
+      "first_prize_amount": 6744515,
+      "second_prize_amount": 158181
     },
     {
       "issue": "2024150",
@@ -4981,7 +5273,8 @@
       "sales": 434694410,
       "pool": 2266121359,
       "first_prize_count": 5,
-      "first_prize_amount": 10000000
+      "first_prize_amount": 10000000,
+      "second_prize_amount": 512774
     },
     {
       "issue": "2024149",
@@ -4998,7 +5291,8 @@
       "sales": 411127632,
       "pool": 2219207042,
       "first_prize_count": 6,
-      "first_prize_amount": 8684808
+      "first_prize_amount": 8684808,
+      "second_prize_amount": 207789
     },
     {
       "issue": "2024148",
@@ -5015,7 +5309,8 @@
       "sales": 412346050,
       "pool": 2188407705,
       "first_prize_count": 7,
-      "first_prize_amount": 8367239
+      "first_prize_amount": 8367239,
+      "second_prize_amount": 346627
     },
     {
       "issue": "2024147",
@@ -5032,7 +5327,8 @@
       "sales": 438660552,
       "pool": 2158588347,
       "first_prize_count": 6,
-      "first_prize_amount": 8463788
+      "first_prize_amount": 8463788,
+      "second_prize_amount": 216486
     },
     {
       "issue": "2024146",
@@ -5049,7 +5345,8 @@
       "sales": 413166618,
       "pool": 2131435845,
       "first_prize_count": 24,
-      "first_prize_amount": 5730487
+      "first_prize_amount": 5730487,
+      "second_prize_amount": 61043
     },
     {
       "issue": "2024145",
@@ -5066,7 +5363,8 @@
       "sales": 451419346,
       "pool": 2203223647,
       "first_prize_count": 11,
-      "first_prize_amount": 6873666
+      "first_prize_amount": 6873666,
+      "second_prize_amount": 212916
     },
     {
       "issue": "2024144",
@@ -5083,7 +5381,8 @@
       "sales": 491869822,
       "pool": 2201545229,
       "first_prize_count": 17,
-      "first_prize_amount": 6315172
+      "first_prize_amount": 6315172,
+      "second_prize_amount": 88721
     },
     {
       "issue": "2024143",
@@ -5100,7 +5399,8 @@
       "sales": 463226948,
       "pool": 2225060896,
       "first_prize_count": 8,
-      "first_prize_amount": 7936178
+      "first_prize_amount": 7936178,
+      "second_prize_amount": 129919
     }
   ]
 }
