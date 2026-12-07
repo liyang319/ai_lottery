@@ -93,6 +93,62 @@
   </div>
 </section>
 
+<section class="panel strategy-panel">
+  <div class="panel-head">
+    <h2>选号策略与预测</h2>
+    <span class="hint">基于最近 {{ prediction.issue }} 期数据 · {{ prediction.strategies|length }} 种策略</span>
+  </div>
+  <p class="disclaimer">彩票开奖为独立随机事件，以下号码由历史统计规则生成，仅供娱乐参考，不代表中奖概率提升。</p>
+
+  <div class="strategy-grid">
+    {% for s in prediction.strategies %}
+    <article class="strategy-card">
+      <div class="strategy-head">
+        <h3>{{ s.name }}</h3>
+        <span class="strategy-tag {{ s.tag_class }}">{{ s.category }}</span>
+      </div>
+      <p class="strategy-desc">{{ s.description }}</p>
+      <div class="balls preset">
+        {% for n in s.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+        <span class="ball-sep"></span>
+        <span class="ball blue">{{ "%02d"|format(s.blue) }}</span>
+      </div>
+      <div class="strategy-meta">
+        <span>和值 <b>{{ s.sum }}</b></span>
+        <span>奇偶 <b>{{ s.odd }}:{{ 6 - s.odd }}</b></span>
+        <span>大小 <b>{{ s.small }}:{{ 6 - s.small }}</b></span>
+        <span>三区 <b>{{ s.zones|join(':') }}</b></span>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <article class="combined-card">
+    <div class="strategy-head">
+      <h3>综合推荐</h3>
+      <span class="strategy-tag combo">加权评分 + 结构过滤</span>
+    </div>
+    <p class="strategy-desc">
+      按近 100 期热度与遗漏期数加权评分选号，再经和值、奇偶、大小、三区、跨度、连号、重号过滤，输出 {{ prediction.combined|length }} 注候选。
+    </p>
+    <div class="combined-list">
+      {% for p in prediction.combined %}
+      <div class="combined-row">
+        <span class="combined-index">{{ loop.index }}</span>
+        <div class="balls preset">
+          {% for n in p.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+          <span class="ball-sep"></span>
+          <span class="ball blue">{{ "%02d"|format(p.blue) }}</span>
+        </div>
+        <div class="combined-meta">
+          和值 {{ p.sum }} · 奇偶 {{ p.odd }}:{{ 6 - p.odd }} · 大小 {{ p.small }}:{{ 6 - p.small }} · 三区 {{ p.zones|join(':') }} · 跨度 {{ p.span }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </article>
+</section>
+
 <section class="panel">
   <div class="panel-head">
     <h2>历史开奖数据</h2>

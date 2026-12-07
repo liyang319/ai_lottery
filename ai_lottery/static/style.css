@@ -442,6 +442,138 @@ th.num, td.num {
   font-size: 11.5px;
 }
 
+/* ---------- 选号策略与预测 ---------- */
+.disclaimer {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff7ed;
+  color: #b45309;
+  font-size: 12px;
+}
+
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.strategy-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px 16px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: #fbfcfe;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.strategy-card:hover {
+  border-color: #dbe3ef;
+  box-shadow: 0 10px 24px -20px rgba(15, 23, 42, 0.5);
+}
+
+.strategy-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.strategy-head h3 {
+  margin: 0;
+  font-size: 14.5px;
+}
+
+.strategy-tag {
+  flex: 0 0 auto;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.strategy-tag.struct { background: #ecfdf5; color: #059669; }
+.strategy-tag.pick { background: #fff7ed; color: #ea580c; }
+.strategy-tag.combo { background: #fee2e2; color: #b91c1c; }
+
+.strategy-desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+.balls.preset { gap: 6px; }
+
+.balls.preset .ball {
+  width: 29px;
+  height: 29px;
+  font-size: 12px;
+}
+
+.strategy-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  padding-top: 9px;
+  border-top: 1px dashed #e5eaf2;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.strategy-meta b {
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.combined-card {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border: 1px solid #fecaca;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff5f5, #ffffff 55%);
+}
+
+.combined-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 6px;
+}
+
+.combined-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px dashed #f3d9d9;
+}
+
+.combined-row:first-child { border-top: none; }
+
+.combined-index {
+  display: grid;
+  place-items: center;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.combined-meta {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: right;
+}
+
 /* ---------- 占位页 ---------- */
 .placeholder {
   display: flex;
@@ -522,6 +654,14 @@ th.num, td.num {
 
 @media (max-width: 760px) {
   .draw-row { flex-wrap: wrap; gap: 12px; }
+
+  .combined-row { flex-wrap: wrap; gap: 10px; }
+
+  .combined-meta {
+    flex: 1 0 100%;
+    margin-left: 0;
+    text-align: left;
+  }
 
   .draw-meta {
     flex: 1 0 100%;
