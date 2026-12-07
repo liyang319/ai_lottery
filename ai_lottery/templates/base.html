@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}彩票分析{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-logo">彩</span>
+      <span class="brand-text">
+        <strong>彩票分析</strong>
+        <small>Lottery Analytics</small>
+      </span>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-item {{ 'active' if active == 'ssq' }}" href="{{ url_for('shuangseqiu.page') }}">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="9" cy="12" r="6" fill="currentColor" opacity=".9"/>
+          <circle cx="15" cy="12" r="6" fill="currentColor" opacity=".55"/>
+        </svg>
+        <span>双色球</span>
+      </a>
+      <a class="nav-item {{ 'active' if active == 'dlt' }}" href="{{ url_for('daletou.page') }}">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"
+                fill="currentColor" opacity=".85"/>
+        </svg>
+        <span>超级大乐透</span>
+      </a>
+      <a class="nav-item {{ 'active' if active == 'zc' }}" href="{{ url_for('zuqiu.page') }}">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 7.2l3.4 2.5-1.3 4h-4.2l-1.3-4z" fill="currentColor" opacity=".85"/>
+        </svg>
+        <span>足彩</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">数据仅供学习参考</div>
+  </aside>
+
+  <main class="main">
+    {% block content %}{% endblock %}
+  </main>
+</div>
+{% block scripts %}{% endblock %}
+</body>
+</html>

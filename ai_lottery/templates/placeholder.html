@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}{{ lottery_name }} · 彩票分析{% endblock %}
+
+{% block content %}
+<header class="page-head">
+  <div>
+    <h1>{{ lottery_name }}</h1>
+    <p>{{ description }}</p>
+  </div>
+</header>
+
+<section class="panel placeholder accent-{{ accent }}">
+  <div class="placeholder-icon">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <h2>功能开发中</h2>
+  <p>该页面将展示 {{ lottery_name }} 的历史数据、中奖号码与可视化分析图表。</p>
+  <a class="placeholder-link" href="{{ url_for('shuangseqiu.page') }}">先去查看双色球分析 →</a>
+</section>
+{% endblock %}

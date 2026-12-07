@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% block title %}双色球 · 彩票分析{% endblock %}
+
+{% block head %}
+<script src="{{ url_for('static', filename='vendor/plotly.min.js') }}"></script>
+{% endblock %}
+
+{% block content %}
+<header class="page-head">
+  <div>
+    <h1>双色球</h1>
+    <p>历史开奖数据与号码统计分析 · 共 {{ stats.total }} 期</p>
+  </div>
+  <div class="head-badge">最新一期 {{ latest.issue }} 期 · {{ latest.date }}</div>
+</header>
+
+<section class="stat-grid">
+  <article class="stat-card">
+    <span class="stat-label">统计期数</span>
+    <span class="stat-value">{{ stats.total }}<small>期</small></span>
+    <span class="stat-sub">历史开奖记录</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-label">最热红球</span>
+    <span class="stat-value"><span class="ball red tiny">{{ "%02d"|format(stats.hottest_red) }}</span></span>
+    <span class="stat-sub">出现 {{ stats.hottest_red_count }} 次</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-label">最热蓝球</span>
+    <span class="stat-value"><span class="ball blue tiny">{{ "%02d"|format(stats.hottest_blue) }}</span></span>
+    <span class="stat-sub">出现 {{ stats.hottest_blue_count }} 次</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-label">平均红球和值</span>
+    <span class="stat-value">{{ stats.avg_sum }}</span>
+    <span class="stat-sub">理论均值约 102</span>
+  </article>
+</section>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>最近 5 期中奖号码</h2>
+    <span class="hint">红球 ×6 · 蓝球 ×1</span>
+  </div>
+  <div class="draw-grid">
+    {% for d in recent %}
+    <article class="draw-card {{ 'is-latest' if loop.first }}">
+      <div class="draw-top">
+        <span class="issue">第 {{ d.issue }} 期</span>
+        {% if loop.first %}<span class="tag">最新</span>{% endif %}
+        <span class="date">{{ d.date }}</span>
+      </div>
+      <div class="balls">
+        {% for n in d.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+        <span class="ball-sep"></span>
+        <span class="ball blue">{{ "%02d"|format(d.blue) }}</span>
+      </div>
+      <div class="draw-foot">
+        一等奖 {{ d.first_prize_count }} 注 · 单注 {{ d.first_prize_amount|wan }}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chart-grid">
+  <div class="panel">
+    <div class="panel-head"><h2>红球号码出现频率</h2><span class="hint">号码 01-33</span></div>
+    {{ red_chart|safe }}
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>蓝球号码出现频率</h2><span class="hint">号码 01-16</span></div>
+    {{ blue_chart|safe }}
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>红球和值走势</h2><span class="hint">蓝点 = 最近 5 期</span></div>
+    {{ sum_chart|safe }}
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>红球三区分布</h2><span class="hint">全部历史占比</span></div>
+    {{ zone_chart|safe }}
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>历史开奖数据</h2>
+    <span class="hint">共 {{ table_rows|length }} 期</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>期号</th>
+          <th>开奖日期</th>
+          <th>开奖号码</th>
+          <th class="num">和值</th>
+          <th class="num">一等奖</th>
+          <th class="num">单注奖金</th>
+          <th class="num">奖池</th>
+          <th class="num">销售额</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for d in table_rows %}
+        <tr>
+          <td class="mono">{{ d.issue }}</td>
+          <td>{{ d.date }}</td>
+          <td>
+            <div class="balls small">
+              {% for n in d.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+              <span class="ball-sep"></span>
+              <span class="ball blue">{{ "%02d"|format(d.blue) }}</span>
+            </div>
+          </td>
+          <td class="num">{{ d.sum }}</td>
+          <td class="num">{{ d.first_prize_count }} 注</td>
+          <td class="num">{{ d.first_prize_amount|wan }}</td>
+          <td class="num">{{ d.pool|yi }}</td>
+          <td class="num">{{ d.sales|yi }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if note %}<p class="note">{{ note }}</p>{% endif %}
+</section>
+{% endblock %}
