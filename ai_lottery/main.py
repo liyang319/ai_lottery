@@ -12,6 +12,7 @@ app = Flask(__name__)
 app.register_blueprint(shuangseqiu.bp)
 app.register_blueprint(daletou.bp)
 app.register_blueprint(zuqiu.bp)
+ensure_plotly_js(app)
 
 
 @app.route("/")
@@ -35,7 +36,6 @@ def format_money(value):
 
 
 if __name__ == "__main__":
-    ensure_plotly_js(app)
     url = "http://127.0.0.1:8000"
     threading.Timer(1.2, lambda: webbrowser.open(url)).start()
     print(f"彩票分析软件已启动：{url}")

@@ -43,21 +43,23 @@
     <h2>最近 5 期中奖号码</h2>
     <span class="hint">红球 ×6 · 蓝球 ×1</span>
   </div>
-  <div class="draw-grid">
+  <div class="draw-list">
     {% for d in recent %}
-    <article class="draw-card {{ 'is-latest' if loop.first }}">
-      <div class="draw-top">
-        <span class="issue">第 {{ d.issue }} 期</span>
-        {% if loop.first %}<span class="tag">最新</span>{% endif %}
-        <span class="date">{{ d.date }}</span>
+    <article class="draw-row {{ 'is-latest' if loop.first }}">
+      <div class="draw-meta">
+        <div class="draw-issue">
+          第 {{ d.issue }} 期
+          {% if loop.first %}<span class="tag">最新</span>{% endif %}
+        </div>
+        <div class="draw-date">{{ d.date }}</div>
       </div>
       <div class="balls">
         {% for n in d.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
         <span class="ball-sep"></span>
         <span class="ball blue">{{ "%02d"|format(d.blue) }}</span>
       </div>
-      <div class="draw-foot">
-        一等奖 {{ d.first_prize_count }} 注 · 单注 {{ d.first_prize_amount|wan }}
+      <div class="draw-prize">
+        一等奖 {{ d.first_prize_count }} 注<br>单注 {{ d.first_prize_amount|wan }}
       </div>
     </article>
     {% endfor %}
@@ -66,20 +68,28 @@
 
 <section class="chart-grid">
   <div class="panel">
-    <div class="panel-head"><h2>红球号码出现频率</h2><span class="hint">号码 01-33</span></div>
+    <div class="panel-head"><h2>红球热度分布</h2><span class="hint">各号码出现频次统计</span></div>
     {{ red_chart|safe }}
   </div>
   <div class="panel">
-    <div class="panel-head"><h2>蓝球号码出现频率</h2><span class="hint">号码 01-16</span></div>
+    <div class="panel-head"><h2>蓝球出现频率</h2><span class="hint">蓝球号码分布情况</span></div>
     {{ blue_chart|safe }}
   </div>
   <div class="panel">
-    <div class="panel-head"><h2>红球和值走势</h2><span class="hint">蓝点 = 最近 5 期</span></div>
+    <div class="panel-head"><h2>红球和值走势</h2><span class="hint">虚线 = 平均值 · 蓝点 = 最近 5 期</span></div>
     {{ sum_chart|safe }}
   </div>
   <div class="panel">
-    <div class="panel-head"><h2>红球三区分布</h2><span class="hint">全部历史占比</span></div>
+    <div class="panel-head"><h2>区间分布统计</h2><span class="hint">01-11 · 12-22 · 23-33</span></div>
     {{ zone_chart|safe }}
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>奇偶比例分布</h2><span class="hint">红球奇数:偶数统计</span></div>
+    {{ odd_even_chart|safe }}
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>大小比例分布</h2><span class="hint">小号 01-16 · 大号 17-33</span></div>
+    {{ big_small_chart|safe }}
   </div>
 </section>
 
