@@ -159,11 +159,13 @@
       <div class="combined-row">
         <span class="combined-index">{{ loop.index }}</span>
         <div class="balls preset">
-          {% for n in p.previous_red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
+          {% for n in p.previous_red %}<span class="ball red{% if n in latest.red %} hit{% endif %}">{{ "%02d"|format(n) }}</span>{% endfor %}
           <span class="ball-sep"></span>
-          <span class="ball blue">{{ "%02d"|format(p.previous_blue) }}</span>
+          <span class="ball blue{% if p.previous_blue == latest.blue %} hit{% endif %}">{{ "%02d"|format(p.previous_blue) }}</span>
         </div>
-        <div class="combined-meta">上期奖金 {{ p.current_prize|money }} 元</div>
+        <div class="combined-meta">
+          命中 <b>{{ p.previous_red_hits }}</b> 红 <b>{{ p.previous_blue_hit }}</b> 蓝 · 上期奖金 {{ p.current_prize|money }} 元
+        </div>
       </div>
       {% endfor %}
     </div>

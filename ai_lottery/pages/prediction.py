@@ -443,6 +443,7 @@ def build_prediction_view(draws):
 
     combined = []
     for current_group, previous_group in zip(current["combined"], previous["combined"]):
+        red_hits, blue_hit = _hits(actual, previous_group["red"], previous_group["blue"])
         combined.append(
             {
                 **current_group,
@@ -451,6 +452,8 @@ def build_prediction_view(draws):
                 "current_prize": _prize_amount(
                     actual, previous_group["red"], previous_group["blue"]
                 ),
+                "previous_red_hits": red_hits,
+                "previous_blue_hit": blue_hit,
             }
         )
 
