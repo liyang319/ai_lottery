@@ -515,6 +515,59 @@ th.num, td.num {
   line-height: 1.6;
 }
 
+.strategy-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.pick-check {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  accent-color: var(--red);
+  cursor: pointer;
+}
+
+.strategy-card:has(.pick-check:checked),
+.combined-card:has(.pick-check:checked) {
+  border-color: #fca5a5;
+  background: #fffafa;
+}
+
+.panel-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.copy-btn {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px -8px rgba(239, 68, 68, 0.8);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.copy-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.copy-btn:disabled {
+  background: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
 .number-line {
   display: flex;
   flex-direction: column;
@@ -731,6 +784,13 @@ th.num, td.num {
 }
 
 @media (max-width: 760px) {
+  .panel-head { flex-wrap: wrap; }
+
+  .panel-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
   .draw-row { flex-wrap: wrap; gap: 12px; }
 
   .combined-row { flex-wrap: wrap; gap: 10px; }

@@ -96,7 +96,10 @@
 <section class="panel strategy-panel">
   <div class="panel-head">
     <h2>选号策略与预测</h2>
-    <span class="hint">上期预测对照第 {{ prediction.latest_issue }} 期开奖 · {{ prediction.strategies|length }} 种策略</span>
+    <div class="panel-actions">
+      <span class="hint">上期预测对照第 {{ prediction.latest_issue }} 期开奖 · {{ prediction.strategies|length }} 种策略</span>
+      <button id="copySelected" class="copy-btn" type="button" disabled>复制选择号码</button>
+    </div>
   </div>
   <p class="disclaimer">
     彩票开奖为独立随机事件，号码由历史统计规则生成，仅供娱乐参考。上期中奖金额 = 上期预测号码对照第 {{ prediction.latest_issue }} 期开奖结果的奖金；累计中奖金额 = 程序首次运行后，每期上期预测号码兑奖结果的累加（当前已累计 {{ prediction.tracked_periods }} 期，不回填运行前的历史期次），未扣除购彩成本。
@@ -106,7 +109,10 @@
     {% for s in prediction.strategies %}
     <article class="strategy-card">
       <div class="strategy-head">
-        <h3>{{ s.name }}</h3>
+        <div class="strategy-title">
+          <input type="checkbox" class="pick-check" aria-label="选择 {{ s.name }}">
+          <h3>{{ s.name }}</h3>
+        </div>
         <span class="strategy-tag {{ s.tag_class }}">{{ s.category }}</span>
       </div>
       <p class="strategy-desc">{{ s.description }}</p>
@@ -120,7 +126,7 @@
       </div>
       <div class="number-line">
         <span class="number-label current">本期预测</span>
-        <div class="balls preset">
+        <div class="balls preset current-numbers">
           {% for n in s.red %}<span class="ball red">{{ "%02d"|format(n) }}</span>{% endfor %}
           <span class="ball-sep"></span>
           <span class="ball blue">{{ "%02d"|format(s.blue) }}</span>
@@ -142,7 +148,10 @@
 
   <article class="combined-card">
     <div class="strategy-head">
-      <h3>综合推荐</h3>
+      <div class="strategy-title">
+        <input type="checkbox" class="pick-check" aria-label="选择综合推荐" checked>
+        <h3>综合推荐</h3>
+      </div>
       <span class="strategy-tag combo">加权评分 + 结构过滤</span>
     </div>
     <p class="strategy-desc">
@@ -171,7 +180,7 @@
     </div>
 
     <div class="combined-set-label">本期综合推荐（待开奖）</div>
-    <div class="combined-list">
+    <div class="combined-list combined-current-list">
       {% for p in prediction.combined %}
       <div class="combined-row">
         <span class="combined-index">{{ loop.index }}</span>
@@ -232,4 +241,86 @@
   </div>
   {% if note %}<p class="note">{{ note }}</p>{% endif %}
 </section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+  const button = document.getElementById('copySelected');
+  if (!button) return;
+
+  const checkboxes = () => Array.from(document.querySelectorAll('.pick-check'));
+
+  function ballsText(container) {
+    const reds = Array.from(container.querySelectorAll('.ball.red'))
+      .map(el => el.textContent.trim());
+    const blue = container.querySelector('.ball.blue');
+    return reds.join(' ') + ' + ' + (blue ? blue.textContent.trim() : '');
+  }
+
+  function collect() {
+    const blocks = [];
+    let groups = 0;
+    checkboxes().forEach(box => {
+      if (!box.checked) return;
+      const card = box.closest('.strategy-card, .combined-card');
+      if (!card) return;
+      if (card.classList.contains('combined-card')) {
+        const rows = Array.from(card.querySelectorAll('.combined-current-list .combined-row'));
+        if (!rows.length) return;
+        blocks.push(['综合推荐', ...rows.map(row => ballsText(row))].join('\n'));
+        groups += rows.length;
+      } else {
+        const name = card.querySelector('.strategy-head h3').textContent.trim();
+        const numbers = card.querySelector('.current-numbers');
+        if (!numbers) return;
+        blocks.push(`${name}\n${ballsText(numbers)}`);
+        groups += 1;
+      }
+    });
+    return { text: blocks.join('\n'), groups };
+  }
+
+  function fallbackCopy(text) {
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-999px';
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand('copy');
+    document.body.removeChild(area);
+  }
+
+  function updateButton() {
+    button.disabled = !checkboxes().some(box => box.checked);
+  }
+
+  document.addEventListener('change', event => {
+    if (event.target.classList.contains('pick-check')) updateButton();
+  });
+
+  button.addEventListener('click', async () => {
+    const { text, groups } = collect();
+    if (!groups) return;
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        fallbackCopy(text);
+      }
+      const original = button.textContent;
+      button.textContent = `已复制 ${groups} 组`;
+      setTimeout(() => { button.textContent = original; }, 1500);
+    } catch (error) {
+      const original = button.textContent;
+      button.textContent = '复制失败';
+      setTimeout(() => { button.textContent = original; }, 1500);
+    }
+  });
+
+  updateButton();
+})();
+</script>
 {% endblock %}
