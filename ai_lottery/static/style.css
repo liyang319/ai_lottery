@@ -705,6 +705,210 @@ th.num, td.num {
   text-align: right;
 }
 
+/* ---------- 足彩 ---------- */
+.head-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ghost-btn {
+  padding: 7px 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--card);
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.ghost-btn:hover {
+  border-color: #cbd5e1;
+  color: var(--text);
+}
+
+.warning {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+}
+
+.stat-value.text {
+  font-size: 21px;
+  letter-spacing: 0;
+}
+
+.match-panel { padding: 18px 20px; }
+
+.match-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.match-row {
+  display: grid;
+  grid-template-columns: 148px minmax(230px, 1.3fr) minmax(180px, 1fr) minmax(180px, 1fr) 58px;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fbfcfe;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.match-row:hover {
+  border-color: #dbe3ef;
+  box-shadow: 0 10px 24px -20px rgba(15, 23, 42, 0.5);
+}
+
+.match-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.match-num {
+  color: var(--red-deep);
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.league-pill {
+  align-self: flex-start;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #eef2f7;
+  color: #475569;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.match-kickoff {
+  color: var(--muted);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.match-teams {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.match-teams .team {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.match-teams .team.home {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.match-teams .team.away {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.match-teams .team b {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: 13.5px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.match-teams .team small {
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+.vs {
+  flex: 0 0 auto;
+  color: #cbd5e1;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.odds-block {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.odds-title {
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+.odds {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.odd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 5px 6px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.odd em {
+  color: var(--muted);
+  font-style: normal;
+  font-size: 9.5px;
+  font-weight: 500;
+}
+
+.status-tag {
+  justify-self: end;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-tag.on { background: #ecfdf5; color: #059669; }
+.status-tag.off { background: #f1f5f9; color: #94a3b8; }
+
+.empty-state {
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.empty-state h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.empty-state p {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
 /* ---------- 占位页 ---------- */
 .placeholder {
   display: flex;
@@ -812,4 +1016,42 @@ th.num, td.num {
     flex: 1 0 100%;
     text-align: left;
   }
+}
+
+@media (max-width: 1100px) {
+  .match-row {
+    grid-template-columns: 150px minmax(0, 1fr);
+    grid-template-areas:
+      "meta teams"
+      "had hhad"
+      "status status";
+  }
+
+  .match-meta { grid-area: meta; }
+  .match-teams { grid-area: teams; }
+  .odds-block.had { grid-area: had; }
+  .odds-block.hhad { grid-area: hhad; }
+  .match-row .status-tag { grid-area: status; justify-self: start; }
+}
+
+@media (max-width: 700px) {
+  .match-row {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "meta"
+      "teams"
+      "had"
+      "hhad"
+      "status";
+    gap: 12px;
+  }
+
+  .match-meta {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .league-pill { align-self: auto; }
 }

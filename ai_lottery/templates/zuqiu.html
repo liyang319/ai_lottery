@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block title %}足彩 · 彩票分析{% endblock %}
+
+{% block content %}
+<header class="page-head">
+  <div>
+    <h1>足彩</h1>
+    <p>竞彩足球 · 当前竞猜场次与赔率</p>
+  </div>
+  <div class="head-actions">
+    {% if data %}
+    <span class="head-badge">数据更新 {{ data.updated_at }}</span>
+    {% endif %}
+    <a class="ghost-btn" href="{{ url_for('zuqiu.page', refresh=1) }}">刷新数据</a>
+  </div>
+</header>
+
+{% if error and not data %}
+<section class="panel empty-state">
+  <h2>暂时无法获取竞彩足球数据</h2>
+  <p>{{ error }}</p>
+  <a class="ghost-btn" href="{{ url_for('zuqiu.page', refresh=1) }}">重新获取</a>
+</section>
+{% elif data %}
+{% if data.stale %}
+<p class="warning">实时数据获取失败，当前显示缓存数据（更新于 {{ data.updated_at }}）：{{ data.error }}</p>
+{% endif %}
+
+<section class="stat-grid">
+  <article class="stat-card">
+    <span class="stat-label">当前场次</span>
+    <span class="stat-value">{{ data.total }}<small>场</small></span>
+    <span class="stat-sub">在售 {{ data.selling }} 场</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-label">覆盖联赛</span>
+    <span class="stat-value">{{ data.leagues }}<small>个</small></span>
+    <span class="stat-sub">当前竞猜范围</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-label">比赛日</span>
+    <span class="stat-value">{{ data.days }}<small>天</small></span>
+    <span class="stat-sub">按销售日分组</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-label">最早开赛</span>
+    <span class="stat-value text">{{ data.earliest }}</span>
+    <span class="stat-sub">北京时间</span>
+  </article>
+</section>
+
+{% for group in data.groups %}
+<section class="panel match-panel">
+  <div class="panel-head">
+    <h2>{{ group.date }} · {{ group.weekday }}</h2>
+    <span class="hint">{{ group.matches|length }} 场</span>
+  </div>
+  <div class="match-list">
+    {% for m in group.matches %}
+    <article class="match-row">
+      <div class="match-meta">
+        <span class="match-num">{{ m.num }}</span>
+        <span class="league-pill">{{ m.league }}</span>
+        <span class="match-kickoff">{{ m.date[5:] }} {{ m.time }}</span>
+      </div>
+
+      <div class="match-teams">
+        <span class="team home">
+          <b>{{ m.home }}</b>
+          <small>{{ m.home_rank }}</small>
+        </span>
+        <span class="vs">VS</span>
+        <span class="team away">
+          <b>{{ m.away }}</b>
+          <small>{{ m.away_rank }}</small>
+        </span>
+      </div>
+
+      <div class="odds-block had">
+        <span class="odds-title">胜平负{% if not m.had_available %} · 未开售{% endif %}</span>
+        <div class="odds">
+          <span class="odd"><em>胜</em>{{ m.had.h }}</span>
+          <span class="odd"><em>平</em>{{ m.had.d }}</span>
+          <span class="odd"><em>负</em>{{ m.had.a }}</span>
+        </div>
+      </div>
+
+      <div class="odds-block hhad">
+        <span class="odds-title">让球 {{ m.hhad.line }}</span>
+        <div class="odds">
+          <span class="odd"><em>胜</em>{{ m.hhad.h }}</span>
+          <span class="odd"><em>平</em>{{ m.hhad.d }}</span>
+          <span class="odd"><em>负</em>{{ m.hhad.a }}</span>
+        </div>
+      </div>
+
+      <span class="status-tag {{ 'on' if m.selling else 'off' }}">{{ m.status_text }}</span>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<p class="note">数据来源：中国体彩网竞彩足球官方接口。赔率实时变动，仅供参考，以实际销售为准。</p>
+{% endif %}
+{% endblock %}
