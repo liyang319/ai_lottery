@@ -82,7 +82,7 @@
       </div>
 
       <div class="market-grid">
-        <section class="market">
+        <section class="market market-had">
           <div class="market-head">
             <span>胜平负</span>
             {% if not m.had_available %}<em>未开售</em>{% endif %}
@@ -94,7 +94,7 @@
           </div>
         </section>
 
-        <section class="market">
+        <section class="market market-hhad">
           <div class="market-head">
             <span>让球{% if m.hhad.line %} {{ m.hhad.line }}{% endif %}</span>
             {% if not m.hhad_available %}<em>未开售</em>{% endif %}
@@ -106,7 +106,7 @@
           </div>
         </section>
 
-        <section class="market">
+        <section class="market market-hafu">
           <div class="market-head">
             <span>半全场</span>
             {% if not m.hafu_available %}<em>未开售</em>{% endif %}
@@ -118,7 +118,7 @@
           </div>
         </section>
 
-        <section class="market">
+        <section class="market market-ttg">
           <div class="market-head">
             <span>总进球</span>
             {% if not m.ttg_available %}<em>未开售</em>{% endif %}
@@ -130,7 +130,7 @@
           </div>
         </section>
 
-        <section class="market wide">
+        <section class="market wide market-crs">
           <div class="market-head">
             <span>比分</span>
             {% if not m.crs_available %}<em>未开售</em>{% endif %}
