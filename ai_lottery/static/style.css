@@ -842,7 +842,28 @@ th.num, td.num {
   font-weight: 700;
 }
 
-.match-top .status-tag { margin-left: auto; }
+.match-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.match-actions .status-tag { margin-left: 0; }
+
+.history-btn {
+  padding: 4px 10px;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.history-btn:hover { background: #dbeafe; }
 
 .market-grid {
   display: grid;
@@ -1107,7 +1128,187 @@ th.num, td.num {
 
   .match-teams { min-width: 100%; }
 
-  .match-top .status-tag { margin-left: 0; }
+  .match-actions { margin-left: 0; }
 
   .score-chips .chip { min-width: 54px; }
+
+  .history-grid { grid-template-columns: 1fr; }
+
+  .modal { padding: 12px; }
+
+  .modal-panel { padding: 16px; max-height: 90vh; }
+
+  .history-head { flex-direction: column; gap: 6px; }
+
+  .history-summary { align-items: flex-start; }
+}
+
+/* ---------- 历史数据弹窗 ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.modal[hidden] { display: none; }
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.modal-panel {
+  position: relative;
+  width: min(920px, 100%);
+  max-height: 86vh;
+  overflow: auto;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 30px 80px -30px rgba(15, 23, 42, 0.6);
+}
+
+.modal-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  background: #ffffff;
+}
+
+.modal-head h2 {
+  margin: 0 0 2px;
+  font-size: 18px;
+}
+
+.modal-head p { margin: 0; }
+
+.modal-close {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border: none;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.modal-body { padding-top: 14px; }
+
+body.modal-open { overflow: hidden; }
+
+.history-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.history-card {
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fbfcfe;
+}
+
+.history-grid .history-card { margin-bottom: 0; }
+
+.history-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.history-head h3 {
+  margin: 0 0 2px;
+  font-size: 14px;
+}
+
+.history-head .hint { margin: 0; }
+
+.history-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  color: var(--text-2);
+  font-size: 11.5px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+}
+
+.history-table th {
+  padding: 6px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-weight: 500;
+  text-align: left;
+}
+
+.history-table td {
+  padding: 6px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--text-2);
+}
+
+.history-table tr:last-child td { border-bottom: none; }
+
+.history-table .score {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-table .venue { color: var(--muted); }
+
+.res {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.res.win { background: #dcfce7; color: #15803d; }
+.res.draw { background: #f1f5f9; color: #64748b; }
+.res.loss { background: #fee2e2; color: #b91c1c; }
+
+.history-loading,
+.history-empty {
+  padding: 18px 6px;
+  color: var(--muted);
+  font-size: 12.5px;
+  text-align: center;
+}
+
+.history-note {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
 }
