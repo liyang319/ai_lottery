@@ -50,6 +50,27 @@
   </article>
 </section>
 
+<section class="panel ai-panel">
+  <div class="panel-head">
+    <h2>AI 预测（DeepSeek）</h2>
+    <span class="hint" id="aiKeyStatus">正在读取密钥状态…</span>
+  </div>
+  <div class="ai-controls">
+    <input id="aiKeyInput" class="ai-key-input" type="password"
+           placeholder="输入 DeepSeek API Key（sk-...）" autocomplete="off">
+    <button id="aiSaveKey" class="ai-btn ghost" type="button">保存</button>
+    <button id="aiPredict" class="ai-btn primary" type="button" disabled>预测比赛结果</button>
+    <span class="ai-progress" id="aiProgress"></span>
+  </div>
+  <div class="ai-legend">
+    <span>预测概率颜色：</span>
+    <span class="legend-item"><i class="dot high"></i>高 ≥ 40%</span>
+    <span class="legend-item"><i class="dot mid"></i>中 25%–40%</span>
+    <span class="legend-item"><i class="dot low"></i>低 &lt; 25%</span>
+    <span class="hint">预测由 DeepSeek 生成，仅供娱乐参考；API Key 仅保存在本机。</span>
+  </div>
+</section>
+
 {% for group in data.groups %}
 <section class="panel match-panel">
   <div class="panel-head">
@@ -58,7 +79,7 @@
   </div>
   <div class="match-list">
     {% for m in group.matches %}
-    <article class="match-card">
+    <article class="match-card" data-num="{{ m.num }}">
       <div class="match-top">
         <div class="match-meta">
           <span class="match-num">{{ m.num }}</span>
@@ -94,9 +115,9 @@
             {% if not m.had_available %}<em>未开售</em>{% endif %}
           </div>
           <div class="odds three">
-            <span class="chip"><em>胜</em><b>{{ m.had.h }}</b></span>
-            <span class="chip"><em>平</em><b>{{ m.had.d }}</b></span>
-            <span class="chip"><em>负</em><b>{{ m.had.a }}</b></span>
+            <span class="chip" data-market="had" data-label="胜"><em>胜</em><b>{{ m.had.h }}</b></span>
+            <span class="chip" data-market="had" data-label="平"><em>平</em><b>{{ m.had.d }}</b></span>
+            <span class="chip" data-market="had" data-label="负"><em>负</em><b>{{ m.had.a }}</b></span>
           </div>
         </section>
 
@@ -106,9 +127,9 @@
             {% if not m.hhad_available %}<em>未开售</em>{% endif %}
           </div>
           <div class="odds three">
-            <span class="chip"><em>胜</em><b>{{ m.hhad.h }}</b></span>
-            <span class="chip"><em>平</em><b>{{ m.hhad.d }}</b></span>
-            <span class="chip"><em>负</em><b>{{ m.hhad.a }}</b></span>
+            <span class="chip" data-market="hhad" data-label="胜"><em>胜</em><b>{{ m.hhad.h }}</b></span>
+            <span class="chip" data-market="hhad" data-label="平"><em>平</em><b>{{ m.hhad.d }}</b></span>
+            <span class="chip" data-market="hhad" data-label="负"><em>负</em><b>{{ m.hhad.a }}</b></span>
           </div>
         </section>
 
@@ -119,7 +140,7 @@
           </div>
           <div class="odds nine">
             {% for item in m.hafu %}
-            <span class="chip"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+            <span class="chip" data-market="hafu" data-label="{{ item.label }}"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
             {% endfor %}
           </div>
         </section>
@@ -131,7 +152,7 @@
           </div>
           <div class="odds eight">
             {% for item in m.ttg %}
-            <span class="chip"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+            <span class="chip" data-market="ttg" data-label="{{ item.label }}"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
             {% endfor %}
           </div>
         </section>
@@ -146,7 +167,7 @@
             <span class="score-tag win">主胜</span>
             <div class="score-chips">
               {% for item in m.crs.win %}
-              <span class="chip score"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+              <span class="chip score" data-market="crs" data-label="{{ item.label }}"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
               {% endfor %}
             </div>
           </div>
@@ -155,7 +176,7 @@
             <span class="score-tag draw">平局</span>
             <div class="score-chips">
               {% for item in m.crs.draw %}
-              <span class="chip score"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+              <span class="chip score" data-market="crs" data-label="{{ item.label }}"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
               {% endfor %}
             </div>
           </div>
@@ -164,12 +185,13 @@
             <span class="score-tag loss">主负</span>
             <div class="score-chips">
               {% for item in m.crs.loss %}
-              <span class="chip score"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+              <span class="chip score" data-market="crs" data-label="{{ item.label }}"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
               {% endfor %}
             </div>
           </div>
         </section>
       </div>
+      <p class="ai-summary" hidden></p>
     </article>
     {% endfor %}
   </div>
@@ -299,6 +321,172 @@
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !modal.hidden) closeModal();
   });
+})();
+</script>
+<script>
+(function () {
+  const keyInput = document.getElementById('aiKeyInput');
+  const saveBtn = document.getElementById('aiSaveKey');
+  const predictBtn = document.getElementById('aiPredict');
+  const statusEl = document.getElementById('aiKeyStatus');
+  const progressEl = document.getElementById('aiProgress');
+  if (!keyInput || !saveBtn || !predictBtn) return;
+
+  function setProgress(text) { progressEl.textContent = text || ''; }
+
+  function setKeyStatus(data) {
+    if (!data) {
+      statusEl.textContent = '密钥状态未知';
+      predictBtn.disabled = true;
+      return;
+    }
+    if (data.configured) {
+      statusEl.textContent = `已保存（尾号 ${String(data.masked).slice(-4)}）`;
+      predictBtn.disabled = false;
+    } else {
+      statusEl.textContent = '未配置 API Key';
+      predictBtn.disabled = true;
+    }
+  }
+
+  async function loadConfig() {
+    try {
+      const res = await fetch('/zuqiu/ai/config');
+      setKeyStatus(await res.json());
+    } catch (error) {
+      statusEl.textContent = '密钥状态读取失败';
+    }
+  }
+
+  saveBtn.addEventListener('click', async () => {
+    const key = keyInput.value.trim();
+    if (!key) {
+      statusEl.textContent = '请输入 API Key';
+      return;
+    }
+    saveBtn.disabled = true;
+    try {
+      const res = await fetch('/zuqiu/ai/key', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ key }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || '保存失败');
+      keyInput.value = '';
+      setKeyStatus(data);
+      setProgress('API Key 已保存');
+    } catch (error) {
+      statusEl.textContent = error.message || '保存失败';
+    } finally {
+      saveBtn.disabled = false;
+    }
+  });
+
+  function tier(prob) {
+    return prob >= 40 ? 'high' : (prob >= 25 ? 'mid' : 'low');
+  }
+
+  function findCard(num) {
+    return Array.from(document.querySelectorAll('.match-card')).find(card => card.dataset.num === num);
+  }
+
+  function clearPredictions() {
+    document.querySelectorAll('.chip .pred-badge').forEach(badge => badge.remove());
+    document.querySelectorAll('.chip.pred-high, .chip.pred-mid, .chip.pred-low').forEach(chip => {
+      chip.classList.remove('pred-high', 'pred-mid', 'pred-low');
+    });
+    document.querySelectorAll('.ai-summary').forEach(el => {
+      el.hidden = true;
+      el.textContent = '';
+    });
+  }
+
+  function applyChip(card, market, label, prob) {
+    if (!(prob > 0)) return;
+    const chip = Array.from(card.querySelectorAll(`.chip[data-market="${market}"]`))
+      .find(el => el.dataset.label === label);
+    if (!chip) return;
+    chip.classList.remove('pred-high', 'pred-mid', 'pred-low');
+    chip.classList.add('pred-' + tier(prob));
+    let badge = chip.querySelector('.pred-badge');
+    if (!badge) {
+      badge = document.createElement('span');
+      badge.className = 'pred-badge';
+      chip.appendChild(badge);
+    }
+    badge.textContent = prob + '%';
+  }
+
+  function applyPrediction(num, data) {
+    const card = findCard(num);
+    if (!card) return;
+    ['had', 'hhad'].forEach(market => {
+      const values = data[market] || {};
+      Object.keys(values).forEach(label => applyChip(card, market, label, values[label]));
+    });
+    ['hafu', 'ttg', 'crs'].forEach(market => {
+      (data[market] || []).forEach(item => applyChip(card, market, item.label, item.prob));
+    });
+    const summary = card.querySelector('.ai-summary');
+    if (summary) {
+      if (data.summary) {
+        summary.hidden = false;
+        summary.textContent = 'AI：' + data.summary;
+      } else {
+        summary.hidden = true;
+        summary.textContent = '';
+      }
+    }
+  }
+
+  predictBtn.addEventListener('click', async () => {
+    const cards = Array.from(document.querySelectorAll('.match-card[data-num]'));
+    if (!cards.length) return;
+    clearPredictions();
+    predictBtn.disabled = true;
+    const queue = cards.map(card => card.dataset.num);
+    const total = queue.length;
+    let done = 0;
+    let failed = 0;
+    let fatal = '';
+    setProgress(`正在预测 0/${total}`);
+
+    async function worker() {
+      while (queue.length && !fatal) {
+        const num = queue.shift();
+        try {
+          const res = await fetch('/zuqiu/ai/predict', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ match_num: num }),
+          });
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error || '预测失败');
+          applyPrediction(num, data);
+        } catch (error) {
+          failed += 1;
+          const message = error.message || String(error);
+          if (/API Key|余额|认证/.test(message)) {
+            fatal = message;
+            queue.length = 0;
+          }
+        }
+        done += 1;
+        setProgress(`正在预测 ${done}/${total}` + (failed ? `（失败 ${failed}）` : ''));
+      }
+    }
+
+    await Promise.all([worker(), worker(), worker()]);
+    if (fatal) {
+      setProgress('预测中止：' + fatal);
+    } else {
+      setProgress(`预测完成：成功 ${done - failed} 场` + (failed ? `，失败 ${failed} 场` : ''));
+    }
+    predictBtn.disabled = false;
+  });
+
+  loadConfig();
 })();
 </script>
 {% endblock %}

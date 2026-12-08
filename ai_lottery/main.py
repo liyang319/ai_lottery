@@ -1,5 +1,6 @@
 """彩票分析软件入口：Flask 提供网页界面，左侧导航切换各彩票页面。"""
 
+import socket
 import threading
 import webbrowser
 
@@ -36,9 +37,24 @@ def format_money(value):
     return f"{value:,}"
 
 
+def _find_free_port(preferred=8000, attempts=10):
+    for port in range(preferred, preferred + attempts):
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
+            sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            try:
+                sock.bind(("127.0.0.1", port))
+            except OSError:
+                continue
+            return port
+    raise RuntimeError(f"端口 {preferred}-{preferred + attempts - 1} 均被占用")
+
+
 if __name__ == "__main__":
     refresh_latest()
-    url = "http://127.0.0.1:8000"
+    port = _find_free_port(8000)
+    url = f"http://127.0.0.1:{port}"
+    if port != 8000:
+        print(f"端口 8000 已被占用，改用 {port}")
     threading.Timer(1.2, lambda: webbrowser.open(url)).start()
     print(f"彩票分析软件已启动：{url}")
-    app.run(host="127.0.0.1", port=8000, debug=False)
+    app.run(host="127.0.0.1", port=port, debug=False, threaded=True)

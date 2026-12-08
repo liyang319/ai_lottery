@@ -4,6 +4,7 @@ import csv
 import io
 import re
 import ssl
+import threading
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -109,6 +110,7 @@ CSV_NAME_TO_CN = {name: cn for cn, spec in TEAMS.items() for name in spec["csv"]
 _STANDINGS_CACHE = {}
 _HISTORY_CACHE = {}
 _CL_MEMORY = {}
+_DOWNLOAD_LOCK = threading.Lock()
 
 
 def current_season():
@@ -123,21 +125,22 @@ def _ssl_context():
 
 def _download(url, path, ttl):
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists() and time.time() - path.stat().st_mtime < ttl:
-        return path.read_text(encoding="utf-8-sig", errors="replace")
-    headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
-    try:
-        request = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(request, timeout=20, context=_ssl_context()) as response:
-            text = response.read().decode("utf-8-sig", errors="replace")
-        tmp = path.with_suffix(".tmp")
-        tmp.write_text(text, encoding="utf-8")
-        tmp.replace(path)
-        return text
-    except Exception:
-        if path.exists():
+    with _DOWNLOAD_LOCK:
+        if path.exists() and time.time() - path.stat().st_mtime < ttl:
             return path.read_text(encoding="utf-8-sig", errors="replace")
-        raise
+        headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+        try:
+            request = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(request, timeout=20, context=_ssl_context()) as response:
+                text = response.read().decode("utf-8-sig", errors="replace")
+            tmp = path.with_suffix(".tmp")
+            tmp.write_text(text, encoding="utf-8")
+            tmp.replace(path)
+            return text
+        except Exception:
+            if path.exists():
+                return path.read_text(encoding="utf-8-sig", errors="replace")
+            raise
 
 
 def _league_rows(league, season=None):
