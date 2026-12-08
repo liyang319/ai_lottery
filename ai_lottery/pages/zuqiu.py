@@ -56,6 +56,7 @@ def ai_predict():
         return jsonify({"error": "请先保存 DeepSeek API Key"}), 400
     payload = request.get_json(silent=True) or {}
     match_num = str(payload.get("match_num") or "").strip()
+    force = bool(payload.get("force"))
     if not match_num:
         return jsonify({"error": "缺少比赛编号"}), 400
     data = get_current_matches()
@@ -67,6 +68,6 @@ def ai_predict():
         return jsonify({"error": "未找到该场比赛，请刷新页面后重试"}), 404
     history = build_history(match["home"], match["away"])
     try:
-        return jsonify(football_ai.predict_match(match, history, api_key))
+        return jsonify(football_ai.predict_match(match, history, api_key, force=force))
     except Exception as exc:
         return jsonify({"error": str(exc)}), 502

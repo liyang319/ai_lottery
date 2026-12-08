@@ -60,6 +60,7 @@
            placeholder="输入 DeepSeek API Key（sk-...）" autocomplete="off">
     <button id="aiSaveKey" class="ai-btn ghost" type="button">保存</button>
     <button id="aiPredict" class="ai-btn primary" type="button" disabled>预测比赛结果</button>
+    <button id="aiRepredict" class="ai-btn ghost" type="button" disabled>重新预测</button>
     <span class="ai-progress" id="aiProgress"></span>
   </div>
   <div class="ai-legend">
@@ -329,9 +330,10 @@
   const keyInput = document.getElementById('aiKeyInput');
   const saveBtn = document.getElementById('aiSaveKey');
   const predictBtn = document.getElementById('aiPredict');
+  const repredictBtn = document.getElementById('aiRepredict');
   const statusEl = document.getElementById('aiKeyStatus');
   const progressEl = document.getElementById('aiProgress');
-  if (!keyInput || !saveBtn || !predictBtn) return;
+  if (!keyInput || !saveBtn || !predictBtn || !repredictBtn) return;
 
   function setProgress(text) { progressEl.textContent = text || ''; }
 
@@ -339,14 +341,17 @@
     if (!data) {
       statusEl.textContent = '密钥状态未知';
       predictBtn.disabled = true;
+      repredictBtn.disabled = true;
       return;
     }
     if (data.configured) {
       statusEl.textContent = `已保存（尾号 ${String(data.masked).slice(-4)}）`;
       predictBtn.disabled = false;
+      repredictBtn.disabled = false;
     } else {
       statusEl.textContent = '未配置 API Key';
       predictBtn.disabled = true;
+      repredictBtn.disabled = true;
     }
   }
 
@@ -441,17 +446,19 @@
     }
   }
 
-  predictBtn.addEventListener('click', async () => {
+  async function runPredictions(force) {
     const cards = Array.from(document.querySelectorAll('.match-card[data-num]'));
     if (!cards.length) return;
     clearPredictions();
     predictBtn.disabled = true;
+    repredictBtn.disabled = true;
     const queue = cards.map(card => card.dataset.num);
     const total = queue.length;
     let done = 0;
     let failed = 0;
     let fatal = '';
-    setProgress(`正在预测 0/${total}`);
+    const verb = force ? '正在重新预测' : '正在预测';
+    setProgress(`${verb} 0/${total}`);
 
     async function worker() {
       while (queue.length && !fatal) {
@@ -460,7 +467,7 @@
           const res = await fetch('/zuqiu/ai/predict', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ match_num: num }),
+            body: JSON.stringify({ match_num: num, force }),
           });
           const data = await res.json();
           if (!res.ok) throw new Error(data.error || '预测失败');
@@ -474,7 +481,7 @@
           }
         }
         done += 1;
-        setProgress(`正在预测 ${done}/${total}` + (failed ? `（失败 ${failed}）` : ''));
+        setProgress(`${verb} ${done}/${total}` + (failed ? `（失败 ${failed}）` : ''));
       }
     }
 
@@ -482,9 +489,16 @@
     if (fatal) {
       setProgress('预测中止：' + fatal);
     } else {
-      setProgress(`预测完成：成功 ${done - failed} 场` + (failed ? `，失败 ${failed} 场` : ''));
+      setProgress(`${force ? '重新预测' : '预测'}完成：成功 ${done - failed} 场` + (failed ? `，失败 ${failed} 场` : ''));
     }
     predictBtn.disabled = false;
+    repredictBtn.disabled = false;
+  }
+
+  predictBtn.addEventListener('click', () => runPredictions(false));
+  repredictBtn.addEventListener('click', () => {
+    if (!confirm('重新预测会跳过缓存并重新调用 DeepSeek（消耗 API 额度），确定继续？')) return;
+    runPredictions(true);
   });
 
   loadConfig();

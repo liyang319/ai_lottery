@@ -90,7 +90,7 @@ def _form_text(team):
     if not team or not team.get("form"):
         return f"{team['name'] if team else '未知'}：暂无近期战绩"
     rows = [
-        f"{item['date']} {item['venue']} {item['opponent']} {item['score']} {item['result']}"
+        f"{item['date']} {item.get('competition', '')} {item['venue']} {item['opponent']} {item['score']} {item['result']}"
         for item in team["form"]
     ]
     return (
@@ -145,7 +145,7 @@ def _prompt(match, history):
 - 半全场：{hafu_odds}
 - 总进球：{ttg_odds}
 - 比分：{crs_odds}
-近期战绩（国内联赛最近5场）：
+近期战绩（国内联赛及本赛季欧冠，最近 10 场）：
 - {_form_text(history.get('home'))}
 - {_form_text(history.get('away'))}
 历史交锋：{_h2h_text(history.get('h2h'))}
@@ -352,11 +352,11 @@ def _save_disk_cache():
         pass
 
 
-def predict_match(match, history, api_key):
+def predict_match(match, history, api_key, force=False):
     _load_disk_cache()
     cache_key = _cache_key(match)
     cached = _CACHE.get(cache_key)
-    if cached and time.time() - cached[0] < CACHE_TTL:
+    if not force and cached and time.time() - cached[0] < CACHE_TTL:
         return {**cached[1], "cached": True}
 
     prompt = _prompt(match, history)
