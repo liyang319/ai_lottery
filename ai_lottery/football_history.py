@@ -25,10 +25,29 @@ HISTORY_TTL = 600
 LEAGUE_LABELS = {
     "E0": "英超", "SP1": "西甲", "I1": "意甲", "D1": "德甲", "F1": "法甲",
     "N1": "荷甲", "P1": "葡超", "B1": "比甲", "T1": "土超", "G1": "希腊超",
-    "SC0": "苏超", "AUT": "奥甲", "NOR": "挪超", "CZ1": "捷甲",
+    "SC0": "苏超", "AUT": "奥甲", "NOR": "挪超", "CZ1": "捷甲", "AZ1": "阿塞拜疆超",
 }
 EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超"}
 CZ_URL = "https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2026-27_cz1.txt"
+SOCCERWAY_PAGES = {
+    "AZ1": ("https://www.soccerway.com/azerbaijan/premier-league/", "阿塞拜疆超"),
+    "CL": ("https://www.soccerway.com/europe/champions-league/", "欧冠"),
+}
+SOCCERWAY_TTL = 6 * 3600
+AZ_TEAM_CN = {
+    "Sabah FC": "萨巴赫",
+    "Araz": "阿拉兹",
+    "Gabala": "加巴拉",
+    "Imisli FK": "伊米斯利",
+    "Kapaz": "卡帕兹",
+    "Neftci Baku": "内夫特奇",
+    "Qarabag": "卡拉巴赫",
+    "Safa Baku": "萨法巴库",
+    "Shamakhi": "沙马基",
+    "Sumqayit": "苏姆盖特",
+    "Turan Tovuz": "图兰托武兹",
+    "Zira": "兹拉",
+}
 
 # 队名映射：中文 -> 联赛代码、CSV 中的英文名、欧冠数据中的英文关键字
 TEAMS = {
@@ -102,14 +121,47 @@ TEAMS = {
     "LASK林茨": {"league": "AUT", "csv": ["LASK"], "cl": ["LASK"]},
     "斯拉维亚": {"league": "CZ1", "csv": ["Slavia Praha"], "cl": ["Slavia"]},
     # 数据源未覆盖联赛（仅保留欧冠交锋关键字）
-    "萨巴赫": {"league": None, "csv": [], "cl": ["Sabah"]},
+    "萨巴赫": {"league": "AZ1", "csv": ["Sabah FC"], "cl": ["Sabah"]},
 }
 
 CL_SEASON_COUNT = 5
+EXTRA_NAME_CN = {
+    # 英超
+    "Brentford": "布伦特福德", "Leeds": "利兹联", "Fulham": "富勒姆",
+    "Crystal Palace": "水晶宫", "Everton": "埃弗顿", "Ipswich": "伊普斯维奇",
+    "Brighton": "布莱顿", "Bournemouth": "伯恩茅斯", "Sunderland": "桑德兰",
+    "Nott'm Forest": "诺丁汉森林", "Hull": "赫尔城", "Coventry": "考文垂",
+    # 西甲
+    "Celta": "塞尔塔", "Getafe": "赫塔费", "Espanol": "西班牙人", "Valencia": "瓦伦西亚",
+    "Elche": "埃尔切", "La Coruna": "拉科鲁尼亚", "Ath Bilbao": "毕尔巴鄂",
+    "Alaves": "阿拉维斯", "Levante": "莱万特", "Osasuna": "奥萨苏纳",
+    "Vallecano": "巴列卡诺", "Malaga": "马拉加", "Santander": "桑坦德",
+    # 意甲
+    "Lecce": "莱切", "Cagliari": "卡利亚里", "Genoa": "热那亚", "Frosinone": "弗罗西诺内",
+    "Torino": "都灵", "Udinese": "乌迪内斯", "Parma": "帕尔马", "Monza": "蒙扎",
+    "Venezia": "威尼斯", "Sassuolo": "萨索洛", "Bologna": "博洛尼亚",
+    "Fiorentina": "佛罗伦萨", "Lazio": "拉齐奥", "Juventus": "尤文图斯",
+    # 德甲
+    "Schalke 04": "沙尔克04", "M'gladbach": "门兴", "Elversberg": "埃尔弗斯贝格",
+    "Paderborn": "帕德博恩", "Hamburg": "汉堡", "FC Koln": "科隆", "Freiburg": "弗赖堡",
+    "Hoffenheim": "霍芬海姆", "Mainz": "美因茨", "Union Berlin": "柏林联合",
+    "Werder Bremen": "云达不莱梅", "Augsburg": "奥格斯堡",
+    # 法甲
+    "Nice": "尼斯", "Rennes": "雷恩", "Brest": "布雷斯特", "Strasbourg": "斯特拉斯堡",
+    "Toulouse": "图卢兹", "Auxerre": "欧塞尔", "Angers": "昂热", "Le Havre": "勒阿弗尔",
+    "Le Mans": "勒芒", "Lorient": "洛里昂", "Paris FC": "巴黎FC", "Troyes": "特鲁瓦",
+    # 荷甲 / 葡超 / 土超 / 希腊超
+    "Willem II": "威廉二世", "Twente": "特温特", "Utrecht": "乌得勒支",
+    "AZ Alkmaar": "阿尔克马尔", "Sp Braga": "布拉加", "Guimaraes": "吉马良斯",
+    "Fenerbahce": "费内巴切", "Besiktas": "贝西克塔斯", "Trabzonspor": "特拉布宗",
+    "Olympiakos": "奥林匹亚科斯", "Panathinaikos": "帕纳辛奈科斯", "PAOK": "塞萨洛尼基",
+}
 CSV_NAME_TO_CN = {name: cn for cn, spec in TEAMS.items() for name in spec["csv"]}
+CSV_NAME_TO_CN = {**EXTRA_NAME_CN, **CSV_NAME_TO_CN}
 _STANDINGS_CACHE = {}
 _HISTORY_CACHE = {}
 _CL_MEMORY = {}
+_SW_CACHE = {}
 _DOWNLOAD_LOCK = threading.Lock()
 
 
@@ -144,6 +196,8 @@ def _download(url, path, ttl):
 
 
 def _league_rows(league, season=None):
+    if league == "AZ1":
+        return _az1_rows()
     if league in EXTRA_FD_CODES:
         return _extra_fd_rows(league)
     if league == "CZ1":
@@ -229,6 +283,70 @@ def _cz_rows():
     return rows
 
 
+def _soccerway_matches(key):
+    cached = _SW_CACHE.get(key)
+    if cached and time.time() - cached[0] < SOCCERWAY_TTL:
+        return cached[1]
+    url, competition = SOCCERWAY_PAGES[key]
+    text = _download(url, CSV_DIR.parent / "football_soccerway" / f"{key}.html", SOCCERWAY_TTL)
+    starts = [match.start() for match in re.finditer(r"AA÷", text)]
+    matches = []
+    seen = set()
+    for index, start in enumerate(starts):
+        end = starts[index + 1] if index + 1 < len(starts) else len(text)
+        chunk = text[start:end].split("¬~")[0]
+        data = {}
+        for part in chunk.split("¬"):
+            if "÷" in part:
+                field, value = part.split("÷", 1)
+                if 1 <= len(field) <= 4:
+                    data[field] = value
+        match_id = data.get("AA")
+        if not match_id or match_id in seen or data.get("AB") != "3":
+            continue
+        try:
+            match_date = datetime.fromtimestamp(int(data["AD"])).date()
+            home_score = int(data["AG"])
+            away_score = int(data["AH"])
+        except (KeyError, ValueError):
+            continue
+        seen.add(match_id)
+        matches.append({
+            "date": match_date,
+            "home": data.get("CX") or "",
+            "away": data.get("AF") or "",
+            "home_score": home_score,
+            "away_score": away_score,
+            "round": data.get("ER") or "",
+            "competition": competition,
+        })
+    matches.sort(key=lambda item: item["date"], reverse=True)
+    _SW_CACHE[key] = (time.time(), matches)
+    return matches
+
+
+def _az1_rows():
+    return [
+        {
+            "HomeTeam": item["home"],
+            "AwayTeam": item["away"],
+            "FTHG": str(item["home_score"]),
+            "FTAG": str(item["away_score"]),
+            "_date": item["date"],
+        }
+        for item in _soccerway_matches("AZ1")
+    ]
+
+
+def _round_label(text):
+    return re.sub(r"Round\s*(\d+)", r"第\1轮", text or "").strip()
+
+
+def _matches_keywords(name, keywords):
+    lowered = name.lower()
+    return any(keyword.lower() in lowered for keyword in keywords)
+
+
 def _standings(league):
     cached = _STANDINGS_CACHE.get(league)
     if cached and time.time() - cached[0] < CSV_TTL:
@@ -304,36 +422,87 @@ def _safe_standings(league):
         pass
 
 
-def _form_for_team(name, limit=5):
+def _form_for_team(name, limit=10):
     spec = TEAMS.get(name)
     if not spec or not spec.get("league"):
         return None
+
+    entries = []
+
+    def add(entry):
+        entries.append(entry)
+
+    league = spec["league"]
     try:
-        rows = _league_rows(spec["league"])
+        if league == "AZ1":
+            for item in _soccerway_matches("AZ1"):
+                home, away = item["home"], item["away"]
+                if home in spec["csv"]:
+                    venue, opponent, gf, ga = "主", away, item["home_score"], item["away_score"]
+                elif away in spec["csv"]:
+                    venue, opponent, gf, ga = "客", home, item["away_score"], item["home_score"]
+                else:
+                    continue
+                opponent = AZ_TEAM_CN.get(opponent, opponent)
+                add({
+                    "date": item["date"].isoformat(),
+                    "competition": f"{LEAGUE_LABELS.get(league, league)}·{_round_label(item['round'])}",
+                    "venue": venue,
+                    "opponent": opponent,
+                    "score": f"{gf}-{ga}",
+                    "result": "胜" if gf > ga else "平" if gf == ga else "负",
+                    "gf": gf,
+                    "ga": ga,
+                })
+        else:
+            for row in _league_rows(league):
+                home, away = row["HomeTeam"], row["AwayTeam"]
+                if home in spec["csv"]:
+                    venue, opponent, gf, ga = "主", away, int(row["FTHG"]), int(row["FTAG"])
+                elif away in spec["csv"]:
+                    venue, opponent, gf, ga = "客", home, int(row["FTAG"]), int(row["FTHG"])
+                else:
+                    continue
+                opponent = CSV_NAME_TO_CN.get(opponent, opponent)
+                add({
+                    "date": row["_date"].isoformat(),
+                    "competition": LEAGUE_LABELS.get(league, league),
+                    "venue": venue,
+                    "opponent": opponent,
+                    "score": f"{gf}-{ga}",
+                    "result": "胜" if gf > ga else "平" if gf == ga else "负",
+                    "gf": gf,
+                    "ga": ga,
+                })
     except Exception:
         return None
-    played = []
-    for row in rows:
-        home, away = row["HomeTeam"], row["AwayTeam"]
-        if home in spec["csv"]:
-            venue, opponent, gf, ga = "主", away, int(row["FTHG"]), int(row["FTAG"])
-        elif away in spec["csv"]:
-            venue, opponent, gf, ga = "客", home, int(row["FTAG"]), int(row["FTHG"])
-        else:
-            continue
-        opponent = CSV_NAME_TO_CN.get(opponent, opponent)
-        result = "胜" if gf > ga else "平" if gf == ga else "负"
-        played.append({
-            "date": row["_date"].isoformat(),
-            "opponent": opponent,
-            "venue": venue,
-            "score": f"{gf}-{ga}",
-            "result": result,
-            "gf": gf,
-            "ga": ga,
-        })
-    played.sort(key=lambda item: item["date"], reverse=True)
-    played = played[:limit]
+
+    # 合并本赛季欧冠比赛
+    try:
+        for item in _soccerway_matches("CL"):
+            if _matches_keywords(item["home"], spec["cl"]):
+                venue, opponent, gf, ga = "主", item["away"], item["home_score"], item["away_score"]
+            elif _matches_keywords(item["away"], spec["cl"]):
+                venue, opponent, gf, ga = "客", item["home"], item["away_score"], item["home_score"]
+            else:
+                continue
+            add({
+                "date": item["date"].isoformat(),
+                "competition": f"欧冠·{_round_label(item['round'])}",
+                "venue": venue,
+                "opponent": _cn_for_cl_name(opponent),
+                "score": f"{gf}-{ga}",
+                "result": "胜" if gf > ga else "平" if gf == ga else "负",
+                "gf": gf,
+                "ga": ga,
+            })
+    except Exception:
+        pass
+
+    unique = {}
+    for entry in entries:
+        unique[(entry["date"], entry["opponent"], entry["score"], entry["competition"])] = entry
+    played = sorted(unique.values(), key=lambda item: item["date"], reverse=True)[:limit]
     info = team_info(name) or {}
     wins = sum(1 for item in played if item["result"] == "胜")
     draws = sum(1 for item in played if item["result"] == "平")
@@ -445,8 +614,28 @@ def _cl_h2h(home_name, away_name):
                     "away": _cn_for_cl_name(match["away"]),
                     "score": f"{match['home_score']}-{match['away_score']}",
                 })
-    found.sort(key=lambda item: item["date"], reverse=True)
-    return found[:5]
+
+    # 补充本赛季欧冠交锋（Soccerway）
+    try:
+        for item in _soccerway_matches("CL"):
+            direct = _matches_keywords(item["home"], home_keywords) and _matches_keywords(item["away"], away_keywords)
+            reverse = _matches_keywords(item["home"], away_keywords) and _matches_keywords(item["away"], home_keywords)
+            if direct or reverse:
+                found.append({
+                    "date": item["date"].isoformat(),
+                    "competition": f"欧冠·{_round_label(item['round'])}",
+                    "home": _cn_for_cl_name(item["home"]),
+                    "away": _cn_for_cl_name(item["away"]),
+                    "score": f"{item['home_score']}-{item['away_score']}",
+                })
+    except Exception:
+        pass
+
+    unique = {}
+    for item in found:
+        unique[(item["date"], item["home"], item["away"], item["score"])] = item
+    result = sorted(unique.values(), key=lambda item: item["date"], reverse=True)
+    return result[:5]
 
 
 def build_history(home_name, away_name):
@@ -466,7 +655,7 @@ def build_history(home_name, away_name):
         away_form = {"name": away_name, "league": None, "rank_label": None, "form": [], "goals_for": 0, "goals_against": 0, "summary": "暂无数据"}
 
     h2h = _cl_h2h(home_name, away_name)
-    notes.append("交锋数据来自欧冠近几个赛季；近期战绩来自各自国内联赛当前赛季。")
+    notes.append("交锋数据来自欧冠历史赛季；近期战绩来自国内联赛当前赛季及本赛季欧冠。")
     if not h2h:
         notes.append("两队近几个赛季暂无欧冠交锋记录。")
 

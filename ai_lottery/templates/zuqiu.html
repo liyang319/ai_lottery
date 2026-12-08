@@ -198,7 +198,7 @@
 </section>
 {% endfor %}
 
-<p class="note">数据来源：中国体彩网竞彩足球官方接口；历史战绩来自 football-data.co.uk，交锋数据来自 openfootball 欧冠历史赛季。赔率实时变动，仅供参考，以实际销售为准。</p>
+<p class="note">数据来源：中国体彩网竞彩足球官方接口；历史战绩来自 football-data.co.uk、openfootball 与 Soccerway，交锋数据来自 openfootball 欧冠历史赛季与 Soccerway 本赛季欧冠。赔率实时变动，仅供参考，以实际销售为准。</p>
 {% endif %}
 
 <div class="modal" id="historyModal" hidden>
@@ -246,6 +246,7 @@
       const cls = item.result === '胜' ? 'win' : item.result === '负' ? 'loss' : 'draw';
       return `<tr>
         <td>${esc(item.date)}</td>
+        <td>${esc(item.competition || '')}</td>
         <td class="venue">${esc(item.venue)}</td>
         <td>${esc(item.opponent)}</td>
         <td class="score">${esc(item.score)}</td>
@@ -265,7 +266,7 @@
         </div>
       </div>
       ${team.form.length ? `<table class="history-table">
-        <thead><tr><th>日期</th><th>主客</th><th>对手</th><th>比分</th><th>结果</th></tr></thead>
+        <thead><tr><th>日期</th><th>赛事</th><th>主客</th><th>对手</th><th>比分</th><th>结果</th></tr></thead>
         <tbody>${rows}</tbody>
       </table>` : '<p class="history-empty">暂无近期战绩</p>'}
     </section>`;
