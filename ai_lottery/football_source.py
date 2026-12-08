@@ -11,7 +11,7 @@ import certifi
 
 API_URL = (
     "https://webapi.sporttery.cn/gateway/jc/football/getMatchCalculatorV1.qry"
-    "?poolCode=hhad,had&channel=c"
+    "?poolCode=hhad,had,hafu,ttg,crs&channel=c"
 )
 CACHE_FILE = Path(__file__).resolve().parent / "data" / "football_cache.json"
 CACHE_TTL = 300
@@ -24,6 +24,31 @@ STATUS_TEXT = {
     "Paused": "暂停",
 }
 
+HAFU_MARKETS = [
+    ("hh", "胜胜"), ("hd", "胜平"), ("ha", "胜负"),
+    ("dh", "平胜"), ("dd", "平平"), ("da", "平负"),
+    ("ah", "负胜"), ("ad", "负平"), ("aa", "负负"),
+]
+TTG_MARKETS = [(f"s{goals}", str(goals)) for goals in range(7)] + [("s7", "7+")]
+CRS_WIN = [
+    ("s01s00", "1:0"), ("s02s00", "2:0"), ("s02s01", "2:1"),
+    ("s03s00", "3:0"), ("s03s01", "3:1"), ("s03s02", "3:2"),
+    ("s04s00", "4:0"), ("s04s01", "4:1"), ("s04s02", "4:2"),
+    ("s05s00", "5:0"), ("s05s01", "5:1"), ("s05s02", "5:2"),
+    ("s1sh", "胜其他"),
+]
+CRS_DRAW = [
+    ("s00s00", "0:0"), ("s01s01", "1:1"), ("s02s02", "2:2"),
+    ("s03s03", "3:3"), ("s1sd", "平其他"),
+]
+CRS_LOSS = [
+    ("s00s01", "0:1"), ("s00s02", "0:2"), ("s01s02", "1:2"),
+    ("s00s03", "0:3"), ("s01s03", "1:3"), ("s02s03", "2:3"),
+    ("s00s04", "0:4"), ("s01s04", "1:4"), ("s02s04", "2:4"),
+    ("s00s05", "0:5"), ("s01s05", "1:5"), ("s02s05", "2:5"),
+    ("s1sa", "负其他"),
+]
+
 
 def _odd(value):
     value = str(value).strip() if value is not None else ""
@@ -32,6 +57,14 @@ def _odd(value):
 
 def _rank(value):
     return (value or "").strip("[]")
+
+
+def _market_odds(raw, mapping):
+    return [{"label": label, "value": _odd(raw.get(key))} for key, label in mapping]
+
+
+def _available(items):
+    return any(item["value"] != "—" for item in items)
 
 
 def _fetch_groups():
@@ -67,6 +100,9 @@ def _normalize_group(group):
     for item in group.get("subMatchList") or []:
         had = item.get("had") or {}
         hhad = item.get("hhad") or {}
+        hafu = item.get("hafu") or {}
+        ttg = item.get("ttg") or {}
+        crs = item.get("crs") or {}
         status = item.get("matchStatus") or ""
         had_odds = {
             "h": _odd(had.get("h")),
@@ -78,6 +114,13 @@ def _normalize_group(group):
             "h": _odd(hhad.get("h")),
             "d": _odd(hhad.get("d")),
             "a": _odd(hhad.get("a")),
+        }
+        hafu_odds = _market_odds(hafu, HAFU_MARKETS)
+        ttg_odds = _market_odds(ttg, TTG_MARKETS)
+        crs_odds = {
+            "win": _market_odds(crs, CRS_WIN),
+            "draw": _market_odds(crs, CRS_DRAW),
+            "loss": _market_odds(crs, CRS_LOSS),
         }
         matches.append(
             {
@@ -94,8 +137,16 @@ def _normalize_group(group):
                 "selling": status == "Selling" and item.get("sellStatus") == 1,
                 "had": had_odds,
                 "hhad": hhad_odds,
+                "hafu": hafu_odds,
+                "ttg": ttg_odds,
+                "crs": crs_odds,
                 "had_available": any(value != "—" for value in had_odds.values()),
                 "hhad_available": any(value != "—" for value in hhad_odds.values()),
+                "hafu_available": _available(hafu_odds),
+                "ttg_available": _available(ttg_odds),
+                "crs_available": any(
+                    _available(crs_odds[key]) for key in ("win", "draw", "loss")
+                ),
             }
         )
 
@@ -119,6 +170,7 @@ def _build_view(groups):
         earliest = f"{date_part[5:]} {time_part}"
 
     return {
+        "version": 2,
         "groups": groups,
         "total": len(all_matches),
         "selling": len(selling),
@@ -141,7 +193,9 @@ def _load_cache():
     if not CACHE_FILE.exists():
         return None
     try:
-        return json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+        view = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+        # 旧版本缓存缺少全部玩法字段，不能用于新页面
+        return view if view.get("version") == 2 else None
     except Exception:
         return None
 

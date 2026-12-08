@@ -58,44 +58,112 @@
   </div>
   <div class="match-list">
     {% for m in group.matches %}
-    <article class="match-row">
-      <div class="match-meta">
-        <span class="match-num">{{ m.num }}</span>
-        <span class="league-pill">{{ m.league }}</span>
-        <span class="match-kickoff">{{ m.date[5:] }} {{ m.time }}</span>
-      </div>
-
-      <div class="match-teams">
-        <span class="team home">
-          <b>{{ m.home }}</b>
-          <small>{{ m.home_rank }}</small>
-        </span>
-        <span class="vs">VS</span>
-        <span class="team away">
-          <b>{{ m.away }}</b>
-          <small>{{ m.away_rank }}</small>
-        </span>
-      </div>
-
-      <div class="odds-block had">
-        <span class="odds-title">胜平负{% if not m.had_available %} · 未开售{% endif %}</span>
-        <div class="odds">
-          <span class="odd"><em>胜</em>{{ m.had.h }}</span>
-          <span class="odd"><em>平</em>{{ m.had.d }}</span>
-          <span class="odd"><em>负</em>{{ m.had.a }}</span>
+    <article class="match-card">
+      <div class="match-top">
+        <div class="match-meta">
+          <span class="match-num">{{ m.num }}</span>
+          <span class="league-pill">{{ m.league }}</span>
+          <span class="match-kickoff">{{ m.date[5:] }} {{ m.time }}</span>
         </div>
-      </div>
 
-      <div class="odds-block hhad">
-        <span class="odds-title">让球 {{ m.hhad.line }}</span>
-        <div class="odds">
-          <span class="odd"><em>胜</em>{{ m.hhad.h }}</span>
-          <span class="odd"><em>平</em>{{ m.hhad.d }}</span>
-          <span class="odd"><em>负</em>{{ m.hhad.a }}</span>
+        <div class="match-teams">
+          <span class="team home">
+            <b>{{ m.home }}</b>
+            <small>{{ m.home_rank }}</small>
+          </span>
+          <span class="vs">VS</span>
+          <span class="team away">
+            <b>{{ m.away }}</b>
+            <small>{{ m.away_rank }}</small>
+          </span>
         </div>
+
+        <span class="status-tag {{ 'on' if m.selling else 'off' }}">{{ m.status_text }}</span>
       </div>
 
-      <span class="status-tag {{ 'on' if m.selling else 'off' }}">{{ m.status_text }}</span>
+      <div class="market-grid">
+        <section class="market">
+          <div class="market-head">
+            <span>胜平负</span>
+            {% if not m.had_available %}<em>未开售</em>{% endif %}
+          </div>
+          <div class="odds three">
+            <span class="chip"><em>胜</em><b>{{ m.had.h }}</b></span>
+            <span class="chip"><em>平</em><b>{{ m.had.d }}</b></span>
+            <span class="chip"><em>负</em><b>{{ m.had.a }}</b></span>
+          </div>
+        </section>
+
+        <section class="market">
+          <div class="market-head">
+            <span>让球{% if m.hhad.line %} {{ m.hhad.line }}{% endif %}</span>
+            {% if not m.hhad_available %}<em>未开售</em>{% endif %}
+          </div>
+          <div class="odds three">
+            <span class="chip"><em>胜</em><b>{{ m.hhad.h }}</b></span>
+            <span class="chip"><em>平</em><b>{{ m.hhad.d }}</b></span>
+            <span class="chip"><em>负</em><b>{{ m.hhad.a }}</b></span>
+          </div>
+        </section>
+
+        <section class="market">
+          <div class="market-head">
+            <span>半全场</span>
+            {% if not m.hafu_available %}<em>未开售</em>{% endif %}
+          </div>
+          <div class="odds nine">
+            {% for item in m.hafu %}
+            <span class="chip"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+            {% endfor %}
+          </div>
+        </section>
+
+        <section class="market">
+          <div class="market-head">
+            <span>总进球</span>
+            {% if not m.ttg_available %}<em>未开售</em>{% endif %}
+          </div>
+          <div class="odds eight">
+            {% for item in m.ttg %}
+            <span class="chip"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+            {% endfor %}
+          </div>
+        </section>
+
+        <section class="market wide">
+          <div class="market-head">
+            <span>比分</span>
+            {% if not m.crs_available %}<em>未开售</em>{% endif %}
+          </div>
+
+          <div class="score-row">
+            <span class="score-tag win">主胜</span>
+            <div class="score-chips">
+              {% for item in m.crs.win %}
+              <span class="chip score"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div class="score-row">
+            <span class="score-tag draw">平局</span>
+            <div class="score-chips">
+              {% for item in m.crs.draw %}
+              <span class="chip score"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div class="score-row">
+            <span class="score-tag loss">主负</span>
+            <div class="score-chips">
+              {% for item in m.crs.loss %}
+              <span class="chip score"><em>{{ item.label }}</em><b>{{ item.value }}</b></span>
+              {% endfor %}
+            </div>
+          </div>
+        </section>
+      </div>
     </article>
     {% endfor %}
   </div>
