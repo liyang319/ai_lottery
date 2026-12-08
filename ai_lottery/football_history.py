@@ -34,6 +34,35 @@ SOCCERWAY_PAGES = {
     "CL": ("https://www.soccerway.com/europe/champions-league/", "欧冠"),
 }
 SOCCERWAY_TTL = 6 * 3600
+H2H_URL = "https://global.flashscore.ninja/2020/x/feed/df_hh_1_{event_id}"
+H2H_TTL = 6 * 3600
+H2H_HEADERS = {
+    "x-fsign": "SW9D1eZo",
+    "Referer": "https://www.soccerway.com/",
+    "Origin": "https://www.soccerway.com",
+}
+COMPETITION_CN = {
+    "Champions League": "欧冠",
+    "Europa League": "欧联",
+    "Conference League": "欧协联",
+    "Club Friendly": "友谊赛",
+    "LaLiga": "西甲",
+    "Premier League": "英超",
+    "Serie A": "意甲",
+    "Bundesliga": "德甲",
+    "Ligue 1": "法甲",
+    "Eredivisie": "荷甲",
+    "Primeira Liga": "葡超",
+    "Jupiler Pro League": "比甲",
+    "Super Lig": "土超",
+    "Super League": "希腊超",
+    "Superliga": "阿塞拜疆超",
+    "Super Cup": "超级杯",
+    "Copa del Rey": "国王杯",
+    "FA Cup": "足总杯",
+    "Coppa Italia": "意大利杯",
+    "DFB Pokal": "德国杯",
+}
 AZ_TEAM_CN = {
     "Sabah FC": "萨巴赫",
     "Araz": "阿拉兹",
@@ -124,7 +153,7 @@ TEAMS = {
     "萨巴赫": {"league": "AZ1", "csv": ["Sabah FC"], "cl": ["Sabah"]},
 }
 
-CL_SEASON_COUNT = 5
+CL_SEASON_COUNT = 14
 EXTRA_NAME_CN = {
     # 英超
     "Brentford": "布伦特福德", "Leeds": "利兹联", "Fulham": "富勒姆",
@@ -175,14 +204,16 @@ def _ssl_context():
     return ssl.create_default_context(cafile=certifi.where())
 
 
-def _download(url, path, ttl):
+def _download(url, path, ttl, headers=None):
     path.parent.mkdir(parents=True, exist_ok=True)
     with _DOWNLOAD_LOCK:
         if path.exists() and time.time() - path.stat().st_mtime < ttl:
             return path.read_text(encoding="utf-8-sig", errors="replace")
-        headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+        request_headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+        if headers:
+            request_headers.update(headers)
         try:
-            request = urllib.request.Request(url, headers=headers)
+            request = urllib.request.Request(url, headers=request_headers)
             with urllib.request.urlopen(request, timeout=20, context=_ssl_context()) as response:
                 text = response.read().decode("utf-8-sig", errors="replace")
             tmp = path.with_suffix(".tmp")
@@ -283,14 +314,14 @@ def _cz_rows():
     return rows
 
 
-def _soccerway_matches(key):
+def _soccerway_records(key):
     cached = _SW_CACHE.get(key)
     if cached and time.time() - cached[0] < SOCCERWAY_TTL:
         return cached[1]
     url, competition = SOCCERWAY_PAGES[key]
     text = _download(url, CSV_DIR.parent / "football_soccerway" / f"{key}.html", SOCCERWAY_TTL)
     starts = [match.start() for match in re.finditer(r"AA÷", text)]
-    matches = []
+    records = []
     seen = set()
     for index, start in enumerate(starts):
         end = starts[index + 1] if index + 1 < len(starts) else len(text)
@@ -302,16 +333,22 @@ def _soccerway_matches(key):
                 if 1 <= len(field) <= 4:
                     data[field] = value
         match_id = data.get("AA")
-        if not match_id or match_id in seen or data.get("AB") != "3":
+        if not match_id or match_id in seen:
             continue
         try:
             match_date = datetime.fromtimestamp(int(data["AD"])).date()
-            home_score = int(data["AG"])
-            away_score = int(data["AH"])
         except (KeyError, ValueError):
             continue
         seen.add(match_id)
-        matches.append({
+        try:
+            home_score = int(data["AG"])
+            away_score = int(data["AH"])
+        except (KeyError, ValueError):
+            home_score = None
+            away_score = None
+        records.append({
+            "id": match_id,
+            "status": data.get("AB") or "",
             "date": match_date,
             "home": data.get("CX") or "",
             "away": data.get("AF") or "",
@@ -320,9 +357,16 @@ def _soccerway_matches(key):
             "round": data.get("ER") or "",
             "competition": competition,
         })
-    matches.sort(key=lambda item: item["date"], reverse=True)
-    _SW_CACHE[key] = (time.time(), matches)
-    return matches
+    records.sort(key=lambda item: item["date"], reverse=True)
+    _SW_CACHE[key] = (time.time(), records)
+    return records
+
+
+def _soccerway_matches(key):
+    return [
+        item for item in _soccerway_records(key)
+        if item["status"] == "3" and item["home_score"] is not None and item["away_score"] is not None
+    ]
 
 
 def _az1_rows():
@@ -345,6 +389,70 @@ def _round_label(text):
 def _matches_keywords(name, keywords):
     lowered = name.lower()
     return any(keyword.lower() in lowered for keyword in keywords)
+
+
+def _flashscore_h2h(home_name, away_name):
+    home_spec = TEAMS.get(home_name)
+    away_spec = TEAMS.get(away_name)
+    if not home_spec or not away_spec:
+        return []
+    home_kw = [keyword.lower() for keyword in home_spec["cl"]]
+    away_kw = [keyword.lower() for keyword in away_spec["cl"]]
+
+    try:
+        candidates = []
+        for item in _soccerway_records("CL"):
+            direct = _matches_keywords(item["home"], home_kw) and _matches_keywords(item["away"], away_kw)
+            reverse = _matches_keywords(item["home"], away_kw) and _matches_keywords(item["away"], home_kw)
+            if direct or reverse:
+                candidates.append(item)
+        if not candidates:
+            return []
+        candidates.sort(key=lambda item: item["date"], reverse=True)
+        event_id = candidates[0]["id"]
+        text = _download(
+            H2H_URL.format(event_id=event_id),
+            CSV_DIR.parent / "football_h2h" / f"{event_id}.txt",
+            H2H_TTL,
+            headers=H2H_HEADERS,
+        )
+    except Exception:
+        return []
+
+    found = {}
+    for part in text.split("¬~"):
+        data = {}
+        for token in part.split("¬"):
+            if "÷" in token:
+                field, value = token.split("÷", 1)
+                if 1 <= len(field) <= 3:
+                    data[field] = value
+        if not data.get("KC") or not data.get("KJ") or not data.get("KK"):
+            continue
+        home = data["KJ"].lstrip("*").strip()
+        away = data["KK"].lstrip("*").strip()
+        direct = _matches_keywords(home, home_kw) and _matches_keywords(away, away_kw)
+        reverse = _matches_keywords(home, away_kw) and _matches_keywords(away, home_kw)
+        if not (direct or reverse):
+            continue
+        if data.get("KU") in (None, "") or data.get("KT") in (None, ""):
+            continue
+        try:
+            match_date = datetime.fromtimestamp(int(data["KC"])).date().isoformat()
+        except (KeyError, ValueError):
+            continue
+        competition = COMPETITION_CN.get(data.get("KF") or "", data.get("KF") or "")
+        score = f"{data['KU']}-{data['KT']}"
+        key = data.get("KP") or (match_date, home, away, score)
+        found[key] = {
+            "date": match_date,
+            "competition": competition,
+            "home": _cn_for_cl_name(home),
+            "away": _cn_for_cl_name(away),
+            "score": score,
+        }
+    result = sorted(found.values(), key=lambda item: item["date"], reverse=True)
+    return result
 
 
 def _standings(league):
@@ -591,6 +699,9 @@ def _cl_h2h(home_name, away_name):
     away_spec = TEAMS.get(away_name)
     if not home_spec or not away_spec:
         return []
+    flash = _flashscore_h2h(home_name, away_name)
+    if flash:
+        return flash[:20]
     home_keywords = [word.lower() for word in home_spec["cl"]]
     away_keywords = [word.lower() for word in away_spec["cl"]]
 
@@ -635,7 +746,7 @@ def _cl_h2h(home_name, away_name):
     for item in found:
         unique[(item["date"], item["home"], item["away"], item["score"])] = item
     result = sorted(unique.values(), key=lambda item: item["date"], reverse=True)
-    return result[:5]
+    return result[:15]
 
 
 def build_history(home_name, away_name):
@@ -655,9 +766,9 @@ def build_history(home_name, away_name):
         away_form = {"name": away_name, "league": None, "rank_label": None, "form": [], "goals_for": 0, "goals_against": 0, "summary": "暂无数据"}
 
     h2h = _cl_h2h(home_name, away_name)
-    notes.append("交锋数据来自欧冠历史赛季；近期战绩来自国内联赛当前赛季及本赛季欧冠。")
+    notes.append("交锋数据来自 Soccerway/Flashscore（含友谊赛等全部赛事）及欧冠历史数据；近期战绩来自国内联赛当前赛季及本赛季欧冠。")
     if not h2h:
-        notes.append("两队近几个赛季暂无欧冠交锋记录。")
+        notes.append("两队暂无历史交锋记录。")
 
     result = {"home": home_form, "away": away_form, "h2h": h2h, "notes": notes}
     _HISTORY_CACHE[key] = (time.time(), result)
