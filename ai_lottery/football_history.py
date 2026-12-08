@@ -24,8 +24,10 @@ HISTORY_TTL = 600
 LEAGUE_LABELS = {
     "E0": "英超", "SP1": "西甲", "I1": "意甲", "D1": "德甲", "F1": "法甲",
     "N1": "荷甲", "P1": "葡超", "B1": "比甲", "T1": "土超", "G1": "希腊超",
-    "SC0": "苏超",
+    "SC0": "苏超", "AUT": "奥甲", "NOR": "挪超", "CZ1": "捷甲",
 }
+EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超"}
+CZ_URL = "https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2026-27_cz1.txt"
 
 # 队名映射：中文 -> 联赛代码、CSV 中的英文名、欧冠数据中的英文关键字
 TEAMS = {
@@ -93,12 +95,13 @@ TEAMS = {
     # 苏超
     "凯尔特人": {"league": "SC0", "csv": ["Celtic"], "cl": ["Celtic"]},
     "流浪者": {"league": "SC0", "csv": ["Rangers"], "cl": ["Rangers"]},
+    # 其他可获取联赛
+    "维京": {"league": "NOR", "csv": ["Viking"], "cl": ["Viking"]},
+    "博德闪耀": {"league": "NOR", "csv": ["Bodo/Glimt"], "cl": ["Bodø", "Bodo"]},
+    "LASK林茨": {"league": "AUT", "csv": ["LASK"], "cl": ["LASK"]},
+    "斯拉维亚": {"league": "CZ1", "csv": ["Slavia Praha"], "cl": ["Slavia"]},
     # 数据源未覆盖联赛（仅保留欧冠交锋关键字）
     "萨巴赫": {"league": None, "csv": [], "cl": ["Sabah"]},
-    "维京": {"league": None, "csv": [], "cl": ["Viking"]},
-    "斯拉维亚": {"league": None, "csv": [], "cl": ["Slavia"]},
-    "博德闪耀": {"league": None, "csv": [], "cl": ["Bodø", "Bodo"]},
-    "LASK林茨": {"league": None, "csv": [], "cl": ["LASK"]},
 }
 
 CL_SEASON_COUNT = 5
@@ -138,6 +141,10 @@ def _download(url, path, ttl):
 
 
 def _league_rows(league, season=None):
+    if league in EXTRA_FD_CODES:
+        return _extra_fd_rows(league)
+    if league == "CZ1":
+        return _cz_rows()
     season = season or current_season()
     url = CSV_URL.format(season=season, league=league)
     text = _download(url, CSV_DIR / season / f"{league}.csv", CSV_TTL)
@@ -149,6 +156,73 @@ def _league_rows(league, season=None):
             except ValueError:
                 continue
             rows.append(row)
+    return rows
+
+
+def _extra_season(code):
+    today = datetime.now()
+    if code in {"NOR", "SWE", "FIN"}:
+        return str(today.year)
+    start = today.year if today.month >= 7 else today.year - 1
+    return f"{start}/{start + 1}"
+
+
+def _extra_fd_rows(code):
+    url = f"https://www.football-data.co.uk/new/{code}.csv"
+    text = _download(url, CSV_DIR / "extra" / f"{code}.csv", CSV_TTL)
+    target = _extra_season(code)
+    rows = []
+    for row in csv.DictReader(io.StringIO(text)):
+        if row.get("Season") != target or not row.get("HG") or not row.get("AG"):
+            continue
+        try:
+            match_date = datetime.strptime(row["Date"], "%d/%m/%Y").date()
+        except (ValueError, KeyError):
+            continue
+        rows.append({
+            "HomeTeam": row["Home"],
+            "AwayTeam": row["Away"],
+            "FTHG": row["HG"],
+            "FTAG": row["AG"],
+            "_date": match_date,
+        })
+    return rows
+
+
+_DATE_ANY = re.compile(r"^\s*(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+([A-Z][a-z]{2})\s+(\d{1,2})(?:\s+(\d{4}))?\s*$")
+_CZ_MATCH_LINE = re.compile(
+    r"^\s+\d{1,2}:\d{2}\s+(.+?)\s+(\d+)-(\d+)\s+(?:\([^)]*\)\s+)?(.+?)\s*$"
+)
+
+
+def _cz_rows():
+    text = _download(CZ_URL, CSV_DIR / "extra" / "CZ1.txt", CL_TTL)
+    rows = []
+    current_date = None
+    year = datetime.now().year
+    last_month = None
+    for line in text.splitlines():
+        date_match = _DATE_ANY.match(line)
+        if date_match:
+            month, day, date_year = date_match.groups()
+            if date_year:
+                year = int(date_year)
+            elif year and last_month and _month_number(month) + 6 < last_month:
+                year += 1
+            last_month = _month_number(month)
+            current_date = f"{year}-{last_month:02d}-{int(day):02d}"
+            continue
+        match = _CZ_MATCH_LINE.match(line)
+        if not match or not current_date:
+            continue
+        home, hg, ag, away = match.groups()
+        rows.append({
+            "HomeTeam": home.strip(),
+            "AwayTeam": away.strip(),
+            "FTHG": hg,
+            "FTAG": ag,
+            "_date": datetime.strptime(current_date, "%Y-%m-%d").date(),
+        })
     return rows
 
 
