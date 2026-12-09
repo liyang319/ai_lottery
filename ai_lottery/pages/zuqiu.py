@@ -1,8 +1,11 @@
 """足彩页面：展示竞彩足球当前可竞猜的比赛场次与赔率。"""
 
+from datetime import datetime
+
 from flask import Blueprint, jsonify, render_template, request
 
 import football_ai
+import prediction_store
 from football_history import build_history, enrich_domestic_ranks
 from football_source import get_current_matches
 
@@ -19,7 +22,13 @@ def page():
         enrich_domestic_ranks(data["groups"])
     except Exception as exc:
         error = str(exc)
-    return render_template("zuqiu.html", active="zc", data=data, error=error)
+    return render_template(
+        "zuqiu.html",
+        active="zc",
+        data=data,
+        error=error,
+        today=datetime.now().strftime("%Y-%m-%d"),
+    )
 
 
 @bp.route("/zuqiu/history")
@@ -68,6 +77,34 @@ def ai_predict():
         return jsonify({"error": "未找到该场比赛，请刷新页面后重试"}), 404
     history = build_history(match["home"], match["away"])
     try:
-        return jsonify(football_ai.predict_match(match, history, api_key, force=force))
+        result = football_ai.predict_match(match, history, api_key, force=force)
     except Exception as exc:
         return jsonify({"error": str(exc)}), 502
+    try:
+        prediction_store.save_prediction(match, result)
+    except Exception:
+        pass
+    return jsonify(result)
+
+
+@bp.route("/zuqiu/predictions")
+def prediction_history():
+    date = (request.args.get("date") or "").strip()
+    try:
+        datetime.strptime(date, "%Y-%m-%d")
+    except ValueError:
+        return jsonify({"error": "日期格式应为 YYYY-MM-DD"}), 400
+    try:
+        items = prediction_store.list_history(date)
+    except Exception as exc:
+        return jsonify({"error": f"读取预测历史失败：{exc}"}), 500
+    return jsonify({"date": date, "items": items})
+
+
+@bp.route("/zuqiu/predictions/clear", methods=["POST"])
+def clear_prediction_history():
+    try:
+        count = prediction_store.clear_history()
+    except Exception as exc:
+        return jsonify({"error": f"清除历史数据失败：{exc}"}), 500
+    return jsonify({"cleared": count})

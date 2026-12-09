@@ -72,6 +72,21 @@
   </div>
 </section>
 
+<section class="panel ai-history-panel">
+  <div class="panel-head">
+    <h2>预测历史</h2>
+    <span class="hint">按预测日期查询，查看预测与命中情况</span>
+  </div>
+  <div class="ai-controls">
+    <input type="date" id="historyDate" class="history-date-input" value="{{ today }}">
+    <button id="historyQuery" class="ai-btn primary" type="button">查询</button>
+    <button id="historyClear" class="ai-btn ghost" type="button">清除历史数据</button>
+    <button id="historyClose" class="ai-btn ghost" type="button" disabled>关闭结果</button>
+    <span class="ai-progress" id="historyStatus"></span>
+  </div>
+  <div id="historyResults" class="pred-history"></div>
+</section>
+
 {% for group in data.groups %}
 <section class="panel match-panel">
   <div class="panel-head">
@@ -502,6 +517,115 @@
   });
 
   loadConfig();
+})();
+</script>
+<script>
+(function () {
+  const dateInput = document.getElementById('historyDate');
+  const queryBtn = document.getElementById('historyQuery');
+  const clearBtn = document.getElementById('historyClear');
+  const closeBtn = document.getElementById('historyClose');
+  const statusEl = document.getElementById('historyStatus');
+  const resultsEl = document.getElementById('historyResults');
+  if (!dateInput || !queryBtn || !clearBtn || !closeBtn) return;
+
+  function esc(value) {
+    return String(value === null || value === undefined ? '' : value).replace(/[&<>"']/g, ch => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[ch]));
+  }
+
+  function hitBadge(hit) {
+    if (hit === true) return '<span class="pred-hit yes">命中</span>';
+    if (hit === false) return '<span class="pred-hit no">未中</span>';
+    return '<span class="pred-hit none">—</span>';
+  }
+
+  function render(data) {
+    const items = data.items || [];
+    if (!items.length) {
+      resultsEl.innerHTML = '<p class="history-empty">该日期暂无预测记录</p>';
+      statusEl.textContent = '';
+      return;
+    }
+    statusEl.textContent = `共 ${items.length} 场`;
+    resultsEl.innerHTML = items.map(item => {
+      const rows = (item.markets || []).map(m => {
+        const predicted = m.top ? `${m.predicted}（首选 ${m.top}）` : m.predicted;
+        return `<tr>
+          <td>${esc(m.name)}</td>
+          <td>${esc(predicted)}</td>
+          <td>${esc(m.actual)}</td>
+          <td>${hitBadge(m.hit)}</td>
+        </tr>`;
+      }).join('');
+      const score = item.actual_score
+        ? `赛果 ${esc(item.actual_score)}` + (item.actual_half ? `（半场 ${esc(item.actual_half)}）` : '')
+        : '待开奖';
+      const summary = item.summary ? `<p class="pred-history-summary">AI：${esc(item.summary)}</p>` : '';
+      return `<article class="pred-history-card">
+        <div class="pred-history-head">
+          <div>
+            <div><b>${esc(item.match_num)}</b> <span class="hint">${esc(item.league)}</span></div>
+            <div class="pred-history-teams">${esc(item.home)} vs ${esc(item.away)}</div>
+            <div class="hint">比赛日期 ${esc(item.match_date)} · 预测于 ${esc(item.created_at)}</div>
+          </div>
+          <div class="pred-history-result">
+            <span>${score}</span>
+            <span class="pred-history-hits">命中 ${item.hit_count}/${item.evaluated_count}</span>
+          </div>
+        </div>
+        <table class="pred-history-table">
+          <thead><tr><th>玩法</th><th>预测</th><th>实际</th><th>命中</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        ${summary}
+      </article>`;
+    }).join('');
+  }
+
+  async function queryHistory() {
+    const date = dateInput.value;
+    if (!date) return;
+    statusEl.textContent = '查询中…';
+    try {
+      const res = await fetch('/zuqiu/predictions?date=' + encodeURIComponent(date));
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || '查询失败');
+      render(data);
+      closeBtn.disabled = false;
+    } catch (error) {
+      resultsEl.innerHTML = '';
+      statusEl.textContent = error.message || '查询失败';
+    }
+  }
+
+  queryBtn.addEventListener('click', queryHistory);
+
+  closeBtn.addEventListener('click', () => {
+    resultsEl.innerHTML = '';
+    statusEl.textContent = '';
+    closeBtn.disabled = true;
+  });
+
+  clearBtn.addEventListener('click', async () => {
+    if (!confirm('确定清空所有预测历史数据？此操作不可恢复。')) return;
+    clearBtn.disabled = true;
+    try {
+      const res = await fetch('/zuqiu/predictions/clear', { method: 'POST' });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || '清除失败');
+      const message = `已清除 ${data.cleared} 条记录`;
+      await queryHistory();
+      statusEl.textContent = message;
+    } catch (error) {
+      statusEl.textContent = error.message || '清除失败';
+    } finally {
+      clearBtn.disabled = false;
+    }
+  });
+
+  queryHistory();
 })();
 </script>
 {% endblock %}

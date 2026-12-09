@@ -35,6 +35,7 @@ SOCCERWAY_PAGES = {
 }
 SOCCERWAY_TTL = 6 * 3600
 H2H_URL = "https://global.flashscore.ninja/2020/x/feed/df_hh_1_{event_id}"
+SUI_URL = "https://global.flashscore.ninja/2020/x/feed/df_sui_1_{event_id}"
 H2H_TTL = 6 * 3600
 H2H_HEADERS = {
     "x-fsign": "SW9D1eZo",
@@ -453,6 +454,111 @@ def _flashscore_h2h(home_name, away_name):
         }
     result = sorted(found.values(), key=lambda item: item["date"], reverse=True)
     return result
+
+
+def _flashscore_halftime(event_id):
+    try:
+        text = _download(
+            SUI_URL.format(event_id=event_id),
+            CSV_DIR.parent / "football_h2h" / f"sui_{event_id}.txt",
+            H2H_TTL,
+            headers=H2H_HEADERS,
+        )
+    except Exception:
+        return None
+    for part in text.split("¬~"):
+        data = {}
+        for token in part.split("¬"):
+            if "÷" in token:
+                field, value = token.split("÷", 1)
+                if field in ("AC", "IG", "IH"):
+                    data[field] = value
+        if data.get("AC") == "1st Half" and "IG" in data and "IH" in data:
+            try:
+                return int(data["IG"]), int(data["IH"])
+            except ValueError:
+                return None
+    return None
+
+
+def find_result(home_name, away_name, match_date):
+    """查找已结束比赛的最终比分与半场比分（从预测的主队视角）。"""
+    try:
+        target = datetime.strptime(match_date, "%Y-%m-%d").date()
+    except (TypeError, ValueError):
+        return None
+    home_spec = TEAMS.get(home_name)
+    away_spec = TEAMS.get(away_name)
+    if not home_spec or not away_spec:
+        return None
+    home_kw = [keyword.lower() for keyword in home_spec["cl"]]
+    away_kw = [keyword.lower() for keyword in away_spec["cl"]]
+
+    def close(match_day):
+        return abs((match_day - target).days) <= 1
+
+    for key in ("CL", "AZ1"):
+        try:
+            records = _soccerway_records(key)
+        except Exception:
+            continue
+        for item in records:
+            if item["status"] != "3" or item["home_score"] is None or item["away_score"] is None:
+                continue
+            if not close(item["date"]):
+                continue
+            direct = _matches_keywords(item["home"], home_kw) and _matches_keywords(item["away"], away_kw)
+            reverse = _matches_keywords(item["home"], away_kw) and _matches_keywords(item["away"], home_kw)
+            if not (direct or reverse):
+                continue
+            halftime = _flashscore_halftime(item["id"])
+            if direct:
+                home_score, away_score = item["home_score"], item["away_score"]
+                ht_home, ht_away = halftime if halftime else (None, None)
+            else:
+                home_score, away_score = item["away_score"], item["home_score"]
+                ht_home, ht_away = (halftime[1], halftime[0]) if halftime else (None, None)
+            return {
+                "home_score": home_score,
+                "away_score": away_score,
+                "ht_home": ht_home,
+                "ht_away": ht_away,
+                "competition": item["competition"],
+            }
+
+    leagues = {spec.get("league") for spec in (home_spec, away_spec) if spec.get("league")}
+    for league in leagues:
+        if league == "AZ1":
+            continue
+        try:
+            rows = _league_rows(league)
+        except Exception:
+            continue
+        for row in rows:
+            if not close(row["_date"]):
+                continue
+            home, away = row["HomeTeam"], row["AwayTeam"]
+            direct = home in home_spec["csv"] and away in away_spec["csv"]
+            reverse = home in away_spec["csv"] and away in home_spec["csv"]
+            if not (direct or reverse):
+                continue
+            try:
+                hg, ag = int(row["FTHG"]), int(row["FTAG"])
+                ht_home = int(row["HTHG"]) if row.get("HTHG") not in (None, "") else None
+                ht_away = int(row["HTAG"]) if row.get("HTAG") not in (None, "") else None
+            except (KeyError, ValueError):
+                continue
+            if reverse:
+                hg, ag = ag, hg
+                ht_home, ht_away = ht_away, ht_home
+            return {
+                "home_score": hg,
+                "away_score": ag,
+                "ht_home": ht_home,
+                "ht_away": ht_away,
+                "competition": LEAGUE_LABELS.get(league, league),
+            }
+    return None
 
 
 def _standings(league):

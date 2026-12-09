@@ -1,7 +1,25 @@
 {
   "lottery": "双色球",
-  "note": "数据来源：中国福利彩票官方开奖结果（最近 300 期，更新于 2026-12-07 17:17）。",
+  "note": "数据来源：中国福利彩票官方开奖结果（最近 300 期，更新于 2026-12-09 11:24）。",
   "draws": [
+    {
+      "issue": "2026141",
+      "date": "2026-12-08",
+      "red": [
+        10,
+        15,
+        20,
+        28,
+        32,
+        33
+      ],
+      "blue": 1,
+      "sales": 392542264,
+      "pool": 1210339542,
+      "first_prize_count": 7,
+      "first_prize_amount": 7216015,
+      "second_prize_amount": 255133
+    },
     {
       "issue": "2026140",
       "date": "2026-12-06",
@@ -5383,24 +5401,6 @@
       "first_prize_count": 17,
       "first_prize_amount": 6315172,
       "second_prize_amount": 88721
-    },
-    {
-      "issue": "2024143",
-      "date": "2024-12-12",
-      "red": [
-        2,
-        5,
-        11,
-        22,
-        30,
-        33
-      ],
-      "blue": 10,
-      "sales": 463226948,
-      "pool": 2225060896,
-      "first_prize_count": 8,
-      "first_prize_amount": 7936178,
-      "second_prize_amount": 129919
     }
   ]
 }
