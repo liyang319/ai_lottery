@@ -1,0 +1,6306 @@
+{
+  "lottery": "超级大乐透",
+  "note": "数据来源：中国体育彩票官方开奖结果（最近 300 期，更新于 2026-12-09 17:33）。",
+  "draws": [
+    {
+      "issue": "26140",
+      "date": "2026-12-07",
+      "front": [
+        2,
+        4,
+        12,
+        18,
+        27
+      ],
+      "back": [
+        5,
+        12
+      ],
+      "sales": 301145555,
+      "pool": 725658374,
+      "first_prize_count": 8,
+      "first_prize_amount": 5873254,
+      "second_prize_count": 220,
+      "second_prize_amount": 40676
+    },
+    {
+      "issue": "26139",
+      "date": "2026-12-05",
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 334728420,
+      "pool": 751321005,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 128,
+      "second_prize_amount": 118353
+    },
+    {
+      "issue": "26138",
+      "date": "2026-12-02",
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ],
+      "sales": 327001655,
+      "pool": 720239183,
+      "first_prize_count": 22,
+      "first_prize_amount": 2808988,
+      "second_prize_count": 188,
+      "second_prize_amount": 46274
+    },
+    {
+      "issue": "26137",
+      "date": "2026-11-30",
+      "front": [
+        1,
+        6,
+        10,
+        17,
+        26
+      ],
+      "back": [
+        2,
+        5
+      ],
+      "sales": 331984813,
+      "pool": 804357889,
+      "first_prize_count": 2,
+      "first_prize_amount": 9622283,
+      "second_prize_count": 153,
+      "second_prize_amount": 71190
+    },
+    {
+      "issue": "26136",
+      "date": "2026-11-28",
+      "front": [
+        1,
+        12,
+        24,
+        28,
+        32
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 344104564,
+      "pool": 811886692,
+      "first_prize_count": 5,
+      "first_prize_amount": 8485209,
+      "second_prize_count": 85,
+      "second_prize_amount": 207902
+    },
+    {
+      "issue": "26135",
+      "date": "2026-11-25",
+      "front": [
+        1,
+        8,
+        20,
+        24,
+        33
+      ],
+      "back": [
+        3,
+        4
+      ],
+      "sales": 321877177,
+      "pool": 786351158,
+      "first_prize_count": 4,
+      "first_prize_amount": 9146014,
+      "second_prize_count": 99,
+      "second_prize_amount": 149283
+    },
+    {
+      "issue": "26134",
+      "date": "2026-11-23",
+      "front": [
+        4,
+        15,
+        17,
+        24,
+        31
+      ],
+      "back": [
+        6,
+        9
+      ],
+      "sales": 322443031,
+      "pool": 758257386,
+      "first_prize_count": 5,
+      "first_prize_amount": 6208303,
+      "second_prize_count": 268,
+      "second_prize_amount": 24835
+    },
+    {
+      "issue": "26133",
+      "date": "2026-11-21",
+      "front": [
+        10,
+        11,
+        25,
+        30,
+        32
+      ],
+      "back": [
+        9,
+        10
+      ],
+      "sales": 343261615,
+      "pool": 766933719,
+      "first_prize_count": 5,
+      "first_prize_amount": 7367247,
+      "second_prize_count": 108,
+      "second_prize_amount": 140410
+    },
+    {
+      "issue": "26132",
+      "date": "2026-11-18",
+      "front": [
+        2,
+        9,
+        16,
+        26,
+        35
+      ],
+      "back": [
+        6,
+        11
+      ],
+      "sales": 321917081,
+      "pool": 754624605,
+      "first_prize_count": 3,
+      "first_prize_amount": 8814866,
+      "second_prize_count": 128,
+      "second_prize_amount": 101697
+    },
+    {
+      "issue": "26131",
+      "date": "2026-11-16",
+      "front": [
+        2,
+        11,
+        18,
+        19,
+        29
+      ],
+      "back": [
+        4,
+        7
+      ],
+      "sales": 323417845,
+      "pool": 731584779,
+      "first_prize_count": 8,
+      "first_prize_amount": 6352665,
+      "second_prize_count": 139,
+      "second_prize_amount": 100754
+    },
+    {
+      "issue": "26130",
+      "date": "2026-11-14",
+      "front": [
+        1,
+        7,
+        11,
+        27,
+        29
+      ],
+      "back": [
+        2,
+        6
+      ],
+      "sales": 343462222,
+      "pool": 743650197,
+      "first_prize_count": 11,
+      "first_prize_amount": 5926591,
+      "second_prize_count": 123,
+      "second_prize_amount": 105954
+    },
+    {
+      "issue": "26129",
+      "date": "2026-11-11",
+      "front": [
+        2,
+        12,
+        14,
+        17,
+        33
+      ],
+      "back": [
+        7,
+        8
+      ],
+      "sales": 324789783,
+      "pool": 776493146,
+      "first_prize_count": 4,
+      "first_prize_amount": 7805176,
+      "second_prize_count": 82,
+      "second_prize_amount": 179251
+    },
+    {
+      "issue": "26128",
+      "date": "2026-11-09",
+      "front": [
+        3,
+        13,
+        20,
+        25,
+        34
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 309576382,
+      "pool": 758937073,
+      "first_prize_count": 9,
+      "first_prize_amount": 6603916,
+      "second_prize_count": 78,
+      "second_prize_amount": 210388
+    },
+    {
+      "issue": "26127",
+      "date": "2026-11-07",
+      "front": [
+        5,
+        6,
+        17,
+        18,
+        27
+      ],
+      "back": [
+        3,
+        12
+      ],
+      "sales": 332972216,
+      "pool": 762911586,
+      "first_prize_count": 5,
+      "first_prize_amount": 7390631,
+      "second_prize_count": 162,
+      "second_prize_amount": 92515
+    },
+    {
+      "issue": "26126",
+      "date": "2026-11-04",
+      "front": [
+        5,
+        11,
+        17,
+        25,
+        34
+      ],
+      "back": [
+        4,
+        6
+      ],
+      "sales": 316122624,
+      "pool": 750154899,
+      "first_prize_count": 9,
+      "first_prize_amount": 6246784,
+      "second_prize_count": 177,
+      "second_prize_amount": 68251
+    },
+    {
+      "issue": "26125",
+      "date": "2026-11-02",
+      "front": [
+        12,
+        13,
+        23,
+        25,
+        29
+      ],
+      "back": [
+        7,
+        10
+      ],
+      "sales": 321532007,
+      "pool": 764828748,
+      "first_prize_count": 5,
+      "first_prize_amount": 7558337,
+      "second_prize_count": 93,
+      "second_prize_amount": 147578
+    },
+    {
+      "issue": "26124",
+      "date": "2026-10-31",
+      "front": [
+        12,
+        14,
+        18,
+        22,
+        27
+      ],
+      "back": [
+        1,
+        9
+      ],
+      "sales": 349313266,
+      "pool": 750797513,
+      "first_prize_count": 6,
+      "first_prize_amount": 7695413,
+      "second_prize_count": 106,
+      "second_prize_amount": 170861
+    },
+    {
+      "issue": "26123",
+      "date": "2026-10-28",
+      "front": [
+        13,
+        18,
+        19,
+        20,
+        28
+      ],
+      "back": [
+        9,
+        11
+      ],
+      "sales": 317714615,
+      "pool": 731643950,
+      "first_prize_count": 11,
+      "first_prize_amount": 5750462,
+      "second_prize_count": 218,
+      "second_prize_amount": 47994
+    },
+    {
+      "issue": "26122",
+      "date": "2026-10-26",
+      "front": [
+        2,
+        14,
+        21,
+        22,
+        24
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 318170280,
+      "pool": 773998832,
+      "first_prize_count": 7,
+      "first_prize_amount": 7995227,
+      "second_prize_count": 86,
+      "second_prize_amount": 244856
+    },
+    {
+      "issue": "26121",
+      "date": "2026-10-24",
+      "front": [
+        6,
+        8,
+        19,
+        24,
+        25
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 337292145,
+      "pool": 804119354,
+      "first_prize_count": 6,
+      "first_prize_amount": 7741823,
+      "second_prize_count": 150,
+      "second_prize_amount": 96316
+    },
+    {
+      "issue": "26120",
+      "date": "2026-10-21",
+      "front": [
+        1,
+        6,
+        10,
+        15,
+        32
+      ],
+      "back": [
+        3,
+        4
+      ],
+      "sales": 314954142,
+      "pool": 825893883,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 73,
+      "second_prize_amount": 303750
+    },
+    {
+      "issue": "26119",
+      "date": "2026-10-19",
+      "front": [
+        3,
+        6,
+        20,
+        24,
+        32
+      ],
+      "back": [
+        4,
+        7
+      ],
+      "sales": 304050337,
+      "pool": 824436634,
+      "first_prize_count": 3,
+      "first_prize_amount": 9909522,
+      "second_prize_count": 82,
+      "second_prize_amount": 162664
+    },
+    {
+      "issue": "26118",
+      "date": "2026-10-17",
+      "front": [
+        2,
+        9,
+        21,
+        26,
+        32
+      ],
+      "back": [
+        6,
+        12
+      ],
+      "sales": 316189166,
+      "pool": 796723787,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 96,
+      "second_prize_amount": 185066
+    },
+    {
+      "issue": "26117",
+      "date": "2026-10-14",
+      "front": [
+        4,
+        13,
+        19,
+        29,
+        31
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 291650582,
+      "pool": 746384997,
+      "first_prize_count": 10,
+      "first_prize_amount": 5834813,
+      "second_prize_count": 194,
+      "second_prize_amount": 53634
+    },
+    {
+      "issue": "26116",
+      "date": "2026-10-12",
+      "front": [
+        9,
+        18,
+        22,
+        25,
+        35
+      ],
+      "back": [
+        1,
+        10
+      ],
+      "sales": 293575132,
+      "pool": 780428328,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 76,
+      "second_prize_amount": 213000
+    },
+    {
+      "issue": "26115",
+      "date": "2026-10-10",
+      "front": [
+        12,
+        20,
+        32,
+        33,
+        35
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 321291403,
+      "pool": 733972024,
+      "first_prize_count": 10,
+      "first_prize_amount": 6339312,
+      "second_prize_count": 92,
+      "second_prize_amount": 181232
+    },
+    {
+      "issue": "26114",
+      "date": "2026-10-07",
+      "front": [
+        8,
+        12,
+        15,
+        29,
+        30
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 277888881,
+      "pool": 747810333,
+      "first_prize_count": 5,
+      "first_prize_amount": 7702634,
+      "second_prize_count": 142,
+      "second_prize_amount": 85822
+    },
+    {
+      "issue": "26113",
+      "date": "2026-10-05",
+      "front": [
+        2,
+        4,
+        6,
+        10,
+        11
+      ],
+      "back": [
+        1,
+        10
+      ],
+      "sales": 252968482,
+      "pool": 733622133,
+      "first_prize_count": 37,
+      "first_prize_amount": 2392344,
+      "second_prize_count": 363,
+      "second_prize_amount": 22428
+    },
+    {
+      "issue": "26112",
+      "date": "2026-09-30",
+      "front": [
+        1,
+        3,
+        5,
+        10,
+        22
+      ],
+      "back": [
+        3,
+        9
+      ],
+      "sales": 306396671,
+      "pool": 798649740,
+      "first_prize_count": 6,
+      "first_prize_amount": 8047843,
+      "second_prize_count": 109,
+      "second_prize_amount": 133482
+    },
+    {
+      "issue": "26111",
+      "date": "2026-09-28",
+      "front": [
+        10,
+        11,
+        17,
+        26,
+        29
+      ],
+      "back": [
+        1,
+        3
+      ],
+      "sales": 289057331,
+      "pool": 819506211,
+      "first_prize_count": 7,
+      "first_prize_amount": 6978221,
+      "second_prize_count": 146,
+      "second_prize_amount": 97326
+    },
+    {
+      "issue": "26110",
+      "date": "2026-09-26",
+      "front": [
+        3,
+        24,
+        25,
+        26,
+        35
+      ],
+      "back": [
+        7,
+        9
+      ],
+      "sales": 302677559,
+      "pool": 853999858,
+      "first_prize_count": 6,
+      "first_prize_amount": 7901705,
+      "second_prize_count": 118,
+      "second_prize_amount": 118598
+    },
+    {
+      "issue": "26109",
+      "date": "2026-09-23",
+      "front": [
+        12,
+        14,
+        16,
+        27,
+        34
+      ],
+      "back": [
+        4,
+        8
+      ],
+      "sales": 290272321,
+      "pool": 875294743,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 57,
+      "second_prize_amount": 405500
+    },
+    {
+      "issue": "26108",
+      "date": "2026-09-21",
+      "front": [
+        1,
+        5,
+        7,
+        21,
+        35
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 296206851,
+      "pool": 845758402,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 85,
+      "second_prize_amount": 320463
+    },
+    {
+      "issue": "26107",
+      "date": "2026-09-19",
+      "front": [
+        2,
+        5,
+        7,
+        14,
+        22
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 313508185,
+      "pool": 831053727,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 77,
+      "second_prize_amount": 264830
+    },
+    {
+      "issue": "26106",
+      "date": "2026-09-16",
+      "front": [
+        14,
+        17,
+        21,
+        25,
+        28
+      ],
+      "back": [
+        4,
+        6
+      ],
+      "sales": 290236360,
+      "pool": 826970066,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 71,
+      "second_prize_amount": 200438
+    },
+    {
+      "issue": "26105",
+      "date": "2026-09-14",
+      "front": [
+        10,
+        14,
+        30,
+        33,
+        34
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 290941792,
+      "pool": 797986461,
+      "first_prize_count": 3,
+      "first_prize_amount": 9415460,
+      "second_prize_count": 48,
+      "second_prize_amount": 339276
+    },
+    {
+      "issue": "26104",
+      "date": "2026-09-12",
+      "front": [
+        1,
+        6,
+        14,
+        15,
+        26
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales": 316250501,
+      "pool": 768328090,
+      "first_prize_count": 7,
+      "first_prize_amount": 6952434,
+      "second_prize_count": 110,
+      "second_prize_amount": 128072
+    },
+    {
+      "issue": "26103",
+      "date": "2026-09-09",
+      "front": [
+        3,
+        16,
+        17,
+        32,
+        35
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 296391996,
+      "pool": 763164025,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 68,
+      "second_prize_amount": 241603
+    },
+    {
+      "issue": "26102",
+      "date": "2026-09-07",
+      "front": [
+        1,
+        3,
+        7,
+        27,
+        28
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 291295536,
+      "pool": 725321799,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 183,
+      "second_prize_amount": 57598
+    },
+    {
+      "issue": "26101",
+      "date": "2026-09-05",
+      "front": [
+        9,
+        11,
+        18,
+        26,
+        33
+      ],
+      "back": [
+        9,
+        11
+      ],
+      "sales": 315133456,
+      "pool": 692723356,
+      "first_prize_count": 10,
+      "first_prize_amount": 5927001,
+      "second_prize_count": 167,
+      "second_prize_amount": 81242
+    },
+    {
+      "issue": "26100",
+      "date": "2026-09-02",
+      "front": [
+        2,
+        6,
+        11,
+        15,
+        31
+      ],
+      "back": [
+        7,
+        8
+      ],
+      "sales": 293430528,
+      "pool": 728785802,
+      "first_prize_count": 6,
+      "first_prize_amount": 6733541,
+      "second_prize_count": 109,
+      "second_prize_amount": 129804
+    },
+    {
+      "issue": "26099",
+      "date": "2026-08-31",
+      "front": [
+        2,
+        17,
+        20,
+        29,
+        33
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales": 295696198,
+      "pool": 728556727,
+      "first_prize_count": 4,
+      "first_prize_amount": 8305500,
+      "second_prize_count": 98,
+      "second_prize_amount": 144001
+    },
+    {
+      "issue": "26098",
+      "date": "2026-08-29",
+      "front": [
+        7,
+        9,
+        18,
+        19,
+        21
+      ],
+      "back": [
+        2,
+        9
+      ],
+      "sales": 315878206,
+      "pool": 706544163,
+      "first_prize_count": 15,
+      "first_prize_amount": 5050505,
+      "second_prize_count": 211,
+      "second_prize_amount": 46996
+    },
+    {
+      "issue": "26097",
+      "date": "2026-08-26",
+      "front": [
+        3,
+        10,
+        12,
+        20,
+        25
+      ],
+      "back": [
+        1,
+        9
+      ],
+      "sales": 296031159,
+      "pool": 762988475,
+      "first_prize_count": 7,
+      "first_prize_amount": 6840926,
+      "second_prize_count": 152,
+      "second_prize_amount": 84016
+    },
+    {
+      "issue": "26096",
+      "date": "2026-08-24",
+      "front": [
+        8,
+        9,
+        10,
+        11,
+        25
+      ],
+      "back": [
+        4,
+        12
+      ],
+      "sales": 300992176,
+      "pool": 760346715,
+      "first_prize_count": 9,
+      "first_prize_amount": 6561952,
+      "second_prize_count": 222,
+      "second_prize_amount": 57893
+    },
+    {
+      "issue": "26095",
+      "date": "2026-08-22",
+      "front": [
+        4,
+        6,
+        8,
+        10,
+        14
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 323275140,
+      "pool": 801693149,
+      "first_prize_count": 6,
+      "first_prize_amount": 7103866,
+      "second_prize_count": 200,
+      "second_prize_amount": 60688
+    },
+    {
+      "issue": "26094",
+      "date": "2026-08-19",
+      "front": [
+        5,
+        14,
+        15,
+        17,
+        33
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 305764076,
+      "pool": 795085879,
+      "first_prize_count": 3,
+      "first_prize_amount": 8380751,
+      "second_prize_count": 89,
+      "second_prize_amount": 174914
+    },
+    {
+      "issue": "26093",
+      "date": "2026-08-17",
+      "front": [
+        8,
+        10,
+        22,
+        26,
+        29
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 301981951,
+      "pool": 772986652,
+      "first_prize_count": 10,
+      "first_prize_amount": 5848781,
+      "second_prize_count": 165,
+      "second_prize_amount": 48915
+    },
+    {
+      "issue": "26092",
+      "date": "2026-08-15",
+      "front": [
+        12,
+        16,
+        19,
+        29,
+        33
+      ],
+      "back": [
+        7,
+        9
+      ],
+      "sales": 326419006,
+      "pool": 822403232,
+      "first_prize_count": 4,
+      "first_prize_amount": 9601645,
+      "second_prize_count": 97,
+      "second_prize_amount": 194094
+    },
+    {
+      "issue": "26091",
+      "date": "2026-08-12",
+      "front": [
+        3,
+        4,
+        7,
+        12,
+        32
+      ],
+      "back": [
+        1,
+        2
+      ],
+      "sales": 303722394,
+      "pool": 835359281,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 65,
+      "second_prize_amount": 343183
+    },
+    {
+      "issue": "26090",
+      "date": "2026-08-10",
+      "front": [
+        9,
+        14,
+        17,
+        19,
+        24
+      ],
+      "back": [
+        2,
+        9
+      ],
+      "sales": 298321791,
+      "pool": 825721619,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 93,
+      "second_prize_amount": 155846
+    },
+    {
+      "issue": "26089",
+      "date": "2026-08-08",
+      "front": [
+        3,
+        7,
+        12,
+        14,
+        26
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 326458125,
+      "pool": 817996545,
+      "first_prize_count": 3,
+      "first_prize_amount": 9058951,
+      "second_prize_count": 150,
+      "second_prize_amount": 97508
+    },
+    {
+      "issue": "26088",
+      "date": "2026-08-05",
+      "front": [
+        3,
+        9,
+        11,
+        24,
+        27
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 305815169,
+      "pool": 792266898,
+      "first_prize_count": 2,
+      "first_prize_amount": 9662603,
+      "second_prize_count": 160,
+      "second_prize_amount": 74485
+    },
+    {
+      "issue": "26087",
+      "date": "2026-08-03",
+      "front": [
+        5,
+        10,
+        16,
+        24,
+        27
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 306098479,
+      "pool": 768406558,
+      "first_prize_count": 9,
+      "first_prize_amount": 6547013,
+      "second_prize_count": 172,
+      "second_prize_amount": 82652
+    },
+    {
+      "issue": "26086",
+      "date": "2026-08-01",
+      "front": [
+        10,
+        11,
+        18,
+        22,
+        35
+      ],
+      "back": [
+        6,
+        12
+      ],
+      "sales": 327985310,
+      "pool": 813207389,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 121,
+      "second_prize_amount": 129265
+    },
+    {
+      "issue": "26085",
+      "date": "2026-07-29",
+      "front": [
+        3,
+        4,
+        14,
+        28,
+        31
+      ],
+      "back": [
+        5,
+        7
+      ],
+      "sales": 302145325,
+      "pool": 804161465,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 94,
+      "second_prize_amount": 149583
+    },
+    {
+      "issue": "26084",
+      "date": "2026-07-27",
+      "front": [
+        13,
+        25,
+        30,
+        32,
+        33
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 300483424,
+      "pool": 770490757,
+      "first_prize_count": 8,
+      "first_prize_amount": 6621689,
+      "second_prize_count": 81,
+      "second_prize_amount": 153450
+    },
+    {
+      "issue": "26083",
+      "date": "2026-07-25",
+      "front": [
+        14,
+        15,
+        16,
+        23,
+        26
+      ],
+      "back": [
+        7,
+        9
+      ],
+      "sales": 316550987,
+      "pool": 772867559,
+      "first_prize_count": 8,
+      "first_prize_amount": 7215569,
+      "second_prize_count": 135,
+      "second_prize_amount": 119029
+    },
+    {
+      "issue": "26082",
+      "date": "2026-07-22",
+      "front": [
+        16,
+        26,
+        27,
+        28,
+        34
+      ],
+      "back": [
+        2,
+        6
+      ],
+      "sales": 295623678,
+      "pool": 807119056,
+      "first_prize_count": 5,
+      "first_prize_amount": 8286251,
+      "second_prize_count": 76,
+      "second_prize_amount": 205390
+    },
+    {
+      "issue": "26081",
+      "date": "2026-07-20",
+      "front": [
+        8,
+        16,
+        18,
+        24,
+        34
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 301607097,
+      "pool": 784468403,
+      "first_prize_count": 5,
+      "first_prize_amount": 8031396,
+      "second_prize_count": 125,
+      "second_prize_amount": 110123
+    },
+    {
+      "issue": "26080",
+      "date": "2026-07-18",
+      "front": [
+        5,
+        10,
+        15,
+        21,
+        23
+      ],
+      "back": [
+        7,
+        8
+      ],
+      "sales": 325550165,
+      "pool": 765513154,
+      "first_prize_count": 10,
+      "first_prize_amount": 6006451,
+      "second_prize_count": 173,
+      "second_prize_amount": 75312
+    },
+    {
+      "issue": "26079",
+      "date": "2026-07-15",
+      "front": [
+        6,
+        8,
+        23,
+        26,
+        27
+      ],
+      "back": [
+        5,
+        12
+      ],
+      "sales": 301975334,
+      "pool": 794651243,
+      "first_prize_count": 5,
+      "first_prize_amount": 6673829,
+      "second_prize_count": 111,
+      "second_prize_amount": 79445
+    },
+    {
+      "issue": "26078",
+      "date": "2026-07-13",
+      "front": [
+        2,
+        13,
+        20,
+        25,
+        32
+      ],
+      "back": [
+        8,
+        11
+      ],
+      "sales": 302935941,
+      "pool": 818797138,
+      "first_prize_count": 5,
+      "first_prize_amount": 8216073,
+      "second_prize_count": 181,
+      "second_prize_amount": 70136
+    },
+    {
+      "issue": "26077",
+      "date": "2026-07-11",
+      "front": [
+        4,
+        14,
+        19,
+        24,
+        27
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 318922356,
+      "pool": 797164073,
+      "first_prize_count": 2,
+      "first_prize_amount": 9470883,
+      "second_prize_count": 141,
+      "second_prize_amount": 74426
+    },
+    {
+      "issue": "26076",
+      "date": "2026-07-08",
+      "front": [
+        15,
+        20,
+        27,
+        28,
+        35
+      ],
+      "back": [
+        2,
+        11
+      ],
+      "sales": 303115587,
+      "pool": 804904836,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 113,
+      "second_prize_amount": 157623
+    },
+    {
+      "issue": "26075",
+      "date": "2026-07-06",
+      "front": [
+        1,
+        6,
+        16,
+        18,
+        26
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 295227167,
+      "pool": 814593833,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 89,
+      "second_prize_amount": 173463
+    },
+    {
+      "issue": "26074",
+      "date": "2026-07-04",
+      "front": [
+        1,
+        4,
+        10,
+        23,
+        25
+      ],
+      "back": [
+        1,
+        12
+      ],
+      "sales": 319733435,
+      "pool": 818314176,
+      "first_prize_count": 6,
+      "first_prize_amount": 7752365,
+      "second_prize_count": 115,
+      "second_prize_amount": 140052
+    },
+    {
+      "issue": "26073",
+      "date": "2026-07-01",
+      "front": [
+        4,
+        10,
+        22,
+        23,
+        33
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 306363724,
+      "pool": 798037522,
+      "first_prize_count": 6,
+      "first_prize_amount": 8427733,
+      "second_prize_count": 129,
+      "second_prize_amount": 160748
+    },
+    {
+      "issue": "26072",
+      "date": "2026-06-29",
+      "front": [
+        1,
+        13,
+        26,
+        29,
+        30
+      ],
+      "back": [
+        9,
+        11
+      ],
+      "sales": 309759041,
+      "pool": 820383228,
+      "first_prize_count": 5,
+      "first_prize_amount": 8484040,
+      "second_prize_count": 67,
+      "second_prize_amount": 301895
+    },
+    {
+      "issue": "26071",
+      "date": "2026-06-27",
+      "front": [
+        5,
+        13,
+        22,
+        26,
+        32
+      ],
+      "back": [
+        2,
+        3
+      ],
+      "sales": 332658791,
+      "pool": 844492276,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 179,
+      "second_prize_amount": 123704
+    },
+    {
+      "issue": "26070",
+      "date": "2026-06-24",
+      "front": [
+        4,
+        5,
+        15,
+        21,
+        32
+      ],
+      "back": [
+        2,
+        11
+      ],
+      "sales": 312722588,
+      "pool": 814894461,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 112,
+      "second_prize_amount": 142147
+    },
+    {
+      "issue": "26069",
+      "date": "2026-06-22",
+      "front": [
+        12,
+        19,
+        21,
+        24,
+        29
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 312134107,
+      "pool": 757966457,
+      "first_prize_count": 8,
+      "first_prize_amount": 7110906,
+      "second_prize_count": 98,
+      "second_prize_amount": 201724
+    },
+    {
+      "issue": "26068",
+      "date": "2026-06-20",
+      "front": [
+        3,
+        11,
+        12,
+        21,
+        22
+      ],
+      "back": [
+        6,
+        10
+      ],
+      "sales": 333899407,
+      "pool": 802145380,
+      "first_prize_count": 5,
+      "first_prize_amount": 7366555,
+      "second_prize_count": 212,
+      "second_prize_amount": 57893
+    },
+    {
+      "issue": "26067",
+      "date": "2026-06-17",
+      "front": [
+        6,
+        16,
+        18,
+        19,
+        28
+      ],
+      "back": [
+        7,
+        11
+      ],
+      "sales": 322509643,
+      "pool": 791339917,
+      "first_prize_count": 6,
+      "first_prize_amount": 7300268,
+      "second_prize_count": 158,
+      "second_prize_amount": 79968
+    },
+    {
+      "issue": "26066",
+      "date": "2026-06-15",
+      "front": [
+        10,
+        13,
+        19,
+        21,
+        30
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 352461614,
+      "pool": 817519004,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 106,
+      "second_prize_amount": 194605
+    },
+    {
+      "issue": "26065",
+      "date": "2026-06-13",
+      "front": [
+        4,
+        11,
+        12,
+        13,
+        25
+      ],
+      "back": [
+        4,
+        8
+      ],
+      "sales": 361984211,
+      "pool": 802840285,
+      "first_prize_count": 6,
+      "first_prize_amount": 7598219,
+      "second_prize_count": 189,
+      "second_prize_amount": 77875
+    },
+    {
+      "issue": "26064",
+      "date": "2026-06-10",
+      "front": [
+        3,
+        13,
+        15,
+        17,
+        21
+      ],
+      "back": [
+        2,
+        7
+      ],
+      "sales": 352495130,
+      "pool": 787631261,
+      "first_prize_count": 4,
+      "first_prize_amount": 8286328,
+      "second_prize_count": 103,
+      "second_prize_amount": 154532
+    },
+    {
+      "issue": "26063",
+      "date": "2026-06-08",
+      "front": [
+        3,
+        15,
+        20,
+        29,
+        31
+      ],
+      "back": [
+        1,
+        12
+      ],
+      "sales": 353853854,
+      "pool": 762261291,
+      "first_prize_count": 5,
+      "first_prize_amount": 7715951,
+      "second_prize_count": 79,
+      "second_prize_amount": 274025
+    },
+    {
+      "issue": "26062",
+      "date": "2026-06-06",
+      "front": [
+        7,
+        15,
+        20,
+        24,
+        29
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 397538816,
+      "pool": 738675961,
+      "first_prize_count": 15,
+      "first_prize_amount": 5747126,
+      "second_prize_count": 304,
+      "second_prize_amount": 55984
+    },
+    {
+      "issue": "26061",
+      "date": "2026-06-03",
+      "front": [
+        10,
+        12,
+        26,
+        31,
+        35
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 354547009,
+      "pool": 807705563,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 114,
+      "second_prize_amount": 160534
+    },
+    {
+      "issue": "26060",
+      "date": "2026-06-01",
+      "front": [
+        22,
+        28,
+        30,
+        31,
+        34
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 364299680,
+      "pool": 769160539,
+      "first_prize_count": 37,
+      "first_prize_amount": 2645502,
+      "second_prize_count": 98,
+      "second_prize_amount": 319459
+    },
+    {
+      "issue": "26059",
+      "date": "2026-05-30",
+      "front": [
+        6,
+        13,
+        17,
+        19,
+        26
+      ],
+      "back": [
+        7,
+        8
+      ],
+      "sales": 373161795,
+      "pool": 818749861,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 269,
+      "second_prize_amount": 56494
+    },
+    {
+      "issue": "26058",
+      "date": "2026-05-27",
+      "front": [
+        7,
+        12,
+        13,
+        18,
+        34
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 354634349,
+      "pool": 786536913,
+      "first_prize_count": 5,
+      "first_prize_amount": 9961936,
+      "second_prize_count": 118,
+      "second_prize_amount": 209761
+    },
+    {
+      "issue": "26057",
+      "date": "2026-05-25",
+      "front": [
+        23,
+        25,
+        26,
+        27,
+        34
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 341310042,
+      "pool": 801147297,
+      "first_prize_count": 4,
+      "first_prize_amount": 9617059,
+      "second_prize_count": 158,
+      "second_prize_amount": 113112
+    },
+    {
+      "issue": "26056",
+      "date": "2026-05-23",
+      "front": [
+        6,
+        7,
+        18,
+        21,
+        30
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 368991091,
+      "pool": 767589409,
+      "first_prize_count": 6,
+      "first_prize_amount": 7155614,
+      "second_prize_count": 151,
+      "second_prize_amount": 114339
+    },
+    {
+      "issue": "26055",
+      "date": "2026-05-20",
+      "front": [
+        9,
+        10,
+        20,
+        33,
+        35
+      ],
+      "back": [
+        4,
+        11
+      ],
+      "sales": 348746645,
+      "pool": 757078646,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 83,
+      "second_prize_amount": 232027
+    },
+    {
+      "issue": "26054",
+      "date": "2026-05-18",
+      "front": [
+        2,
+        6,
+        14,
+        22,
+        24
+      ],
+      "back": [
+        8,
+        11
+      ],
+      "sales": 349381748,
+      "pool": 718927617,
+      "first_prize_count": 13,
+      "first_prize_amount": 6280305,
+      "second_prize_count": 101,
+      "second_prize_amount": 187940
+    },
+    {
+      "issue": "26053",
+      "date": "2026-05-16",
+      "front": [
+        2,
+        9,
+        14,
+        20,
+        31
+      ],
+      "back": [
+        5,
+        9
+      ],
+      "sales": 374349995,
+      "pool": 738749152,
+      "first_prize_count": 14,
+      "first_prize_amount": 4901960,
+      "second_prize_count": 133,
+      "second_prize_amount": 97647
+    },
+    {
+      "issue": "26052",
+      "date": "2026-05-13",
+      "front": [
+        2,
+        3,
+        20,
+        28,
+        33
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 353399952,
+      "pool": 782179260,
+      "first_prize_count": 9,
+      "first_prize_amount": 6295115,
+      "second_prize_count": 201,
+      "second_prize_amount": 63296
+    },
+    {
+      "issue": "26051",
+      "date": "2026-05-11",
+      "front": [
+        13,
+        18,
+        28,
+        32,
+        33
+      ],
+      "back": [
+        2,
+        11
+      ],
+      "sales": 355675446,
+      "pool": 799348751,
+      "first_prize_count": 4,
+      "first_prize_amount": 9612284,
+      "second_prize_count": 135,
+      "second_prize_amount": 137851
+    },
+    {
+      "issue": "26050",
+      "date": "2026-05-09",
+      "front": [
+        6,
+        10,
+        14,
+        23,
+        33
+      ],
+      "back": [
+        8,
+        10
+      ],
+      "sales": 373660843,
+      "pool": 812279268,
+      "first_prize_count": 6,
+      "first_prize_amount": 8052622,
+      "second_prize_count": 97,
+      "second_prize_amount": 215818
+    },
+    {
+      "issue": "26049",
+      "date": "2026-05-06",
+      "front": [
+        1,
+        6,
+        14,
+        15,
+        17
+      ],
+      "back": [
+        2,
+        3
+      ],
+      "sales": 298483726,
+      "pool": 786081563,
+      "first_prize_count": 6,
+      "first_prize_amount": 7126897,
+      "second_prize_count": 69,
+      "second_prize_amount": 183708
+    },
+    {
+      "issue": "26048",
+      "date": "2026-05-04",
+      "front": [
+        11,
+        17,
+        20,
+        23,
+        35
+      ],
+      "back": [
+        1,
+        10
+      ],
+      "sales": 276914543,
+      "pool": 778139138,
+      "first_prize_count": 7,
+      "first_prize_amount": 6806380,
+      "second_prize_count": 87,
+      "second_prize_amount": 175445
+    },
+    {
+      "issue": "26047",
+      "date": "2026-05-02",
+      "front": [
+        9,
+        20,
+        21,
+        23,
+        28
+      ],
+      "back": [
+        6,
+        11
+      ],
+      "sales": 301530437,
+      "pool": 776088008,
+      "first_prize_count": 5,
+      "first_prize_amount": 7415209,
+      "second_prize_count": 97,
+      "second_prize_amount": 139095
+    },
+    {
+      "issue": "26046",
+      "date": "2026-04-29",
+      "front": [
+        1,
+        13,
+        18,
+        27,
+        33
+      ],
+      "back": [
+        4,
+        7
+      ],
+      "sales": 305905116,
+      "pool": 801117818,
+      "first_prize_count": 6,
+      "first_prize_amount": 6930508,
+      "second_prize_count": 84,
+      "second_prize_amount": 201825
+    },
+    {
+      "issue": "26045",
+      "date": "2026-04-27",
+      "front": [
+        1,
+        15,
+        21,
+        26,
+        33
+      ],
+      "back": [
+        4,
+        7
+      ],
+      "sales": 309445116,
+      "pool": 795611859,
+      "first_prize_count": 7,
+      "first_prize_amount": 6675078,
+      "second_prize_count": 86,
+      "second_prize_amount": 181174
+    },
+    {
+      "issue": "26044",
+      "date": "2026-04-25",
+      "front": [
+        3,
+        8,
+        22,
+        26,
+        29
+      ],
+      "back": [
+        7,
+        10
+      ],
+      "sales": 333443770,
+      "pool": 796949218,
+      "first_prize_count": 8,
+      "first_prize_amount": 6329954,
+      "second_prize_count": 168,
+      "second_prize_amount": 58053
+    },
+    {
+      "issue": "26043",
+      "date": "2026-04-22",
+      "front": [
+        8,
+        12,
+        14,
+        19,
+        22
+      ],
+      "back": [
+        11,
+        12
+      ],
+      "sales": 308301370,
+      "pool": 835097420,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 86,
+      "second_prize_amount": 169385
+    },
+    {
+      "issue": "26042",
+      "date": "2026-04-20",
+      "front": [
+        2,
+        7,
+        13,
+        19,
+        24
+      ],
+      "back": [
+        3,
+        8
+      ],
+      "sales": 311873981,
+      "pool": 783361004,
+      "first_prize_count": 5,
+      "first_prize_amount": 7688311,
+      "second_prize_count": 260,
+      "second_prize_amount": 53840
+    },
+    {
+      "issue": "26041",
+      "date": "2026-04-18",
+      "front": [
+        24,
+        25,
+        27,
+        29,
+        34
+      ],
+      "back": [
+        2,
+        6
+      ],
+      "sales": 342918690,
+      "pool": 804564900,
+      "first_prize_count": 6,
+      "first_prize_amount": 8170700,
+      "second_prize_count": 94,
+      "second_prize_amount": 230708
+    },
+    {
+      "issue": "26040",
+      "date": "2026-04-15",
+      "front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales": 322412866,
+      "pool": 776038688,
+      "first_prize_count": 6,
+      "first_prize_amount": 7492423,
+      "second_prize_count": 118,
+      "second_prize_amount": 125628
+    },
+    {
+      "issue": "26039",
+      "date": "2026-04-13",
+      "front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "back": [
+        6,
+        9
+      ],
+      "sales": 321747230,
+      "pool": 760888094,
+      "first_prize_count": 11,
+      "first_prize_amount": 5717710,
+      "second_prize_count": 175,
+      "second_prize_amount": 50714
+    },
+    {
+      "issue": "26038",
+      "date": "2026-04-11",
+      "front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 343632778,
+      "pool": 799997856,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 174,
+      "second_prize_amount": 92288
+    },
+    {
+      "issue": "26037",
+      "date": "2026-04-08",
+      "front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "back": [
+        6,
+        8
+      ],
+      "sales": 324524682,
+      "pool": 756781635,
+      "first_prize_count": 5,
+      "first_prize_amount": 8402519,
+      "second_prize_count": 133,
+      "second_prize_amount": 119807
+    },
+    {
+      "issue": "26036",
+      "date": "2026-04-06",
+      "front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "back": [
+        5,
+        8
+      ],
+      "sales": 298882570,
+      "pool": 732445104,
+      "first_prize_count": 9,
+      "first_prize_amount": 6291520,
+      "second_prize_count": 114,
+      "second_prize_amount": 106441
+    },
+    {
+      "issue": "26035",
+      "date": "2026-04-04",
+      "front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "back": [
+        8,
+        12
+      ],
+      "sales": 324023066,
+      "pool": 744740092,
+      "first_prize_count": 11,
+      "first_prize_amount": 6715340,
+      "second_prize_count": 91,
+      "second_prize_amount": 180483
+    },
+    {
+      "issue": "26034",
+      "date": "2026-04-01",
+      "front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "back": [
+        8,
+        11
+      ],
+      "sales": 321281232,
+      "pool": 745020716,
+      "first_prize_count": 6,
+      "first_prize_amount": 6785341,
+      "second_prize_count": 215,
+      "second_prize_amount": 59275
+    },
+    {
+      "issue": "26033",
+      "date": "2026-03-30",
+      "front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "back": [
+        2,
+        10
+      ],
+      "sales": 319640788,
+      "pool": 743671788,
+      "first_prize_count": 12,
+      "first_prize_amount": 5620374,
+      "second_prize_count": 250,
+      "second_prize_amount": 29556
+    },
+    {
+      "issue": "26032",
+      "date": "2026-03-28",
+      "front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "back": [
+        1,
+        12
+      ],
+      "sales": 342713464,
+      "pool": 787204235,
+      "first_prize_count": 6,
+      "first_prize_amount": 8149825,
+      "second_prize_count": 141,
+      "second_prize_amount": 117451
+    },
+    {
+      "issue": "26031",
+      "date": "2026-03-25",
+      "front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "back": [
+        5,
+        7
+      ],
+      "sales": 321190415,
+      "pool": 762397267,
+      "first_prize_count": 9,
+      "first_prize_amount": 7576500,
+      "second_prize_count": 82,
+      "second_prize_amount": 285678
+    },
+    {
+      "issue": "26030",
+      "date": "2026-03-23",
+      "front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "back": [
+        5,
+        12
+      ],
+      "sales": 316922568,
+      "pool": 801741816,
+      "first_prize_count": 8,
+      "first_prize_amount": 7605701,
+      "second_prize_count": 97,
+      "second_prize_amount": 179985
+    },
+    {
+      "issue": "26029",
+      "date": "2026-03-21",
+      "front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "back": [
+        5,
+        7
+      ],
+      "sales": 337467964,
+      "pool": 834276729,
+      "first_prize_count": 6,
+      "first_prize_amount": 7877022,
+      "second_prize_count": 144,
+      "second_prize_amount": 115812
+    },
+    {
+      "issue": "26028",
+      "date": "2026-03-18",
+      "front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "back": [
+        1,
+        10
+      ],
+      "sales": 303460918,
+      "pool": 861344045,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 63,
+      "second_prize_amount": 280368
+    },
+    {
+      "issue": "26027",
+      "date": "2026-03-16",
+      "front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "back": [
+        1,
+        11
+      ],
+      "sales": 307838475,
+      "pool": 799972392,
+      "first_prize_count": 7,
+      "first_prize_amount": 6985349,
+      "second_prize_count": 166,
+      "second_prize_amount": 86031
+    },
+    {
+      "issue": "26026",
+      "date": "2026-03-14",
+      "front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 330044286,
+      "pool": 794063793,
+      "first_prize_count": 3,
+      "first_prize_amount": 9638333,
+      "second_prize_count": 119,
+      "second_prize_amount": 145339
+    },
+    {
+      "issue": "26025",
+      "date": "2026-03-11",
+      "front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "back": [
+        3,
+        7
+      ],
+      "sales": 299297449,
+      "pool": 761949362,
+      "first_prize_count": 10,
+      "first_prize_amount": 5872341,
+      "second_prize_count": 147,
+      "second_prize_amount": 62745
+    },
+    {
+      "issue": "26024",
+      "date": "2026-03-09",
+      "front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 293616732,
+      "pool": 790603786,
+      "first_prize_count": 3,
+      "first_prize_amount": 9889639,
+      "second_prize_count": 138,
+      "second_prize_amount": 87504
+    },
+    {
+      "issue": "26023",
+      "date": "2026-03-07",
+      "front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 323009849,
+      "pool": 763063925,
+      "first_prize_count": 6,
+      "first_prize_amount": 7177297,
+      "second_prize_count": 109,
+      "second_prize_amount": 138525
+    },
+    {
+      "issue": "26022",
+      "date": "2026-03-04",
+      "front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "back": [
+        5,
+        6
+      ],
+      "sales": 294728612,
+      "pool": 753076287,
+      "first_prize_count": 10,
+      "first_prize_amount": 5746008,
+      "second_prize_count": 261,
+      "second_prize_amount": 27678
+    },
+    {
+      "issue": "26021",
+      "date": "2026-03-02",
+      "front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 291691198,
+      "pool": 783711295,
+      "first_prize_count": 7,
+      "first_prize_amount": 6463717,
+      "second_prize_count": 161,
+      "second_prize_amount": 73420
+    },
+    {
+      "issue": "26020",
+      "date": "2026-02-28",
+      "front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "back": [
+        10,
+        12
+      ],
+      "sales": 319278064,
+      "pool": 823831821,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 77,
+      "second_prize_amount": 219344
+    },
+    {
+      "issue": "26019",
+      "date": "2026-02-25",
+      "front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "back": [
+        4,
+        12
+      ],
+      "sales": 356165890,
+      "pool": 780263624,
+      "first_prize_count": 8,
+      "first_prize_amount": 7528120,
+      "second_prize_count": 72,
+      "second_prize_amount": 275339
+    },
+    {
+      "issue": "26018",
+      "date": "2026-02-11",
+      "front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "back": [
+        1,
+        12
+      ],
+      "sales": 349431305,
+      "pool": 761611230,
+      "first_prize_count": 7,
+      "first_prize_amount": 6692203,
+      "second_prize_count": 86,
+      "second_prize_amount": 208790
+    },
+    {
+      "issue": "26017",
+      "date": "2026-02-09",
+      "front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "back": [
+        7,
+        12
+      ],
+      "sales": 314171855,
+      "pool": 762704025,
+      "first_prize_count": 6,
+      "first_prize_amount": 7044236,
+      "second_prize_count": 104,
+      "second_prize_amount": 141471
+    },
+    {
+      "issue": "26016",
+      "date": "2026-02-07",
+      "front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "back": [
+        1,
+        6
+      ],
+      "sales": 333666762,
+      "pool": 755649051,
+      "first_prize_count": 13,
+      "first_prize_amount": 5925957,
+      "second_prize_count": 243,
+      "second_prize_amount": 50303
+    },
+    {
+      "issue": "26015",
+      "date": "2026-02-04",
+      "front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "back": [
+        3,
+        11
+      ],
+      "sales": 310086553,
+      "pool": 829148795,
+      "first_prize_count": 4,
+      "first_prize_amount": 9339920,
+      "second_prize_count": 98,
+      "second_prize_amount": 175350
+    },
+    {
+      "issue": "26014",
+      "date": "2026-02-02",
+      "front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "back": [
+        1,
+        6
+      ],
+      "sales": 318884035,
+      "pool": 842732986,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 81,
+      "second_prize_amount": 242159
+    },
+    {
+      "issue": "26013",
+      "date": "2026-01-31",
+      "front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 350779828,
+      "pool": 782886373,
+      "first_prize_count": 10,
+      "first_prize_amount": 6149358,
+      "second_prize_count": 409,
+      "second_prize_amount": 26110
+    },
+    {
+      "issue": "26012",
+      "date": "2026-01-28",
+      "front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "back": [
+        1,
+        6
+      ],
+      "sales": 318917948,
+      "pool": 799554979,
+      "first_prize_count": 5,
+      "first_prize_amount": 6986204,
+      "second_prize_count": 131,
+      "second_prize_amount": 102374
+    },
+    {
+      "issue": "26011",
+      "date": "2026-01-26",
+      "front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "back": [
+        2,
+        10
+      ],
+      "sales": 312938804,
+      "pool": 793323030,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 74,
+      "second_prize_amount": 238777
+    },
+    {
+      "issue": "26010",
+      "date": "2026-01-24",
+      "front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "back": [
+        2,
+        9
+      ],
+      "sales": 336186076,
+      "pool": 751872266,
+      "first_prize_count": 4,
+      "first_prize_amount": 7802471,
+      "second_prize_count": 182,
+      "second_prize_amount": 80971
+    },
+    {
+      "issue": "26009",
+      "date": "2026-01-21",
+      "front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "back": [
+        5,
+        8
+      ],
+      "sales": 302386708,
+      "pool": 734360129,
+      "first_prize_count": 5,
+      "first_prize_amount": 7330817,
+      "second_prize_count": 144,
+      "second_prize_amount": 81886
+    },
+    {
+      "issue": "26008",
+      "date": "2026-01-19",
+      "front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 301922043,
+      "pool": 724155773,
+      "first_prize_count": 4,
+      "first_prize_amount": 7691274,
+      "second_prize_count": 151,
+      "second_prize_amount": 80101
+    },
+    {
+      "issue": "26007",
+      "date": "2026-01-17",
+      "front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 333462560,
+      "pool": 710693230,
+      "first_prize_count": 18,
+      "first_prize_amount": 5482790,
+      "second_prize_count": 213,
+      "second_prize_amount": 47028
+    },
+    {
+      "issue": "26006",
+      "date": "2026-01-14",
+      "front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "back": [
+        6,
+        12
+      ],
+      "sales": 315815131,
+      "pool": 787011243,
+      "first_prize_count": 8,
+      "first_prize_amount": 6674129,
+      "second_prize_count": 217,
+      "second_prize_amount": 61900
+    },
+    {
+      "issue": "26005",
+      "date": "2026-01-12",
+      "front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "back": [
+        6,
+        11
+      ],
+      "sales": 311138123,
+      "pool": 788287446,
+      "first_prize_count": 8,
+      "first_prize_amount": 7117857,
+      "second_prize_count": 77,
+      "second_prize_amount": 200399
+    },
+    {
+      "issue": "26004",
+      "date": "2026-01-10",
+      "front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "back": [
+        5,
+        9
+      ],
+      "sales": 329175580,
+      "pool": 779153160,
+      "first_prize_count": 11,
+      "first_prize_amount": 7203146,
+      "second_prize_count": 174,
+      "second_prize_amount": 60927
+    },
+    {
+      "issue": "26003",
+      "date": "2026-01-07",
+      "front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "back": [
+        2,
+        4
+      ],
+      "sales": 299733101,
+      "pool": 829620750,
+      "first_prize_count": 7,
+      "first_prize_amount": 8930618,
+      "second_prize_count": 122,
+      "second_prize_amount": 117604
+    },
+    {
+      "issue": "26002",
+      "date": "2026-01-05",
+      "front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "back": [
+        7,
+        8
+      ],
+      "sales": 300101679,
+      "pool": 858169056,
+      "first_prize_count": 6,
+      "first_prize_amount": 9775062,
+      "second_prize_count": 125,
+      "second_prize_amount": 105467
+    },
+    {
+      "issue": "26001",
+      "date": "2026-01-03",
+      "front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 309467020,
+      "pool": 875846392,
+      "first_prize_count": 13,
+      "first_prize_amount": 6570234,
+      "second_prize_count": 193,
+      "second_prize_amount": 48202
+    },
+    {
+      "issue": "25150",
+      "date": "2025-12-31",
+      "front": [
+        13,
+        14,
+        15,
+        28,
+        31
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 315770974,
+      "pool": 942601223,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 148,
+      "second_prize_amount": 101123
+    },
+    {
+      "issue": "25149",
+      "date": "2025-12-29",
+      "front": [
+        24,
+        26,
+        30,
+        31,
+        32
+      ],
+      "back": [
+        5,
+        12
+      ],
+      "sales": 293718026,
+      "pool": 921221227,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 77,
+      "second_prize_amount": 220057
+    },
+    {
+      "issue": "25148",
+      "date": "2025-12-27",
+      "front": [
+        3,
+        4,
+        14,
+        30,
+        32
+      ],
+      "back": [
+        8,
+        12
+      ],
+      "sales": 314824866,
+      "pool": 869158981,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 52,
+      "second_prize_amount": 339083
+    },
+    {
+      "issue": "25147",
+      "date": "2025-12-24",
+      "front": [
+        6,
+        16,
+        21,
+        25,
+        33
+      ],
+      "back": [
+        7,
+        8
+      ],
+      "sales": 290531842,
+      "pool": 816064823,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 85,
+      "second_prize_amount": 182730
+    },
+    {
+      "issue": "25146",
+      "date": "2025-12-22",
+      "front": [
+        6,
+        11,
+        13,
+        16,
+        22
+      ],
+      "back": [
+        2,
+        3
+      ],
+      "sales": 295258973,
+      "pool": 762703697,
+      "first_prize_count": 4,
+      "first_prize_amount": 8749278,
+      "second_prize_count": 90,
+      "second_prize_amount": 151069
+    },
+    {
+      "issue": "25145",
+      "date": "2025-12-20",
+      "front": [
+        5,
+        7,
+        20,
+        22,
+        25
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 318998515,
+      "pool": 739212071,
+      "first_prize_count": 12,
+      "first_prize_amount": 6856186,
+      "second_prize_count": 169,
+      "second_prize_amount": 80943
+    },
+    {
+      "issue": "25144",
+      "date": "2025-12-17",
+      "front": [
+        2,
+        5,
+        13,
+        15,
+        28
+      ],
+      "back": [
+        5,
+        8
+      ],
+      "sales": 294039927,
+      "pool": 818422787,
+      "first_prize_count": 15,
+      "first_prize_amount": 6101535,
+      "second_prize_count": 176,
+      "second_prize_amount": 38680
+    },
+    {
+      "issue": "25143",
+      "date": "2025-12-15",
+      "front": [
+        3,
+        4,
+        18,
+        24,
+        29
+      ],
+      "back": [
+        7,
+        12
+      ],
+      "sales": 292194189,
+      "pool": 891182916,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 90,
+      "second_prize_amount": 153076
+    },
+    {
+      "issue": "25142",
+      "date": "2025-12-13",
+      "front": [
+        9,
+        10,
+        14,
+        27,
+        29
+      ],
+      "back": [
+        2,
+        9
+      ],
+      "sales": 305166365,
+      "pool": 850180600,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 166,
+      "second_prize_amount": 72919
+    },
+    {
+      "issue": "25141",
+      "date": "2025-12-10",
+      "front": [
+        4,
+        9,
+        24,
+        28,
+        29
+      ],
+      "back": [
+        2,
+        10
+      ],
+      "sales": 293217299,
+      "pool": 830232368,
+      "first_prize_count": 6,
+      "first_prize_amount": 9722298,
+      "second_prize_count": 80,
+      "second_prize_amount": 178828
+    },
+    {
+      "issue": "25140",
+      "date": "2025-12-08",
+      "front": [
+        4,
+        5,
+        13,
+        18,
+        34
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 294883884,
+      "pool": 850018674,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 88,
+      "second_prize_amount": 135097
+    },
+    {
+      "issue": "25139",
+      "date": "2025-12-06",
+      "front": [
+        8,
+        18,
+        22,
+        30,
+        35
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 319213811,
+      "pool": 830587732,
+      "first_prize_count": 4,
+      "first_prize_amount": 9709642,
+      "second_prize_count": 63,
+      "second_prize_amount": 276299
+    },
+    {
+      "issue": "25138",
+      "date": "2025-12-03",
+      "front": [
+        1,
+        3,
+        19,
+        21,
+        23
+      ],
+      "back": [
+        7,
+        11
+      ],
+      "sales": 299205645,
+      "pool": 795955875,
+      "first_prize_count": 6,
+      "first_prize_amount": 7222472,
+      "second_prize_count": 79,
+      "second_prize_amount": 205985
+    },
+    {
+      "issue": "25137",
+      "date": "2025-12-01",
+      "front": [
+        7,
+        8,
+        9,
+        11,
+        22
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 306419813,
+      "pool": 784972571,
+      "first_prize_count": 7,
+      "first_prize_amount": 6774667,
+      "second_prize_count": 185,
+      "second_prize_amount": 64465
+    },
+    {
+      "issue": "25136",
+      "date": "2025-11-29",
+      "front": [
+        7,
+        11,
+        15,
+        16,
+        23
+      ],
+      "back": [
+        9,
+        11
+      ],
+      "sales": 332166578,
+      "pool": 783829598,
+      "first_prize_count": 11,
+      "first_prize_amount": 9163843,
+      "second_prize_count": 181,
+      "second_prize_amount": 102716
+    },
+    {
+      "issue": "25135",
+      "date": "2025-11-26",
+      "front": [
+        2,
+        10,
+        16,
+        28,
+        32
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 310594999,
+      "pool": 813180323,
+      "first_prize_count": 5,
+      "first_prize_amount": 7889103,
+      "second_prize_count": 127,
+      "second_prize_amount": 118308
+    },
+    {
+      "issue": "25134",
+      "date": "2025-11-24",
+      "front": [
+        7,
+        12,
+        18,
+        27,
+        33
+      ],
+      "back": [
+        9,
+        10
+      ],
+      "sales": 311134788,
+      "pool": 793585609,
+      "first_prize_count": 8,
+      "first_prize_amount": 8817317,
+      "second_prize_count": 245,
+      "second_prize_amount": 50171
+    },
+    {
+      "issue": "25133",
+      "date": "2025-11-22",
+      "front": [
+        4,
+        11,
+        23,
+        27,
+        35
+      ],
+      "back": [
+        7,
+        11
+      ],
+      "sales": 337536466,
+      "pool": 818773870,
+      "first_prize_count": 9,
+      "first_prize_amount": 9025594,
+      "second_prize_count": 90,
+      "second_prize_amount": 179647
+    },
+    {
+      "issue": "25132",
+      "date": "2025-11-19",
+      "front": [
+        1,
+        9,
+        10,
+        12,
+        19
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 313565367,
+      "pool": 850074477,
+      "first_prize_count": 8,
+      "first_prize_amount": 8610168,
+      "second_prize_count": 125,
+      "second_prize_amount": 97627
+    },
+    {
+      "issue": "25131",
+      "date": "2025-11-17",
+      "front": [
+        3,
+        8,
+        25,
+        29,
+        32
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 312224838,
+      "pool": 878666212,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 134,
+      "second_prize_amount": 102430
+    },
+    {
+      "issue": "25130",
+      "date": "2025-11-15",
+      "front": [
+        1,
+        13,
+        16,
+        27,
+        29
+      ],
+      "back": [
+        2,
+        11
+      ],
+      "sales": 347978820,
+      "pool": 855509809,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 98,
+      "second_prize_amount": 202925
+    },
+    {
+      "issue": "25129",
+      "date": "2025-11-12",
+      "front": [
+        3,
+        9,
+        14,
+        28,
+        35
+      ],
+      "back": [
+        2,
+        4
+      ],
+      "sales": 327577708,
+      "pool": 826944600,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 86,
+      "second_prize_amount": 179172
+    },
+    {
+      "issue": "25128",
+      "date": "2025-11-10",
+      "front": [
+        3,
+        6,
+        26,
+        30,
+        33
+      ],
+      "back": [
+        11,
+        12
+      ],
+      "sales": 335180121,
+      "pool": 806116343,
+      "first_prize_count": 9,
+      "first_prize_amount": 9682656,
+      "second_prize_count": 113,
+      "second_prize_amount": 137766
+    },
+    {
+      "issue": "25127",
+      "date": "2025-11-08",
+      "front": [
+        4,
+        5,
+        19,
+        28,
+        29
+      ],
+      "back": [
+        5,
+        8
+      ],
+      "sales": 353038355,
+      "pool": 827515757,
+      "first_prize_count": 36,
+      "first_prize_amount": 5427642,
+      "second_prize_count": 284,
+      "second_prize_amount": 22884
+    },
+    {
+      "issue": "25126",
+      "date": "2025-11-05",
+      "front": [
+        1,
+        8,
+        18,
+        27,
+        30
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 333017418,
+      "pool": 1033170236,
+      "first_prize_count": 8,
+      "first_prize_amount": 8218910,
+      "second_prize_count": 134,
+      "second_prize_amount": 106490
+    },
+    {
+      "issue": "25125",
+      "date": "2025-11-03",
+      "front": [
+        10,
+        11,
+        13,
+        19,
+        35
+      ],
+      "back": [
+        4,
+        11
+      ],
+      "sales": 333554750,
+      "pool": 1071539155,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 116,
+      "second_prize_amount": 145574
+    },
+    {
+      "issue": "25124",
+      "date": "2025-11-01",
+      "front": [
+        6,
+        9,
+        14,
+        26,
+        27
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales": 367907521,
+      "pool": 1062300760,
+      "first_prize_count": 18,
+      "first_prize_amount": 6587901,
+      "second_prize_count": 211,
+      "second_prize_amount": 50264
+    },
+    {
+      "issue": "25123",
+      "date": "2025-10-29",
+      "front": [
+        8,
+        13,
+        24,
+        25,
+        31
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 333755324,
+      "pool": 1136294713,
+      "first_prize_count": 9,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 145,
+      "second_prize_amount": 116755
+    },
+    {
+      "issue": "25122",
+      "date": "2025-10-27",
+      "front": [
+        2,
+        3,
+        6,
+        16,
+        17
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 332420638,
+      "pool": 1153025367,
+      "first_prize_count": 9,
+      "first_prize_amount": 8046946,
+      "second_prize_count": 119,
+      "second_prize_amount": 126281
+    },
+    {
+      "issue": "25121",
+      "date": "2025-10-25",
+      "front": [
+        2,
+        3,
+        8,
+        13,
+        21
+      ],
+      "back": [
+        7,
+        12
+      ],
+      "sales": 356833346,
+      "pool": 1201113534,
+      "first_prize_count": 10,
+      "first_prize_amount": 9198484,
+      "second_prize_count": 114,
+      "second_prize_amount": 150688
+    },
+    {
+      "issue": "25120",
+      "date": "2025-10-22",
+      "front": [
+        11,
+        13,
+        22,
+        26,
+        35
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 325832725,
+      "pool": 1229721100,
+      "first_prize_count": 8,
+      "first_prize_amount": 9990487,
+      "second_prize_count": 113,
+      "second_prize_amount": 132079
+    },
+    {
+      "issue": "25119",
+      "date": "2025-10-20",
+      "front": [
+        8,
+        15,
+        27,
+        29,
+        31
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 319880731,
+      "pool": 1247363714,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 83,
+      "second_prize_amount": 194720
+    },
+    {
+      "issue": "25118",
+      "date": "2025-10-18",
+      "front": [
+        2,
+        8,
+        9,
+        12,
+        21
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 319584678,
+      "pool": 1209569201,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 188,
+      "second_prize_amount": 68761
+    },
+    {
+      "issue": "25117",
+      "date": "2025-10-15",
+      "front": [
+        5,
+        10,
+        18,
+        21,
+        29
+      ],
+      "back": [
+        5,
+        7
+      ],
+      "sales": 302232387,
+      "pool": 1200034223,
+      "first_prize_count": 12,
+      "first_prize_amount": 7523798,
+      "second_prize_count": 249,
+      "second_prize_amount": 49320
+    },
+    {
+      "issue": "25116",
+      "date": "2025-10-13",
+      "front": [
+        2,
+        6,
+        16,
+        22,
+        29
+      ],
+      "back": [
+        8,
+        12
+      ],
+      "sales": 298992508,
+      "pool": 1245943636,
+      "first_prize_count": 0,
+      "first_prize_amount": -1,
+      "second_prize_count": 122,
+      "second_prize_amount": 113528
+    },
+    {
+      "issue": "25115",
+      "date": "2025-10-11",
+      "front": [
+        3,
+        12,
+        14,
+        21,
+        35
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 330363634,
+      "pool": 1188143074,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 79,
+      "second_prize_amount": 233905
+    },
+    {
+      "issue": "25114",
+      "date": "2025-10-08",
+      "front": [
+        3,
+        8,
+        9,
+        12,
+        16
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 286469363,
+      "pool": 1144042317,
+      "first_prize_count": 8,
+      "first_prize_amount": 8266633,
+      "second_prize_count": 110,
+      "second_prize_amount": 101160
+    },
+    {
+      "issue": "25113",
+      "date": "2025-10-06",
+      "front": [
+        1,
+        14,
+        18,
+        28,
+        35
+      ],
+      "back": [
+        2,
+        3
+      ],
+      "sales": 302539540,
+      "pool": 1174480897,
+      "first_prize_count": 14,
+      "first_prize_amount": 8165613,
+      "second_prize_count": 82,
+      "second_prize_amount": 193019
+    },
+    {
+      "issue": "25112",
+      "date": "2025-09-29",
+      "front": [
+        3,
+        4,
+        21,
+        23,
+        24
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 319054991,
+      "pool": 1222244291,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 113,
+      "second_prize_amount": 165203
+    },
+    {
+      "issue": "25111",
+      "date": "2025-09-27",
+      "front": [
+        2,
+        9,
+        14,
+        21,
+        26
+      ],
+      "back": [
+        2,
+        12
+      ],
+      "sales": 331165537,
+      "pool": 1227497634,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 152,
+      "second_prize_amount": 101012
+    },
+    {
+      "issue": "25110",
+      "date": "2025-09-24",
+      "front": [
+        1,
+        15,
+        22,
+        30,
+        31
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 299730589,
+      "pool": 1216735503,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 101,
+      "second_prize_amount": 147187
+    },
+    {
+      "issue": "25109",
+      "date": "2025-09-22",
+      "front": [
+        4,
+        8,
+        10,
+        13,
+        26
+      ],
+      "back": [
+        9,
+        10
+      ],
+      "sales": 313350591,
+      "pool": 1212757053,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 157,
+      "second_prize_amount": 95406
+    },
+    {
+      "issue": "25108",
+      "date": "2025-09-20",
+      "front": [
+        14,
+        18,
+        21,
+        24,
+        29
+      ],
+      "back": [
+        3,
+        6
+      ],
+      "sales": 341209503,
+      "pool": 1188449971,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 125,
+      "second_prize_amount": 122587
+    },
+    {
+      "issue": "25107",
+      "date": "2025-09-17",
+      "front": [
+        5,
+        7,
+        8,
+        15,
+        33
+      ],
+      "back": [
+        6,
+        10
+      ],
+      "sales": 314311008,
+      "pool": 1185080983,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 111,
+      "second_prize_amount": 115382
+    },
+    {
+      "issue": "25106",
+      "date": "2025-09-15",
+      "front": [
+        5,
+        6,
+        11,
+        26,
+        29
+      ],
+      "back": [
+        5,
+        10
+      ],
+      "sales": 314630148,
+      "pool": 1199200033,
+      "first_prize_count": 12,
+      "first_prize_amount": 7501830,
+      "second_prize_count": 136,
+      "second_prize_amount": 93464
+    },
+    {
+      "issue": "25105",
+      "date": "2025-09-13",
+      "front": [
+        15,
+        16,
+        25,
+        28,
+        34
+      ],
+      "back": [
+        10,
+        12
+      ],
+      "sales": 341440186,
+      "pool": 1251025275,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 75,
+      "second_prize_amount": 280822
+    },
+    {
+      "issue": "25104",
+      "date": "2025-09-10",
+      "front": [
+        2,
+        6,
+        9,
+        22,
+        34
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 315640944,
+      "pool": 1199979893,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 95,
+      "second_prize_amount": 170407
+    },
+    {
+      "issue": "25103",
+      "date": "2025-09-08",
+      "front": [
+        5,
+        8,
+        19,
+        32,
+        34
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 310233728,
+      "pool": 1180433357,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 162,
+      "second_prize_amount": 85006
+    },
+    {
+      "issue": "25102",
+      "date": "2025-09-06",
+      "front": [
+        9,
+        10,
+        13,
+        26,
+        28
+      ],
+      "back": [
+        2,
+        4
+      ],
+      "sales": 336362587,
+      "pool": 1157865480,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 100,
+      "second_prize_amount": 174162
+    },
+    {
+      "issue": "25101",
+      "date": "2025-09-03",
+      "front": [
+        5,
+        7,
+        19,
+        26,
+        32
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales": 307833370,
+      "pool": 1106707324,
+      "first_prize_count": 9,
+      "first_prize_amount": 8239676,
+      "second_prize_count": 141,
+      "second_prize_amount": 91574
+    },
+    {
+      "issue": "25100",
+      "date": "2025-09-01",
+      "front": [
+        26,
+        28,
+        32,
+        34,
+        35
+      ],
+      "back": [
+        2,
+        7
+      ],
+      "sales": 313027593,
+      "pool": 1140476606,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 82,
+      "second_prize_amount": 208143
+    },
+    {
+      "issue": "25099",
+      "date": "2025-08-30",
+      "front": [
+        6,
+        12,
+        20,
+        26,
+        31
+      ],
+      "back": [
+        2,
+        4
+      ],
+      "sales": 333985688,
+      "pool": 1089336924,
+      "first_prize_count": 12,
+      "first_prize_amount": 7989550,
+      "second_prize_count": 301,
+      "second_prize_amount": 43436
+    },
+    {
+      "issue": "25098",
+      "date": "2025-08-27",
+      "front": [
+        1,
+        7,
+        9,
+        10,
+        23
+      ],
+      "back": [
+        10,
+        12
+      ],
+      "sales": 308524554,
+      "pool": 1129247143,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 88,
+      "second_prize_amount": 169934
+    },
+    {
+      "issue": "25097",
+      "date": "2025-08-25",
+      "front": [
+        5,
+        24,
+        25,
+        32,
+        34
+      ],
+      "back": [
+        1,
+        9
+      ],
+      "sales": 310927488,
+      "pool": 1077551661,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 63,
+      "second_prize_amount": 281700
+    },
+    {
+      "issue": "25096",
+      "date": "2025-08-23",
+      "front": [
+        2,
+        11,
+        17,
+        22,
+        24
+      ],
+      "back": [
+        7,
+        9
+      ],
+      "sales": 332437847,
+      "pool": 1040644815,
+      "first_prize_count": 12,
+      "first_prize_amount": 7695748,
+      "second_prize_count": 223,
+      "second_prize_amount": 51758
+    },
+    {
+      "issue": "25095",
+      "date": "2025-08-20",
+      "front": [
+        7,
+        13,
+        14,
+        19,
+        27
+      ],
+      "back": [
+        6,
+        10
+      ],
+      "sales": 305061816,
+      "pool": 1082529387,
+      "first_prize_count": 8,
+      "first_prize_amount": 8079377,
+      "second_prize_count": 201,
+      "second_prize_amount": 54829
+    },
+    {
+      "issue": "25094",
+      "date": "2025-08-18",
+      "front": [
+        4,
+        9,
+        17,
+        30,
+        33
+      ],
+      "back": [
+        5,
+        9
+      ],
+      "sales": 307470270,
+      "pool": 1116595093,
+      "first_prize_count": 13,
+      "first_prize_amount": 8274828,
+      "second_prize_count": 176,
+      "second_prize_amount": 70315
+    },
+    {
+      "issue": "25093",
+      "date": "2025-08-16",
+      "front": [
+        1,
+        7,
+        9,
+        16,
+        30
+      ],
+      "back": [
+        2,
+        5
+      ],
+      "sales": 330705608,
+      "pool": 1157754344,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 126,
+      "second_prize_amount": 108929
+    },
+    {
+      "issue": "25092",
+      "date": "2025-08-13",
+      "front": [
+        4,
+        10,
+        17,
+        25,
+        32
+      ],
+      "back": [
+        5,
+        7
+      ],
+      "sales": 305765437,
+      "pool": 1153953579,
+      "first_prize_count": 14,
+      "first_prize_amount": 6332890,
+      "second_prize_count": 216,
+      "second_prize_amount": 55809
+    },
+    {
+      "issue": "25091",
+      "date": "2025-08-11",
+      "front": [
+        1,
+        19,
+        22,
+        25,
+        27
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 307088100,
+      "pool": 1254338103,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 49,
+      "second_prize_amount": 362728
+    },
+    {
+      "issue": "25090",
+      "date": "2025-08-09",
+      "front": [
+        6,
+        14,
+        19,
+        22,
+        27
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 331564816,
+      "pool": 1200005188,
+      "first_prize_count": 7,
+      "first_prize_amount": 9645715,
+      "second_prize_count": 221,
+      "second_prize_amount": 59626
+    },
+    {
+      "issue": "25089",
+      "date": "2025-08-06",
+      "front": [
+        2,
+        11,
+        12,
+        32,
+        34
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 301829705,
+      "pool": 1218712702,
+      "first_prize_count": 68,
+      "first_prize_amount": 5572232,
+      "second_prize_count": 170,
+      "second_prize_amount": 87488
+    },
+    {
+      "issue": "25088",
+      "date": "2025-08-04",
+      "front": [
+        8,
+        9,
+        10,
+        11,
+        35
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 298062525,
+      "pool": 1540665716,
+      "first_prize_count": 9,
+      "first_prize_amount": 7817069,
+      "second_prize_count": 158,
+      "second_prize_amount": 72241
+    },
+    {
+      "issue": "25087",
+      "date": "2025-08-02",
+      "front": [
+        5,
+        13,
+        14,
+        16,
+        20
+      ],
+      "back": [
+        3,
+        8
+      ],
+      "sales": 315319154,
+      "pool": 1579681545,
+      "first_prize_count": 14,
+      "first_prize_amount": 6980988,
+      "second_prize_count": 149,
+      "second_prize_amount": 78989
+    },
+    {
+      "issue": "25086",
+      "date": "2025-07-30",
+      "front": [
+        2,
+        6,
+        23,
+        24,
+        33
+      ],
+      "back": [
+        1,
+        10
+      ],
+      "sales": 295578823,
+      "pool": 1646600667,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 45,
+      "second_prize_amount": 379316
+    },
+    {
+      "issue": "25085",
+      "date": "2025-07-28",
+      "front": [
+        2,
+        5,
+        9,
+        14,
+        33
+      ],
+      "back": [
+        4,
+        9
+      ],
+      "sales": 294227352,
+      "pool": 1595323742,
+      "first_prize_count": 25,
+      "first_prize_amount": 5907764,
+      "second_prize_count": 71,
+      "second_prize_amount": 217226
+    },
+    {
+      "issue": "25084",
+      "date": "2025-07-26",
+      "front": [
+        9,
+        11,
+        13,
+        18,
+        29
+      ],
+      "back": [
+        4,
+        11
+      ],
+      "sales": 315027700,
+      "pool": 1790261423,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 89,
+      "second_prize_amount": 148783
+    },
+    {
+      "issue": "25083",
+      "date": "2025-07-23",
+      "front": [
+        12,
+        17,
+        18,
+        20,
+        34
+      ],
+      "back": [
+        2,
+        5
+      ],
+      "sales": 296169217,
+      "pool": 1769075337,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 98,
+      "second_prize_amount": 145052
+    },
+    {
+      "issue": "25082",
+      "date": "2025-07-21",
+      "front": [
+        2,
+        3,
+        4,
+        12,
+        26
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 296090839,
+      "pool": 1735099174,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 112,
+      "second_prize_amount": 110917
+    },
+    {
+      "issue": "25081",
+      "date": "2025-07-19",
+      "front": [
+        1,
+        4,
+        6,
+        15,
+        18
+      ],
+      "back": [
+        2,
+        3
+      ],
+      "sales": 321712458,
+      "pool": 1745616944,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 75,
+      "second_prize_amount": 229037
+    },
+    {
+      "issue": "25080",
+      "date": "2025-07-16",
+      "front": [
+        9,
+        10,
+        18,
+        22,
+        24
+      ],
+      "back": [
+        3,
+        12
+      ],
+      "sales": 299028201,
+      "pool": 1723670049,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 132,
+      "second_prize_amount": 101935
+    },
+    {
+      "issue": "25079",
+      "date": "2025-07-14",
+      "front": [
+        2,
+        14,
+        32,
+        34,
+        35
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 300459382,
+      "pool": 1685844586,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 42,
+      "second_prize_amount": 387849
+    },
+    {
+      "issue": "25078",
+      "date": "2025-07-12",
+      "front": [
+        7,
+        10,
+        15,
+        21,
+        24
+      ],
+      "back": [
+        5,
+        6
+      ],
+      "sales": 322049886,
+      "pool": 1653989426,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 193,
+      "second_prize_amount": 66462
+    },
+    {
+      "issue": "25077",
+      "date": "2025-07-09",
+      "front": [
+        12,
+        14,
+        16,
+        19,
+        28
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 302633813,
+      "pool": 1664896849,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 61,
+      "second_prize_amount": 297434
+    },
+    {
+      "issue": "25076",
+      "date": "2025-07-07",
+      "front": [
+        11,
+        18,
+        22,
+        25,
+        29
+      ],
+      "back": [
+        4,
+        12
+      ],
+      "sales": 306337461,
+      "pool": 1612133474,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 122,
+      "second_prize_amount": 124331
+    },
+    {
+      "issue": "25075",
+      "date": "2025-07-05",
+      "front": [
+        8,
+        12,
+        16,
+        19,
+        35
+      ],
+      "back": [
+        6,
+        9
+      ],
+      "sales": 327099927,
+      "pool": 1627185578,
+      "first_prize_count": 9,
+      "first_prize_amount": 8126105,
+      "second_prize_count": 142,
+      "second_prize_amount": 86993
+    },
+    {
+      "issue": "25074",
+      "date": "2025-07-02",
+      "front": [
+        2,
+        11,
+        15,
+        18,
+        21
+      ],
+      "back": [
+        5,
+        10
+      ],
+      "sales": 304472528,
+      "pool": 1661629014,
+      "first_prize_count": 10,
+      "first_prize_amount": 8367964,
+      "second_prize_count": 80,
+      "second_prize_amount": 163981
+    },
+    {
+      "issue": "25073",
+      "date": "2025-06-30",
+      "front": [
+        1,
+        4,
+        17,
+        33,
+        34
+      ],
+      "back": [
+        3,
+        9
+      ],
+      "sales": 306793454,
+      "pool": 1695259566,
+      "first_prize_count": 11,
+      "first_prize_amount": 7635760,
+      "second_prize_count": 158,
+      "second_prize_amount": 76908
+    },
+    {
+      "issue": "25072",
+      "date": "2025-06-28",
+      "front": [
+        4,
+        7,
+        15,
+        24,
+        29
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 337329044,
+      "pool": 1739661640,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 131,
+      "second_prize_amount": 125166
+    },
+    {
+      "issue": "25071",
+      "date": "2025-06-25",
+      "front": [
+        1,
+        8,
+        25,
+        31,
+        33
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 313848778,
+      "pool": 1743326978,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 65,
+      "second_prize_amount": 211711
+    },
+    {
+      "issue": "25070",
+      "date": "2025-06-23",
+      "front": [
+        8,
+        9,
+        15,
+        20,
+        22
+      ],
+      "back": [
+        4,
+        12
+      ],
+      "sales": 312961169,
+      "pool": 1718532211,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 112,
+      "second_prize_amount": 123539
+    },
+    {
+      "issue": "25069",
+      "date": "2025-06-21",
+      "front": [
+        4,
+        6,
+        7,
+        33,
+        34
+      ],
+      "back": [
+        9,
+        10
+      ],
+      "sales": 338663590,
+      "pool": 1677561945,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 71,
+      "second_prize_amount": 269001
+    },
+    {
+      "issue": "25068",
+      "date": "2025-06-18",
+      "front": [
+        1,
+        4,
+        17,
+        20,
+        22
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 318966997,
+      "pool": 1628402089,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 98,
+      "second_prize_amount": 159002
+    },
+    {
+      "issue": "25067",
+      "date": "2025-06-16",
+      "front": [
+        6,
+        10,
+        12,
+        21,
+        22
+      ],
+      "back": [
+        1,
+        6
+      ],
+      "sales": 321766533,
+      "pool": 1588528359,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 156,
+      "second_prize_amount": 101197
+    },
+    {
+      "issue": "25066",
+      "date": "2025-06-14",
+      "front": [
+        15,
+        18,
+        27,
+        28,
+        34
+      ],
+      "back": [
+        3,
+        6
+      ],
+      "sales": 339059066,
+      "pool": 1579075869,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 95,
+      "second_prize_amount": 178917
+    },
+    {
+      "issue": "25065",
+      "date": "2025-06-11",
+      "front": [
+        7,
+        25,
+        32,
+        33,
+        35
+      ],
+      "back": [
+        4,
+        9
+      ],
+      "sales": 322427160,
+      "pool": 1539171327,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 103,
+      "second_prize_amount": 123549
+    },
+    {
+      "issue": "25064",
+      "date": "2025-06-09",
+      "front": [
+        5,
+        10,
+        18,
+        20,
+        34
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 328463659,
+      "pool": 1534694449,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 107,
+      "second_prize_amount": 160826
+    },
+    {
+      "issue": "25063",
+      "date": "2025-06-07",
+      "front": [
+        5,
+        18,
+        26,
+        29,
+        32
+      ],
+      "back": [
+        7,
+        10
+      ],
+      "sales": 353640087,
+      "pool": 1482278557,
+      "first_prize_count": 11,
+      "first_prize_amount": 7822918,
+      "second_prize_count": 102,
+      "second_prize_amount": 122650
+    },
+    {
+      "issue": "25062",
+      "date": "2025-06-04",
+      "front": [
+        14,
+        20,
+        27,
+        28,
+        29
+      ],
+      "back": [
+        6,
+        10
+      ],
+      "sales": 331453922,
+      "pool": 1525360041,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 104,
+      "second_prize_amount": 172762
+    },
+    {
+      "issue": "25061",
+      "date": "2025-06-02",
+      "front": [
+        2,
+        11,
+        16,
+        23,
+        28
+      ],
+      "back": [
+        5,
+        10
+      ],
+      "sales": 326041766,
+      "pool": 1489857621,
+      "first_prize_count": 10,
+      "first_prize_amount": 8139831,
+      "second_prize_count": 141,
+      "second_prize_amount": 99022
+    },
+    {
+      "issue": "25060",
+      "date": "2025-05-31",
+      "front": [
+        12,
+        14,
+        19,
+        33,
+        34
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 344759819,
+      "pool": 1530054632,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 97,
+      "second_prize_amount": 205497
+    },
+    {
+      "issue": "25059",
+      "date": "2025-05-28",
+      "front": [
+        3,
+        9,
+        10,
+        11,
+        26
+      ],
+      "back": [
+        1,
+        2
+      ],
+      "sales": 330253002,
+      "pool": 1472810541,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 165,
+      "second_prize_amount": 81352
+    },
+    {
+      "issue": "25058",
+      "date": "2025-05-26",
+      "front": [
+        6,
+        11,
+        15,
+        21,
+        23
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 337041717,
+      "pool": 1457374217,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 147,
+      "second_prize_amount": 119413
+    },
+    {
+      "issue": "25057",
+      "date": "2025-05-24",
+      "front": [
+        9,
+        10,
+        11,
+        12,
+        29
+      ],
+      "back": [
+        1,
+        10
+      ],
+      "sales": 379533383,
+      "pool": 1415654588,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 191,
+      "second_prize_amount": 100021
+    },
+    {
+      "issue": "25056",
+      "date": "2025-05-21",
+      "front": [
+        12,
+        15,
+        28,
+        29,
+        32
+      ],
+      "back": [
+        8,
+        11
+      ],
+      "sales": 354948673,
+      "pool": 1375155244,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 109,
+      "second_prize_amount": 158329
+    },
+    {
+      "issue": "25055",
+      "date": "2025-05-19",
+      "front": [
+        8,
+        10,
+        25,
+        29,
+        30
+      ],
+      "back": [
+        1,
+        2
+      ],
+      "sales": 373248241,
+      "pool": 1329842896,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 110,
+      "second_prize_amount": 194591
+    },
+    {
+      "issue": "25054",
+      "date": "2025-05-17",
+      "front": [
+        3,
+        12,
+        16,
+        21,
+        29
+      ],
+      "back": [
+        1,
+        2
+      ],
+      "sales": 400498726,
+      "pool": 1305673257,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 143,
+      "second_prize_amount": 157222
+    },
+    {
+      "issue": "25053",
+      "date": "2025-05-14",
+      "front": [
+        14,
+        23,
+        29,
+        30,
+        33
+      ],
+      "back": [
+        6,
+        12
+      ],
+      "sales": 378116432,
+      "pool": 1281475209,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 88,
+      "second_prize_amount": 238046
+    },
+    {
+      "issue": "25052",
+      "date": "2025-05-12",
+      "front": [
+        2,
+        4,
+        11,
+        29,
+        30
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 384489687,
+      "pool": 1261675356,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 218,
+      "second_prize_amount": 85037
+    },
+    {
+      "issue": "25051",
+      "date": "2025-05-10",
+      "front": [
+        2,
+        4,
+        13,
+        29,
+        31
+      ],
+      "back": [
+        5,
+        12
+      ],
+      "sales": 402596942,
+      "pool": 1208341380,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 156,
+      "second_prize_amount": 89634
+    },
+    {
+      "issue": "25050",
+      "date": "2025-05-07",
+      "front": [
+        15,
+        18,
+        20,
+        21,
+        34
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 380353203,
+      "pool": 1220697850,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 137,
+      "second_prize_amount": 113717
+    },
+    {
+      "issue": "25049",
+      "date": "2025-05-05",
+      "front": [
+        9,
+        20,
+        22,
+        29,
+        34
+      ],
+      "back": [
+        3,
+        8
+      ],
+      "sales": 350534405,
+      "pool": 1233463084,
+      "first_prize_count": 10,
+      "first_prize_amount": 9368639,
+      "second_prize_count": 78,
+      "second_prize_amount": 227748
+    },
+    {
+      "issue": "25048",
+      "date": "2025-05-03",
+      "front": [
+        2,
+        6,
+        17,
+        23,
+        35
+      ],
+      "back": [
+        6,
+        11
+      ],
+      "sales": 364105069,
+      "pool": 1258998703,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 126,
+      "second_prize_amount": 140526
+    },
+    {
+      "issue": "25047",
+      "date": "2025-04-30",
+      "front": [
+        3,
+        10,
+        11,
+        12,
+        21
+      ],
+      "back": [
+        2,
+        3
+      ],
+      "sales": 367385544,
+      "pool": 1202271493,
+      "first_prize_count": 9,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 167,
+      "second_prize_amount": 105515
+    },
+    {
+      "issue": "25046",
+      "date": "2025-04-28",
+      "front": [
+        4,
+        10,
+        15,
+        20,
+        34
+      ],
+      "back": [
+        4,
+        7
+      ],
+      "sales": 367246953,
+      "pool": 1213336580,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 110,
+      "second_prize_amount": 123790
+    },
+    {
+      "issue": "25045",
+      "date": "2025-04-26",
+      "front": [
+        8,
+        11,
+        21,
+        23,
+        27
+      ],
+      "back": [
+        3,
+        8
+      ],
+      "sales": 394950774,
+      "pool": 1207089477,
+      "first_prize_count": 10,
+      "first_prize_amount": 9199763,
+      "second_prize_count": 140,
+      "second_prize_amount": 126988
+    },
+    {
+      "issue": "25044",
+      "date": "2025-04-23",
+      "front": [
+        15,
+        17,
+        21,
+        22,
+        26
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 368611600,
+      "pool": 1237807812,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 132,
+      "second_prize_amount": 123720
+    },
+    {
+      "issue": "25043",
+      "date": "2025-04-21",
+      "front": [
+        3,
+        16,
+        20,
+        21,
+        27
+      ],
+      "back": [
+        9,
+        11
+      ],
+      "sales": 362168053,
+      "pool": 1212466180,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 143,
+      "second_prize_amount": 132632
+    },
+    {
+      "issue": "25042",
+      "date": "2025-04-19",
+      "front": [
+        6,
+        8,
+        11,
+        18,
+        20
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 391234678,
+      "pool": 1157421361,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 164,
+      "second_prize_amount": 105826
+    },
+    {
+      "issue": "25041",
+      "date": "2025-04-16",
+      "front": [
+        3,
+        4,
+        21,
+        22,
+        27
+      ],
+      "back": [
+        5,
+        11
+      ],
+      "sales": 372136085,
+      "pool": 1110680827,
+      "first_prize_count": 8,
+      "first_prize_amount": 8448564,
+      "second_prize_count": 109,
+      "second_prize_amount": 128409
+    },
+    {
+      "issue": "25040",
+      "date": "2025-04-14",
+      "front": [
+        2,
+        8,
+        16,
+        31,
+        32
+      ],
+      "back": [
+        4,
+        12
+      ],
+      "sales": 365388846,
+      "pool": 1147506477,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 154,
+      "second_prize_amount": 100484
+    },
+    {
+      "issue": "25039",
+      "date": "2025-04-12",
+      "front": [
+        3,
+        7,
+        14,
+        15,
+        19
+      ],
+      "back": [
+        6,
+        10
+      ],
+      "sales": 380283087,
+      "pool": 1128975871,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 99,
+      "second_prize_amount": 192059
+    },
+    {
+      "issue": "25038",
+      "date": "2025-04-09",
+      "front": [
+        7,
+        8,
+        20,
+        26,
+        34
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales": 367355129,
+      "pool": 1098668135,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 145,
+      "second_prize_amount": 106912
+    },
+    {
+      "issue": "25037",
+      "date": "2025-04-07",
+      "front": [
+        5,
+        20,
+        23,
+        27,
+        31
+      ],
+      "back": [
+        4,
+        6
+      ],
+      "sales": 302429281,
+      "pool": 1078059212,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 78,
+      "second_prize_amount": 202241
+    },
+    {
+      "issue": "25036",
+      "date": "2025-04-05",
+      "front": [
+        4,
+        7,
+        13,
+        27,
+        30
+      ],
+      "back": [
+        2,
+        6
+      ],
+      "sales": 303323074,
+      "pool": 1044099471,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 87,
+      "second_prize_amount": 162675
+    },
+    {
+      "issue": "25035",
+      "date": "2025-04-02",
+      "front": [
+        22,
+        25,
+        28,
+        29,
+        30
+      ],
+      "back": [
+        4,
+        8
+      ],
+      "sales": 290834566,
+      "pool": 1034539140,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 85,
+      "second_prize_amount": 167168
+    },
+    {
+      "issue": "25034",
+      "date": "2025-03-31",
+      "front": [
+        4,
+        15,
+        22,
+        28,
+        33
+      ],
+      "back": [
+        6,
+        8
+      ],
+      "sales": 291102580,
+      "pool": 1046884586,
+      "first_prize_count": 12,
+      "first_prize_amount": 6578028,
+      "second_prize_count": 143,
+      "second_prize_amount": 81044
+    },
+    {
+      "issue": "25033",
+      "date": "2025-03-29",
+      "front": [
+        1,
+        2,
+        8,
+        10,
+        33
+      ],
+      "back": [
+        10,
+        12
+      ],
+      "sales": 312033249,
+      "pool": 1132503712,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 107,
+      "second_prize_amount": 144899
+    },
+    {
+      "issue": "25032",
+      "date": "2025-03-26",
+      "front": [
+        12,
+        22,
+        25,
+        27,
+        28
+      ],
+      "back": [
+        1,
+        2
+      ],
+      "sales": 303333312,
+      "pool": 1094382586,
+      "first_prize_count": 0,
+      "first_prize_amount": -1,
+      "second_prize_count": 62,
+      "second_prize_amount": 261176
+    },
+    {
+      "issue": "25031",
+      "date": "2025-03-24",
+      "front": [
+        14,
+        18,
+        20,
+        25,
+        35
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 311643171,
+      "pool": 1024377872,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 72,
+      "second_prize_amount": 247703
+    },
+    {
+      "issue": "25030",
+      "date": "2025-03-22",
+      "front": [
+        3,
+        9,
+        14,
+        24,
+        28
+      ],
+      "back": [
+        6,
+        7
+      ],
+      "sales": 338162194,
+      "pool": 995094280,
+      "first_prize_count": 9,
+      "first_prize_amount": 7699188,
+      "second_prize_count": 178,
+      "second_prize_amount": 72009
+    },
+    {
+      "issue": "25029",
+      "date": "2025-03-19",
+      "front": [
+        5,
+        9,
+        26,
+        31,
+        33
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 314474524,
+      "pool": 1043234947,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 144,
+      "second_prize_amount": 100702
+    },
+    {
+      "issue": "25028",
+      "date": "2025-03-17",
+      "front": [
+        6,
+        8,
+        20,
+        25,
+        29
+      ],
+      "back": [
+        3,
+        7
+      ],
+      "sales": 313737340,
+      "pool": 1006966152,
+      "first_prize_count": 7,
+      "first_prize_amount": 8904156,
+      "second_prize_count": 103,
+      "second_prize_amount": 127524
+    },
+    {
+      "issue": "25027",
+      "date": "2025-03-15",
+      "front": [
+        3,
+        6,
+        11,
+        13,
+        20
+      ],
+      "back": [
+        1,
+        11
+      ],
+      "sales": 333487900,
+      "pool": 1035665607,
+      "first_prize_count": 8,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 117,
+      "second_prize_amount": 151904
+    },
+    {
+      "issue": "25026",
+      "date": "2025-03-12",
+      "front": [
+        2,
+        3,
+        7,
+        17,
+        30
+      ],
+      "back": [
+        1,
+        9
+      ],
+      "sales": 313696373,
+      "pool": 1039296516,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 80,
+      "second_prize_amount": 161515
+    },
+    {
+      "issue": "25025",
+      "date": "2025-03-10",
+      "front": [
+        3,
+        6,
+        8,
+        10,
+        25
+      ],
+      "back": [
+        3,
+        7
+      ],
+      "sales": 313678335,
+      "pool": 993864523,
+      "first_prize_count": 7,
+      "first_prize_amount": 7559158,
+      "second_prize_count": 137,
+      "second_prize_amount": 75409
+    },
+    {
+      "issue": "25024",
+      "date": "2025-03-08",
+      "front": [
+        6,
+        12,
+        13,
+        16,
+        23
+      ],
+      "back": [
+        5,
+        8
+      ],
+      "sales": 331854703,
+      "pool": 1035953603,
+      "first_prize_count": 14,
+      "first_prize_amount": 6364847,
+      "second_prize_count": 132,
+      "second_prize_amount": 65034
+    },
+    {
+      "issue": "25023",
+      "date": "2025-03-05",
+      "front": [
+        10,
+        20,
+        22,
+        24,
+        25
+      ],
+      "back": [
+        9,
+        12
+      ],
+      "sales": 302766777,
+      "pool": 1115584483,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 93,
+      "second_prize_amount": 178006
+    },
+    {
+      "issue": "25022",
+      "date": "2025-03-03",
+      "front": [
+        1,
+        11,
+        13,
+        27,
+        29
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 298217183,
+      "pool": 1103298037,
+      "first_prize_count": 7,
+      "first_prize_amount": 9280845,
+      "second_prize_count": 102,
+      "second_prize_amount": 115866
+    },
+    {
+      "issue": "25021",
+      "date": "2025-03-01",
+      "front": [
+        10,
+        18,
+        25,
+        30,
+        35
+      ],
+      "back": [
+        3,
+        12
+      ],
+      "sales": 335200766,
+      "pool": 1123599303,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 115,
+      "second_prize_amount": 117927
+    },
+    {
+      "issue": "25020",
+      "date": "2025-02-26",
+      "front": [
+        1,
+        9,
+        12,
+        22,
+        29
+      ],
+      "back": [
+        5,
+        9
+      ],
+      "sales": 300087089,
+      "pool": 1132471892,
+      "first_prize_count": 8,
+      "first_prize_amount": 8494966,
+      "second_prize_count": 146,
+      "second_prize_amount": 67527
+    },
+    {
+      "issue": "25019",
+      "date": "2025-02-24",
+      "front": [
+        7,
+        8,
+        11,
+        18,
+        23
+      ],
+      "back": [
+        3,
+        11
+      ],
+      "sales": 296357549,
+      "pool": 1159248699,
+      "first_prize_count": 7,
+      "first_prize_amount": 8207321,
+      "second_prize_count": 199,
+      "second_prize_amount": 56096
+    },
+    {
+      "issue": "25018",
+      "date": "2025-02-22",
+      "front": [
+        1,
+        7,
+        9,
+        20,
+        28
+      ],
+      "back": [
+        1,
+        4
+      ],
+      "sales": 314802603,
+      "pool": 1191928481,
+      "first_prize_count": 16,
+      "first_prize_amount": 7273028,
+      "second_prize_count": 84,
+      "second_prize_amount": 182563
+    },
+    {
+      "issue": "25017",
+      "date": "2025-02-19",
+      "front": [
+        10,
+        12,
+        26,
+        28,
+        31
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 288044955,
+      "pool": 1260507193,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 93,
+      "second_prize_amount": 144416
+    },
+    {
+      "issue": "25016",
+      "date": "2025-02-17",
+      "front": [
+        5,
+        7,
+        12,
+        20,
+        29
+      ],
+      "back": [
+        8,
+        12
+      ],
+      "sales": 288272949,
+      "pool": 1212239218,
+      "first_prize_count": 12,
+      "first_prize_amount": 6900770,
+      "second_prize_count": 157,
+      "second_prize_amount": 87391
+    },
+    {
+      "issue": "25015",
+      "date": "2025-02-15",
+      "front": [
+        7,
+        10,
+        24,
+        31,
+        35
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sales": 314676590,
+      "pool": 1290950588,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 84,
+      "second_prize_amount": 178523
+    },
+    {
+      "issue": "25014",
+      "date": "2025-02-12",
+      "front": [
+        5,
+        19,
+        22,
+        29,
+        35
+      ],
+      "back": [
+        2,
+        10
+      ],
+      "sales": 289867311,
+      "pool": 1278086019,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 128,
+      "second_prize_amount": 106474
+    },
+    {
+      "issue": "25013",
+      "date": "2025-02-10",
+      "front": [
+        14,
+        16,
+        18,
+        20,
+        35
+      ],
+      "back": [
+        2,
+        5
+      ],
+      "sales": 289136668,
+      "pool": 1260404089,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 81,
+      "second_prize_amount": 201895
+    },
+    {
+      "issue": "25012",
+      "date": "2025-02-08",
+      "front": [
+        2,
+        18,
+        19,
+        21,
+        25
+      ],
+      "back": [
+        2,
+        11
+      ],
+      "sales": 358739098,
+      "pool": 1240397718,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 97,
+      "second_prize_amount": 183282
+    },
+    {
+      "issue": "25011",
+      "date": "2025-01-25",
+      "front": [
+        3,
+        6,
+        7,
+        11,
+        27
+      ],
+      "back": [
+        2,
+        8
+      ],
+      "sales": 373437138,
+      "pool": 1183329141,
+      "first_prize_count": 5,
+      "first_prize_amount": 9667253,
+      "second_prize_count": 163,
+      "second_prize_amount": 65086
+    },
+    {
+      "issue": "25010",
+      "date": "2025-01-22",
+      "front": [
+        5,
+        21,
+        28,
+        30,
+        32
+      ],
+      "back": [
+        7,
+        12
+      ],
+      "sales": 314170042,
+      "pool": 1197169901,
+      "first_prize_count": 6,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 86,
+      "second_prize_amount": 171799
+    },
+    {
+      "issue": "25009",
+      "date": "2025-01-20",
+      "front": [
+        3,
+        19,
+        21,
+        30,
+        32
+      ],
+      "back": [
+        6,
+        9
+      ],
+      "sales": 308814993,
+      "pool": 1207630140,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 126,
+      "second_prize_amount": 108815
+    },
+    {
+      "issue": "25008",
+      "date": "2025-01-18",
+      "front": [
+        1,
+        5,
+        7,
+        13,
+        35
+      ],
+      "back": [
+        5,
+        12
+      ],
+      "sales": 336989378,
+      "pool": 1208994728,
+      "first_prize_count": 7,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 132,
+      "second_prize_amount": 94439
+    },
+    {
+      "issue": "25007",
+      "date": "2025-01-15",
+      "front": [
+        15,
+        22,
+        23,
+        25,
+        31
+      ],
+      "back": [
+        1,
+        9
+      ],
+      "sales": 311942681,
+      "pool": 1221403982,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 70,
+      "second_prize_amount": 271022
+    },
+    {
+      "issue": "25006",
+      "date": "2025-01-13",
+      "front": [
+        3,
+        4,
+        13,
+        19,
+        35
+      ],
+      "back": [
+        3,
+        10
+      ],
+      "sales": 315397229,
+      "pool": 1157222668,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 104,
+      "second_prize_amount": 141473
+    },
+    {
+      "issue": "25005",
+      "date": "2025-01-11",
+      "front": [
+        5,
+        6,
+        8,
+        31,
+        32
+      ],
+      "back": [
+        9,
+        11
+      ],
+      "sales": 313119385,
+      "pool": 1135025880,
+      "first_prize_count": 4,
+      "first_prize_amount": 9839697,
+      "second_prize_count": 212,
+      "second_prize_amount": 54953
+    },
+    {
+      "issue": "25004",
+      "date": "2025-01-08",
+      "front": [
+        2,
+        5,
+        9,
+        13,
+        33
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 294103605,
+      "pool": 1149680405,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 102,
+      "second_prize_amount": 138323
+    },
+    {
+      "issue": "25003",
+      "date": "2025-01-06",
+      "front": [
+        10,
+        25,
+        30,
+        32,
+        34
+      ],
+      "back": [
+        4,
+        10
+      ],
+      "sales": 302634553,
+      "pool": 1125887685,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 46,
+      "second_prize_amount": 385970
+    },
+    {
+      "issue": "25002",
+      "date": "2025-01-04",
+      "front": [
+        19,
+        21,
+        22,
+        28,
+        32
+      ],
+      "back": [
+        6,
+        9
+      ],
+      "sales": 328380460,
+      "pool": 1059802299,
+      "first_prize_count": 7,
+      "first_prize_amount": 8977032,
+      "second_prize_count": 90,
+      "second_prize_amount": 140909
+    },
+    {
+      "issue": "25001",
+      "date": "2025-01-01",
+      "front": [
+        5,
+        8,
+        16,
+        17,
+        27
+      ],
+      "back": [
+        4,
+        7
+      ],
+      "sales": 300925149,
+      "pool": 1083648909,
+      "first_prize_count": 12,
+      "first_prize_amount": 7654708,
+      "second_prize_count": 162,
+      "second_prize_amount": 62463
+    },
+    {
+      "issue": "24152",
+      "date": "2024-12-30",
+      "front": [
+        1,
+        2,
+        7,
+        8,
+        31
+      ],
+      "back": [
+        2,
+        10
+      ],
+      "sales": 303398169,
+      "pool": 1125809265,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 145,
+      "second_prize_amount": 113095
+    },
+    {
+      "issue": "24151",
+      "date": "2024-12-28",
+      "front": [
+        5,
+        12,
+        17,
+        19,
+        35
+      ],
+      "back": [
+        10,
+        11
+      ],
+      "sales": 315044922,
+      "pool": 1100535289,
+      "first_prize_count": 5,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 109,
+      "second_prize_amount": 146038
+    },
+    {
+      "issue": "24150",
+      "date": "2024-12-25",
+      "front": [
+        4,
+        11,
+        23,
+        25,
+        34
+      ],
+      "back": [
+        5,
+        7
+      ],
+      "sales": 294938543,
+      "pool": 1082499928,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 146,
+      "second_prize_amount": 85346
+    },
+    {
+      "issue": "24149",
+      "date": "2024-12-23",
+      "front": [
+        2,
+        5,
+        16,
+        18,
+        22
+      ],
+      "back": [
+        7,
+        9
+      ],
+      "sales": 293475449,
+      "pool": 1046459747,
+      "first_prize_count": 3,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 108,
+      "second_prize_amount": 110866
+    },
+    {
+      "issue": "24148",
+      "date": "2024-12-21",
+      "front": [
+        6,
+        9,
+        20,
+        32,
+        35
+      ],
+      "back": [
+        8,
+        11
+      ],
+      "sales": 319089575,
+      "pool": 1027404435,
+      "first_prize_count": 2,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 119,
+      "second_prize_amount": 109466
+    },
+    {
+      "issue": "24147",
+      "date": "2024-12-18",
+      "front": [
+        12,
+        18,
+        21,
+        22,
+        31
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "sales": 297698975,
+      "pool": 981658901,
+      "first_prize_count": 0,
+      "first_prize_amount": -1,
+      "second_prize_count": 75,
+      "second_prize_amount": 223695
+    },
+    {
+      "issue": "24146",
+      "date": "2024-12-16",
+      "front": [
+        5,
+        20,
+        21,
+        22,
+        32
+      ],
+      "back": [
+        3,
+        4
+      ],
+      "sales": 296215559,
+      "pool": 912659139,
+      "first_prize_count": 6,
+      "first_prize_amount": 9555674,
+      "second_prize_count": 125,
+      "second_prize_amount": 106831
+    },
+    {
+      "issue": "24145",
+      "date": "2024-12-14",
+      "front": [
+        1,
+        6,
+        9,
+        22,
+        24
+      ],
+      "back": [
+        1,
+        3
+      ],
+      "sales": 320626163,
+      "pool": 931270188,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 95,
+      "second_prize_amount": 174535
+    },
+    {
+      "issue": "24144",
+      "date": "2024-12-11",
+      "front": [
+        6,
+        7,
+        8,
+        21,
+        30
+      ],
+      "back": [
+        1,
+        5
+      ],
+      "sales": 298735511,
+      "pool": 901592546,
+      "first_prize_count": 4,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 119,
+      "second_prize_amount": 119813
+    },
+    {
+      "issue": "24143",
+      "date": "2024-12-09",
+      "front": [
+        16,
+        20,
+        22,
+        24,
+        31
+      ],
+      "back": [
+        4,
+        5
+      ],
+      "sales": 299228472,
+      "pool": 887487585,
+      "first_prize_count": 6,
+      "first_prize_amount": 9370240,
+      "second_prize_count": 144,
+      "second_prize_amount": 80121
+    }
+  ]
+}

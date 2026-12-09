@@ -8,6 +8,7 @@ import plotly.graph_objects as go
 from flask import Blueprint, render_template
 
 from data_source import DATA_FILE
+from draw_schedule import SHUANGSEQIU, format_next_draw
 
 from .plotly_utils import apply_theme, fig_to_html
 from .prediction import build_prediction_view
@@ -215,4 +216,5 @@ def page():
         odd_even_chart=_odd_even_chart(draws),
         big_small_chart=_big_small_chart(draws),
         prediction=build_prediction_view(draws),
+        next_draw=format_next_draw(SHUANGSEQIU),
     )

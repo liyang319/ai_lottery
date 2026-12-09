@@ -7,6 +7,7 @@ import webbrowser
 from flask import Flask, redirect, url_for
 
 from data_source import refresh_latest
+from dlt_source import refresh_latest as refresh_latest_dlt
 from pages import daletou, shuangseqiu, zuqiu
 from pages.plotly_utils import ensure_plotly_js
 
@@ -51,6 +52,7 @@ def _find_free_port(preferred=8000, attempts=10):
 
 if __name__ == "__main__":
     refresh_latest()
+    refresh_latest_dlt()
     port = _find_free_port(8000)
     url = f"http://127.0.0.1:{port}"
     if port != 8000:

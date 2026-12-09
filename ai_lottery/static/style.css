@@ -167,6 +167,13 @@ html, body {
   font-size: 13px;
 }
 
+.head-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
 .head-badge {
   flex: 0 0 auto;
   padding: 8px 14px;
@@ -176,6 +183,13 @@ html, body {
   color: var(--text-2);
   font-size: 12.5px;
   box-shadow: var(--shadow);
+}
+
+.head-badge.next-draw {
+  border-color: #fecaca;
+  background: #fff7f7;
+  color: #b91c1c;
+  font-weight: 600;
 }
 
 /* ---------- 统计卡片 ---------- */
@@ -1083,6 +1097,7 @@ th.num, td.num {
   .main { padding: 22px 18px 40px; }
 
   .page-head { flex-direction: column; }
+  .head-badges { align-items: flex-start; }
   .head-badge { align-self: flex-start; }
 }
 

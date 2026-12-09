@@ -12,7 +12,10 @@
     <h1>双色球</h1>
     <p>历史开奖数据与号码统计分析 · 共 {{ stats.total }} 期</p>
   </div>
-  <div class="head-badge">最新一期 {{ latest.issue }} 期 · {{ latest.date }}</div>
+  <div class="head-badges">
+    <span class="head-badge">最新一期 {{ latest.issue }} 期 · {{ latest.date }}</span>
+    <span class="head-badge next-draw">下次开奖（北京时间）{{ next_draw }}</span>
+  </div>
 </header>
 
 <section class="stat-grid">
