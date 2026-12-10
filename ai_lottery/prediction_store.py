@@ -48,10 +48,14 @@ def _init(conn):
             crs_json TEXT,
             summary TEXT,
             model TEXT,
+            upset_json TEXT,
             UNIQUE(prediction_date, match_num, match_date)
         )
         """
     )
+    columns = {row[1] for row in conn.execute("PRAGMA table_info(ai_predictions)")}
+    if "upset_json" not in columns:
+        conn.execute("ALTER TABLE ai_predictions ADD COLUMN upset_json TEXT")
 
 
 def save_prediction(match, result):
@@ -70,6 +74,7 @@ def save_prediction(match, result):
         json.dumps(result.get("hafu") or [], ensure_ascii=False),
         json.dumps(result.get("ttg") or [], ensure_ascii=False),
         json.dumps(result.get("crs") or [], ensure_ascii=False),
+        json.dumps(result.get("upset") or None, ensure_ascii=False) if result.get("upset") else None,
         result.get("summary", ""),
         result.get("model", ""),
     )
@@ -81,8 +86,8 @@ def save_prediction(match, result):
                 INSERT INTO ai_predictions (
                     prediction_date, created_at, match_num, match_date, league,
                     home, away, hhad_line, had_json, hhad_json, hafu_json,
-                    ttg_json, crs_json, summary, model
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ttg_json, crs_json, upset_json, summary, model
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(prediction_date, match_num, match_date) DO UPDATE SET
                     created_at = excluded.created_at,
                     league = excluded.league,
@@ -94,6 +99,7 @@ def save_prediction(match, result):
                     hafu_json = excluded.hafu_json,
                     ttg_json = excluded.ttg_json,
                     crs_json = excluded.crs_json,
+                    upset_json = excluded.upset_json,
                     summary = excluded.summary,
                     model = excluded.model
                 """,
@@ -213,6 +219,19 @@ def evaluate(row):
     else:
         markets.append(_market("比分", "无预测", "—", None))
 
+    upset = _load_json(row["upset_json"], {})
+    if isinstance(upset, dict) and upset.get("label"):
+        actual_upset = None
+        if result:
+            if upset.get("market") == "让球胜平负":
+                actual_upset = _outcome(gf + line, ga)
+            else:
+                actual_upset = _outcome(gf, ga)
+        upset["actual"] = actual_upset
+        upset["hit"] = (upset.get("label") == actual_upset) if actual_upset else None
+    else:
+        upset = None
+
     evaluated_count = sum(1 for item in markets if item["hit"] is not None)
     hit_count = sum(1 for item in markets if item["hit"] is True)
     return {
@@ -229,6 +248,7 @@ def evaluate(row):
         "actual_half": actual_half,
         "status": "已结束" if result else "待开奖",
         "markets": markets,
+        "upset": upset,
         "hit_count": hit_count,
         "evaluated_count": evaluated_count,
     }

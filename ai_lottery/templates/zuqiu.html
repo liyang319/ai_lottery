@@ -231,6 +231,7 @@
         </section>
       </div>
       <p class="ai-summary" hidden></p>
+      <p class="ai-upset" hidden></p>
     </article>
     {% endfor %}
   </div>
@@ -440,7 +441,7 @@
     document.querySelectorAll('.chip.pred-high, .chip.pred-mid, .chip.pred-low').forEach(chip => {
       chip.classList.remove('pred-high', 'pred-mid', 'pred-low');
     });
-    document.querySelectorAll('.ai-summary').forEach(el => {
+    document.querySelectorAll('.ai-summary, .ai-upset').forEach(el => {
       el.hidden = true;
       el.textContent = '';
     });
@@ -480,6 +481,17 @@
       } else {
         summary.hidden = true;
         summary.textContent = '';
+      }
+    }
+
+    const upset = card.querySelector('.ai-upset');
+    if (upset) {
+      if (data.upset && data.upset.label) {
+        upset.hidden = false;
+        upset.textContent = `冷门提示：${data.upset.market} · ${data.upset.label} ${data.upset.prob}% — ${data.upset.reason || ''}`;
+      } else {
+        upset.hidden = true;
+        upset.textContent = '';
       }
     }
   }
@@ -586,6 +598,13 @@
         ? `赛果 ${esc(item.actual_score)}` + (item.actual_half ? `（半场 ${esc(item.actual_half)}）` : '')
         : '待开奖';
       const summary = item.summary ? `<p class="pred-history-summary">AI：${esc(item.summary)}</p>` : '';
+      let upsetHtml = '';
+      if (item.upset && item.upset.label) {
+        const upset = item.upset;
+        const hitText = upset.hit === true ? '命中' : upset.hit === false ? '未中' : '待开奖';
+        const hitClass = upset.hit === true ? 'yes' : upset.hit === false ? 'no' : 'none';
+        upsetHtml = `<p class="pred-history-upset"><b>冷门提示：</b>${esc(upset.market)} · ${esc(upset.label)} ${upset.prob}% — ${esc(upset.reason || '')} <span class="pred-hit ${hitClass}">${hitText}</span></p>`;
+      }
       return `<article class="pred-history-card">
         <div class="pred-history-head">
           <div>
@@ -602,6 +621,7 @@
           <thead><tr><th>玩法</th><th>预测</th><th>实际</th><th>命中</th></tr></thead>
           <tbody>${rows}</tbody>
         </table>
+        ${upsetHtml}
         ${summary}
       </article>`;
     }).join('');

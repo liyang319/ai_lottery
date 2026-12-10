@@ -158,6 +158,7 @@ def _prompt(match, history):
 4. 比分给出最可能的 3 个结果，标签只能用：{crs_labels}
 5. 其他玩法概率是绝对概率（不要求和为 100），按从高到低排列。
 6. summary 用不超过 80 字的中文说明判断依据。
+7. upset 给出一个可能的冷门结果：市场只能是“胜平负”或“让球胜平负”，label 必须是非首选的“胜/平/负”；没有合理冷门时 upset 返回 {{}}。
 
 严格按以下 JSON 结构输出：
 {{
@@ -166,6 +167,7 @@ def _prompt(match, history):
   "hafu": [{{"label": "胜胜", "prob": 0}}, {{"label": "胜平", "prob": 0}}, {{"label": "平胜", "prob": 0}}],
   "ttg": [{{"label": "2", "prob": 0}}, {{"label": "3", "prob": 0}}, {{"label": "1", "prob": 0}}],
   "crs": [{{"label": "2:1", "prob": 0}}, {{"label": "1:0", "prob": 0}}, {{"label": "1:1", "prob": 0}}],
+  "upset": {{"market": "胜平负", "label": "平", "prob": 0, "reason": "简短说明"}},
   "summary": "简短说明"
 }}"""
 
@@ -278,6 +280,68 @@ def _top(raw, allowed, limit=3):
     ]
 
 
+_UPSET_MARKETS = {
+    "胜平负": "胜平负",
+    "had": "胜平负",
+    "让球胜平负": "让球胜平负",
+    "让球": "让球胜平负",
+    "hhad": "让球胜平负",
+}
+_UPSET_LABELS = {
+    "胜": "胜", "主胜": "胜",
+    "平": "平", "平局": "平",
+    "负": "负", "客胜": "负",
+}
+
+
+def _build_upset(raw, had, hhad):
+    markets = [("胜平负", had), ("让球胜平负", hhad)]
+
+    def favorite(probs):
+        return max(probs, key=probs.get) if probs else None
+
+    reason = ""
+    if isinstance(raw, dict):
+        market_raw = str(raw.get("market") or "").strip()
+        market = _UPSET_MARKETS.get(market_raw) or _UPSET_MARKETS.get(market_raw.lower())
+        label = _UPSET_LABELS.get(str(raw.get("label") or "").strip())
+        reason = str(raw.get("reason") or "")[:120]
+        probs = dict(markets).get(market) or {}
+        if (
+            market
+            and label
+            and probs
+            and label in probs
+            and label != favorite(probs)
+            and sum(probs.values()) > 0
+        ):
+            return {
+                "market": market,
+                "label": label,
+                "prob": probs[label],
+                "reason": reason or "模型给出的冷门候选",
+            }
+
+    best = None
+    for market, probs in markets:
+        if not probs or sum(probs.values()) <= 0:
+            continue
+        top = favorite(probs)
+        for label, prob in probs.items():
+            if label == top:
+                continue
+            if best is None or prob > best[2]:
+                best = (market, label, prob)
+    if best and best[2] >= 15:
+        return {
+            "market": best[0],
+            "label": best[1],
+            "prob": best[2],
+            "reason": "非首选结果中概率相对较高，需防范",
+        }
+    return None
+
+
 def _parse(content, match):
     text = content.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.MULTILINE).strip()
@@ -292,12 +356,15 @@ def _parse(content, match):
     hafu_allowed = {item["label"] for item in match["hafu"]}
     ttg_allowed = {item["label"] for item in match["ttg"]}
     crs_allowed = {item["label"] for group in ("win", "draw", "loss") for item in match["crs"][group]}
+    had = _had_result(data.get("had"), match["had_available"])
+    hhad = _had_result(data.get("hhad"), match["hhad_available"])
     return {
-        "had": _had_result(data.get("had"), match["had_available"]),
-        "hhad": _had_result(data.get("hhad"), match["hhad_available"]),
+        "had": had,
+        "hhad": hhad,
         "hafu": _top(data.get("hafu"), hafu_allowed),
         "ttg": _top(data.get("ttg"), ttg_allowed),
         "crs": _top(data.get("crs"), crs_allowed),
+        "upset": _build_upset(data.get("upset"), had, hhad),
         "summary": str(data.get("summary") or "")[:200],
     }
 
@@ -357,7 +424,10 @@ def predict_match(match, history, api_key, force=False):
     cache_key = _cache_key(match)
     cached = _CACHE.get(cache_key)
     if not force and cached and time.time() - cached[0] < CACHE_TTL:
-        return {**cached[1], "cached": True}
+        result = dict(cached[1])
+        if "upset" not in result:
+            result["upset"] = _build_upset(None, result.get("had") or {}, result.get("hhad") or {})
+        return {**result, "cached": True}
 
     prompt = _prompt(match, history)
     content = _call_deepseek(
