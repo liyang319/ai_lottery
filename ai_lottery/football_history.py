@@ -509,11 +509,13 @@ def _flashscore_halftime(event_id):
     return None
 
 
-def find_result(home_name, away_name, match_date):
+def find_result(home_name, away_name, match_date, league=None):
     """查找已结束比赛的最终比分与半场比分（从预测的主队视角）。"""
     try:
         target = datetime.strptime(match_date, "%Y-%m-%d").date()
     except (TypeError, ValueError):
+        return None
+    if target > datetime.now().date():
         return None
     home_spec = TEAMS.get(home_name)
     away_spec = TEAMS.get(away_name)
@@ -551,31 +553,37 @@ def find_result(home_name, away_name, match_date):
             }
         return None
 
-    keys = ("CL", "EL", "FIC", "AZ1")
-    for key in keys:
-        try:
-            found = from_soccerway(_soccerway_records(key))
-        except Exception:
-            continue
-        if found:
-            return found
-
-    # 比赛日期已到但仍未找到结果时，强制刷新一次赛果缓存
-    if target <= datetime.now().date():
+    def search_soccerway(keys, force=False):
         for key in keys:
             try:
-                found = from_soccerway(_soccerway_records(key, force=True))
+                found = from_soccerway(_soccerway_records(key, force=force))
             except Exception:
                 continue
             if found:
                 return found
+        return None
+
+    league_keys = {
+        "欧冠": ("CL",),
+        "欧罗巴": ("EL",),
+        "杯赛": ("FIC", "CL", "EL"),
+        "阿塞拜疆超": ("AZ1",),
+    }
+    keys = league_keys.get(league, ("CL", "EL", "FIC", "AZ1"))
+    if league is None or league in league_keys:
+        found = search_soccerway(keys)
+        if found:
+            return found
+        found = search_soccerway(keys, force=True)
+        if found:
+            return found
 
     leagues = {spec.get("league") for spec in (home_spec, away_spec) if spec.get("league")}
-    for league in leagues:
-        if league == "AZ1":
+    for league_code in leagues:
+        if league_code == "AZ1":
             continue
         try:
-            rows = _league_rows(league)
+            rows = _league_rows(league_code)
         except Exception:
             continue
         for row in rows:
@@ -600,8 +608,13 @@ def find_result(home_name, away_name, match_date):
                 "away_score": ag,
                 "ht_home": ht_home,
                 "ht_away": ht_away,
-                "competition": LEAGUE_LABELS.get(league, league),
+                "competition": LEAGUE_LABELS.get(league_code, league_code),
             }
+
+    if league is not None and league not in league_keys:
+        found = search_soccerway(("CL", "EL", "FIC", "AZ1"))
+        if found:
+            return found
     return None
 
 

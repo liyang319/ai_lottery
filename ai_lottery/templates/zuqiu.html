@@ -611,6 +611,8 @@
     const date = dateInput.value;
     if (!date) return;
     statusEl.textContent = '查询中…';
+    resultsEl.innerHTML = '<p class="history-loading">正在查询…</p>';
+    queryBtn.disabled = true;
     try {
       const res = await fetch('/zuqiu/predictions?date=' + encodeURIComponent(date));
       const data = await res.json();
@@ -620,6 +622,8 @@
     } catch (error) {
       resultsEl.innerHTML = '';
       statusEl.textContent = error.message || '查询失败';
+    } finally {
+      queryBtn.disabled = false;
     }
   }
 

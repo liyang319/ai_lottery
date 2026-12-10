@@ -148,7 +148,7 @@ def evaluate(row):
     crs = _load_json(row["crs_json"], [])
 
     try:
-        result = find_result(row["home"], row["away"], row["match_date"])
+        result = find_result(row["home"], row["away"], row["match_date"], row["league"])
     except Exception:
         result = None
     actual_score = None
