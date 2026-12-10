@@ -26,14 +26,16 @@ LEAGUE_LABELS = {
     "E0": "英超", "SP1": "西甲", "I1": "意甲", "D1": "德甲", "F1": "法甲",
     "N1": "荷甲", "P1": "葡超", "B1": "比甲", "T1": "土超", "G1": "希腊超",
     "SC0": "苏超", "AUT": "奥甲", "NOR": "挪超", "CZ1": "捷甲", "AZ1": "阿塞拜疆超",
-    "E1": "英冠",
+    "E1": "英冠", "BRA": "巴甲", "MEX": "墨超", "POL": "波甲",
 }
-EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超"}
+DOMESTIC_LEAGUE_LABELS = set(LEAGUE_LABELS.values())
+EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超", "BRA": "巴甲", "MEX": "墨超", "POL": "波甲"}
 CZ_URL = "https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2026-27_cz1.txt"
 SOCCERWAY_PAGES = {
     "AZ1": ("https://www.soccerway.com/azerbaijan/premier-league/", "阿塞拜疆超"),
     "CL": ("https://www.soccerway.com/europe/champions-league/", "欧冠"),
     "EL": ("https://www.soccerway.com/europe/europa-league/", "欧罗巴"),
+    "UECL": ("https://www.soccerway.com/europe/conference-league/", "欧协联"),
     "FIC": ("https://www.soccerway.com/world/fifa-intercontinental-cup/", "洲际杯"),
 }
 SOCCERWAY_TTL = 6 * 3600
@@ -170,9 +172,12 @@ TEAMS = {
     "贝西克塔": {"league": "T1", "csv": ["Besiktas"], "cl": ["Beşiktaş", "Besiktas"]},
     "伯恩茅斯": {"league": "E0", "csv": ["Bournemouth"], "cl": ["Bournemouth"]},
     "比尔森": {"league": "CZ1", "csv": ["Viktoria Plzeň"], "cl": ["Plzeň", "Plzen"]},
-    "比亚韦": {"league": None, "csv": [], "cl": ["Jagiellonia"]},
-    "帕梅拉斯": {"league": None, "csv": [], "cl": ["Palmeiras"]},
-    "托卢卡": {"league": None, "csv": [], "cl": ["Toluca"]},
+    "比亚韦": {"league": "POL", "csv": ["Jagiellonia"], "cl": ["Jagiellonia"]},
+    "帕梅拉斯": {"league": "BRA", "csv": ["Palmeiras"], "cl": ["Palmeiras"]},
+    "托卢卡": {"league": "MEX", "csv": ["Toluca"], "cl": ["Toluca"]},
+    "弗赖堡": {"league": "D1", "csv": ["Freiburg"], "cl": ["Freiburg"]},
+    "帕纳辛纳": {"league": "G1", "csv": ["Panathinaikos"], "cl": ["Panathinaikos"]},
+    "圣图尔登": {"league": "B1", "csv": ["St Truiden"], "cl": ["Sint-Truiden", "St Truiden", "St. Truiden"]},
     # 数据源未覆盖联赛（仅保留欧冠交锋关键字）
     "萨巴赫": {"league": "AZ1", "csv": ["Sabah FC"], "cl": ["Sabah"]},
 }
@@ -273,7 +278,7 @@ def _league_rows(league, season=None):
 
 def _extra_season(code):
     today = datetime.now()
-    if code in {"NOR", "SWE", "FIN"}:
+    if code in {"NOR", "SWE", "FIN", "BRA"}:
         return str(today.year)
     start = today.year if today.month >= 7 else today.year - 1
     return f"{start}/{start + 1}"
@@ -566,7 +571,9 @@ def find_result(home_name, away_name, match_date, league=None):
     league_keys = {
         "欧冠": ("CL",),
         "欧罗巴": ("EL",),
-        "杯赛": ("FIC", "CL", "EL"),
+        "欧协联": ("UECL",),
+        "洲际杯": ("FIC", "CL", "EL"),
+        "杯赛": ("FIC", "CL", "EL", "UECL"),
         "阿塞拜疆超": ("AZ1",),
     }
     keys = league_keys.get(league, ("CL", "EL", "FIC", "AZ1"))
@@ -666,7 +673,7 @@ def enrich_domestic_ranks(groups):
     leagues = set()
     for group in groups:
         for match in group["matches"]:
-            if match.get("league") != "欧冠":
+            if match.get("league") in DOMESTIC_LEAGUE_LABELS:
                 continue
             for side in ("home", "away"):
                 spec = TEAMS.get(match[side])
@@ -678,7 +685,7 @@ def enrich_domestic_ranks(groups):
             list(pool.map(lambda lg: _safe_standings(lg), leagues))
     for group in groups:
         for match in group["matches"]:
-            if match.get("league") != "欧冠":
+            if match.get("league") in DOMESTIC_LEAGUE_LABELS:
                 continue
             home = team_info(match["home"])
             away = team_info(match["away"])
