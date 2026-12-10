@@ -26,12 +26,15 @@ LEAGUE_LABELS = {
     "E0": "英超", "SP1": "西甲", "I1": "意甲", "D1": "德甲", "F1": "法甲",
     "N1": "荷甲", "P1": "葡超", "B1": "比甲", "T1": "土超", "G1": "希腊超",
     "SC0": "苏超", "AUT": "奥甲", "NOR": "挪超", "CZ1": "捷甲", "AZ1": "阿塞拜疆超",
+    "E1": "英冠",
 }
 EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超"}
 CZ_URL = "https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2026-27_cz1.txt"
 SOCCERWAY_PAGES = {
     "AZ1": ("https://www.soccerway.com/azerbaijan/premier-league/", "阿塞拜疆超"),
     "CL": ("https://www.soccerway.com/europe/champions-league/", "欧冠"),
+    "EL": ("https://www.soccerway.com/europe/europa-league/", "欧罗巴"),
+    "FIC": ("https://www.soccerway.com/world/fifa-intercontinental-cup/", "洲际杯"),
 }
 SOCCERWAY_TTL = 6 * 3600
 H2H_URL = "https://global.flashscore.ninja/2020/x/feed/df_hh_1_{event_id}"
@@ -93,7 +96,7 @@ TEAMS = {
     # 西甲
     "巴萨": {"league": "SP1", "csv": ["Barcelona"], "cl": ["FC Barcelona", "Barcelona"]},
     "皇马": {"league": "SP1", "csv": ["Real Madrid"], "cl": ["Real Madrid"]},
-    "马竞": {"league": "SP1", "csv": ["Ath Madrid"], "cl": ["Atlético de Madrid", "Atletico Madrid"]},
+    "马竞": {"league": "SP1", "csv": ["Ath Madrid"], "cl": ["Atlético de Madrid", "Atletico Madrid", "Atl. Madrid"]},
     "比利亚雷": {"league": "SP1", "csv": ["Villarreal"], "cl": ["Villarreal"]},
     "塞维利亚": {"league": "SP1", "csv": ["Sevilla"], "cl": ["Sevilla"]},
     "皇家社会": {"league": "SP1", "csv": ["Sociedad"], "cl": ["Real Sociedad"]},
@@ -116,7 +119,7 @@ TEAMS = {
     "法兰克福": {"league": "D1", "csv": ["Ein Frankfurt"], "cl": ["Eintracht Frankfurt"]},
     "斯图加特": {"league": "D1", "csv": ["Stuttgart"], "cl": ["Stuttgart"]},
     # 法甲
-    "巴黎圣曼": {"league": "F1", "csv": ["Paris SG"], "cl": ["Paris Saint-Germain"]},
+    "巴黎圣曼": {"league": "F1", "csv": ["Paris SG"], "cl": ["Paris Saint-Germain", "PSG"]},
     "马赛": {"league": "F1", "csv": ["Marseille"], "cl": ["Marseille"]},
     "摩纳哥": {"league": "F1", "csv": ["Monaco"], "cl": ["Monaco"]},
     "里昂": {"league": "F1", "csv": ["Lyon"], "cl": ["Lyon"]},
@@ -150,6 +153,26 @@ TEAMS = {
     "博德闪耀": {"league": "NOR", "csv": ["Bodo/Glimt"], "cl": ["Bodø", "Bodo"]},
     "LASK林茨": {"league": "AUT", "csv": ["LASK"], "cl": ["LASK"]},
     "斯拉维亚": {"league": "CZ1", "csv": ["Slavia Praha"], "cl": ["Slavia"]},
+    # 英冠
+    "林肯城": {"league": "E1", "csv": ["Lincoln"], "cl": ["Lincoln"]},
+    "斯托克城": {"league": "E1", "csv": ["Stoke"], "cl": ["Stoke"]},
+    "南安普敦": {"league": "E1", "csv": ["Southampton"], "cl": ["Southampton"]},
+    "伯恩利": {"league": "E1", "csv": ["Burnley"], "cl": ["Burnley"]},
+    # 欧罗巴等其他赛事球队
+    "塞尔塔": {"league": "SP1", "csv": ["Celta"], "cl": ["Celta"]},
+    "水晶宫": {"league": "E0", "csv": ["Crystal Palace"], "cl": ["Crystal Palace"]},
+    "霍芬海姆": {"league": "D1", "csv": ["Hoffenheim"], "cl": ["Hoffenheim"]},
+    "安德莱": {"league": "B1", "csv": ["Anderlecht"], "cl": ["Anderlecht"]},
+    "阿尔克马": {"league": "N1", "csv": ["AZ Alkmaar"], "cl": ["AZ Alkmaar"]},
+    "格风暴": {"league": "AUT", "csv": ["Sturm Graz"], "cl": ["Sturm Graz"]},
+    "桑德兰": {"league": "E0", "csv": ["Sunderland"], "cl": ["Sunderland"]},
+    "圣吉联合": {"league": "B1", "csv": ["St. Gilloise"], "cl": ["Union Saint-Gilloise", "Saint-Gilloise", "Union SG"]},
+    "贝西克塔": {"league": "T1", "csv": ["Besiktas"], "cl": ["Beşiktaş", "Besiktas"]},
+    "伯恩茅斯": {"league": "E0", "csv": ["Bournemouth"], "cl": ["Bournemouth"]},
+    "比尔森": {"league": "CZ1", "csv": ["Viktoria Plzeň"], "cl": ["Plzeň", "Plzen"]},
+    "比亚韦": {"league": None, "csv": [], "cl": ["Jagiellonia"]},
+    "帕梅拉斯": {"league": None, "csv": [], "cl": ["Palmeiras"]},
+    "托卢卡": {"league": None, "csv": [], "cl": ["Toluca"]},
     # 数据源未覆盖联赛（仅保留欧冠交锋关键字）
     "萨巴赫": {"league": "AZ1", "csv": ["Sabah FC"], "cl": ["Sabah"]},
 }
@@ -205,10 +228,10 @@ def _ssl_context():
     return ssl.create_default_context(cafile=certifi.where())
 
 
-def _download(url, path, ttl, headers=None):
+def _download(url, path, ttl, headers=None, force=False):
     path.parent.mkdir(parents=True, exist_ok=True)
     with _DOWNLOAD_LOCK:
-        if path.exists() and time.time() - path.stat().st_mtime < ttl:
+        if not force and path.exists() and time.time() - path.stat().st_mtime < ttl:
             return path.read_text(encoding="utf-8-sig", errors="replace")
         request_headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
         if headers:
@@ -315,12 +338,17 @@ def _cz_rows():
     return rows
 
 
-def _soccerway_records(key):
+def _soccerway_records(key, force=False):
     cached = _SW_CACHE.get(key)
-    if cached and time.time() - cached[0] < SOCCERWAY_TTL:
+    if not force and cached and time.time() - cached[0] < SOCCERWAY_TTL:
         return cached[1]
     url, competition = SOCCERWAY_PAGES[key]
-    text = _download(url, CSV_DIR.parent / "football_soccerway" / f"{key}.html", SOCCERWAY_TTL)
+    text = _download(
+        url,
+        CSV_DIR.parent / "football_soccerway" / f"{key}.html",
+        SOCCERWAY_TTL,
+        force=force,
+    )
     starts = [match.start() for match in re.finditer(r"AA÷", text)]
     records = []
     seen = set()
@@ -497,11 +525,7 @@ def find_result(home_name, away_name, match_date):
     def close(match_day):
         return abs((match_day - target).days) <= 1
 
-    for key in ("CL", "AZ1"):
-        try:
-            records = _soccerway_records(key)
-        except Exception:
-            continue
+    def from_soccerway(records):
         for item in records:
             if item["status"] != "3" or item["home_score"] is None or item["away_score"] is None:
                 continue
@@ -525,6 +549,26 @@ def find_result(home_name, away_name, match_date):
                 "ht_away": ht_away,
                 "competition": item["competition"],
             }
+        return None
+
+    keys = ("CL", "EL", "FIC", "AZ1")
+    for key in keys:
+        try:
+            found = from_soccerway(_soccerway_records(key))
+        except Exception:
+            continue
+        if found:
+            return found
+
+    # 比赛日期已到但仍未找到结果时，强制刷新一次赛果缓存
+    if target <= datetime.now().date():
+        for key in keys:
+            try:
+                found = from_soccerway(_soccerway_records(key, force=True))
+            except Exception:
+                continue
+            if found:
+                return found
 
     leagues = {spec.get("league") for spec in (home_spec, away_spec) if spec.get("league")}
     for league in leagues:

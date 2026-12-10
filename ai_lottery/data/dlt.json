@@ -1,7 +1,28 @@
 {
   "lottery": "超级大乐透",
-  "note": "数据来源：中国体育彩票官方开奖结果（最近 300 期，更新于 2026-12-09 17:33）。",
+  "note": "数据来源：中国体育彩票官方开奖结果（最近 300 期，更新于 2026-12-10 10:47）。",
   "draws": [
+    {
+      "issue": "26141",
+      "date": "2026-12-09",
+      "front": [
+        1,
+        2,
+        6,
+        18,
+        34
+      ],
+      "back": [
+        8,
+        11
+      ],
+      "sales": 303738364,
+      "pool": 782482026,
+      "first_prize_count": 1,
+      "first_prize_amount": 10000000,
+      "second_prize_count": 105,
+      "second_prize_amount": 143437
+    },
     {
       "issue": "26140",
       "date": "2026-12-07",
@@ -6280,27 +6301,6 @@
       "first_prize_amount": 10000000,
       "second_prize_count": 119,
       "second_prize_amount": 119813
-    },
-    {
-      "issue": "24143",
-      "date": "2024-12-09",
-      "front": [
-        16,
-        20,
-        22,
-        24,
-        31
-      ],
-      "back": [
-        4,
-        5
-      ],
-      "sales": 299228472,
-      "pool": 887487585,
-      "first_prize_count": 6,
-      "first_prize_amount": 9370240,
-      "second_prize_count": 144,
-      "second_prize_amount": 80121
     }
   ]
 }

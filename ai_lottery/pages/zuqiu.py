@@ -1,5 +1,6 @@
 """足彩页面：展示竞彩足球当前可竞猜的比赛场次与赔率。"""
 
+from collections import Counter
 from datetime import datetime
 
 from flask import Blueprint, jsonify, render_template, request
@@ -17,9 +18,16 @@ def page():
     force = request.args.get("refresh") == "1"
     data = None
     error = None
+    leagues = []
     try:
         data = get_current_matches(force=force)
         enrich_domestic_ranks(data["groups"])
+        counts = Counter(
+            match["league"]
+            for group in data["groups"]
+            for match in group["matches"]
+        )
+        leagues = [(name, count) for name, count in sorted(counts.items(), key=lambda item: (-item[1], item[0]))]
     except Exception as exc:
         error = str(exc)
     return render_template(
@@ -28,6 +36,7 @@ def page():
         data=data,
         error=error,
         today=datetime.now().strftime("%Y-%m-%d"),
+        leagues=leagues,
     )
 
 

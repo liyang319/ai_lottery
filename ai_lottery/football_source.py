@@ -182,6 +182,32 @@ def _build_view(groups):
     }
 
 
+def _filter_today(view):
+    today = datetime.now().strftime("%Y-%m-%d")
+    groups = [group for group in view.get("groups") or [] if group.get("date") == today]
+    all_matches = [match for group in groups for match in group["matches"]]
+    selling = [match for match in all_matches if match["selling"]]
+    kickoffs = sorted(
+        f"{match['date']} {match['time']}" for match in selling if match["date"]
+    )
+    earliest = "—"
+    if kickoffs:
+        date_part, time_part = kickoffs[0].split(" ")
+        earliest = f"{date_part[5:]} {time_part}"
+
+    filtered = dict(view)
+    filtered.update({
+        "groups": groups,
+        "total": len(all_matches),
+        "selling": len(selling),
+        "leagues": len({match["league"] for match in all_matches}),
+        "days": len(groups),
+        "earliest": earliest,
+        "today": today,
+    })
+    return filtered
+
+
 def _save_cache(view):
     CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = CACHE_FILE.with_suffix(".tmp")
@@ -203,7 +229,7 @@ def _load_cache():
 def get_current_matches(force=False):
     now = time.time()
     if not force and _MEMORY["data"] and now - _MEMORY["ts"] < CACHE_TTL:
-        return _MEMORY["data"]
+        return _filter_today(_MEMORY["data"])
 
     try:
         view = _build_view(_fetch_groups())
@@ -213,12 +239,12 @@ def get_current_matches(force=False):
             _save_cache(view)
         except OSError:
             pass
-        return view
+        return _filter_today(view)
     except Exception as exc:
         cached = _MEMORY["data"] or _load_cache()
         if cached:
             stale = dict(cached)
             stale["stale"] = True
             stale["error"] = str(exc)
-            return stale
+            return _filter_today(stale)
         raise
