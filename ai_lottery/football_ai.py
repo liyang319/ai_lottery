@@ -294,6 +294,18 @@ _UPSET_LABELS = {
 }
 
 
+def _upset_stars(prob):
+    if prob >= 35:
+        return 5
+    if prob >= 30:
+        return 4
+    if prob >= 25:
+        return 3
+    if prob >= 20:
+        return 2
+    return 1
+
+
 def _build_upset(raw, had, hhad):
     markets = [("胜平负", had), ("让球胜平负", hhad)]
 
@@ -319,6 +331,7 @@ def _build_upset(raw, had, hhad):
                 "market": market,
                 "label": label,
                 "prob": probs[label],
+                "stars": _upset_stars(probs[label]),
                 "reason": reason or "模型给出的冷门候选",
             }
 
@@ -337,6 +350,7 @@ def _build_upset(raw, had, hhad):
             "market": best[0],
             "label": best[1],
             "prob": best[2],
+            "stars": _upset_stars(best[2]),
             "reason": "非首选结果中概率相对较高，需防范",
         }
     return None
@@ -427,6 +441,8 @@ def predict_match(match, history, api_key, force=False):
         result = dict(cached[1])
         if "upset" not in result:
             result["upset"] = _build_upset(None, result.get("had") or {}, result.get("hhad") or {})
+        elif isinstance(result.get("upset"), dict) and "stars" not in result["upset"]:
+            result["upset"]["stars"] = _upset_stars(result["upset"].get("prob") or 0)
         return {**result, "cached": True}
 
     prompt = _prompt(match, history)

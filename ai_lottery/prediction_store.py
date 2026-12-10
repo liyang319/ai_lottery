@@ -20,6 +20,18 @@ CRS_SCORES = {
 }
 
 
+def _upset_stars(prob):
+    if prob >= 35:
+        return 5
+    if prob >= 30:
+        return 4
+    if prob >= 25:
+        return 3
+    if prob >= 20:
+        return 2
+    return 1
+
+
 def _connect():
     DB_FILE.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(DB_FILE, timeout=15)
@@ -221,6 +233,7 @@ def evaluate(row):
 
     upset = _load_json(row["upset_json"], {})
     if isinstance(upset, dict) and upset.get("label"):
+        upset["stars"] = int(upset.get("stars") or _upset_stars(upset.get("prob") or 0))
         actual_upset = None
         if result:
             if upset.get("market") == "让球胜平负":

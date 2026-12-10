@@ -1477,6 +1477,12 @@ body.modal-open { overflow: hidden; }
   line-height: 1.6;
 }
 
+.upset-stars {
+  color: #d97706;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
 .history-date-input {
   padding: 8px 12px;
   border: 1px solid var(--border);

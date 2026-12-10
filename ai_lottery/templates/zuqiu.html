@@ -487,8 +487,10 @@
     const upset = card.querySelector('.ai-upset');
     if (upset) {
       if (data.upset && data.upset.label) {
+        const stars = Math.max(1, Math.min(5, Number(data.upset.stars) || 1));
+        const starText = '★'.repeat(stars) + '☆'.repeat(5 - stars);
         upset.hidden = false;
-        upset.textContent = `冷门提示：${data.upset.market} · ${data.upset.label} ${data.upset.prob}% — ${data.upset.reason || ''}`;
+        upset.textContent = `冷门提示：${data.upset.market} · ${data.upset.label} ${data.upset.prob}% — ${data.upset.reason || ''} ｜ 冷门指数 ${starText}`;
       } else {
         upset.hidden = true;
         upset.textContent = '';
@@ -603,7 +605,9 @@
         const upset = item.upset;
         const hitText = upset.hit === true ? '命中' : upset.hit === false ? '未中' : '待开奖';
         const hitClass = upset.hit === true ? 'yes' : upset.hit === false ? 'no' : 'none';
-        upsetHtml = `<p class="pred-history-upset"><b>冷门提示：</b>${esc(upset.market)} · ${esc(upset.label)} ${upset.prob}% — ${esc(upset.reason || '')} <span class="pred-hit ${hitClass}">${hitText}</span></p>`;
+        const stars = Math.max(1, Math.min(5, Number(upset.stars) || 1));
+        const starText = '★'.repeat(stars) + '☆'.repeat(5 - stars);
+        upsetHtml = `<p class="pred-history-upset"><b>冷门提示：</b>${esc(upset.market)} · ${esc(upset.label)} ${upset.prob}% — ${esc(upset.reason || '')} ｜ 冷门指数 <span class="upset-stars">${starText}</span> <span class="pred-hit ${hitClass}">${hitText}</span></p>`;
       }
       return `<article class="pred-history-card">
         <div class="pred-history-head">
