@@ -141,6 +141,8 @@
         <div class="match-actions">
           <button class="history-btn" type="button"
                   data-num="{{ m.num }}"
+                  data-league="{{ m.league }}"
+                  data-date="{{ m.date }}"
                   data-home="{{ m.home }}"
                   data-away="{{ m.away }}">历史数据</button>
           <span class="status-tag {{ 'on' if m.selling else 'off' }}">{{ m.status_text }}</span>
@@ -344,7 +346,9 @@
       body.innerHTML = '<div class="history-loading">正在获取历史数据…</div>';
       openModal();
       const url = '/zuqiu/history?home=' + encodeURIComponent(button.dataset.home)
-        + '&away=' + encodeURIComponent(button.dataset.away);
+        + '&away=' + encodeURIComponent(button.dataset.away)
+        + '&league=' + encodeURIComponent(button.dataset.league || '')
+        + '&date=' + encodeURIComponent(button.dataset.date || '');
       fetch(url)
         .then(async response => {
           const data = await response.json();
@@ -578,6 +582,17 @@
     return '<span class="pred-hit none">—</span>';
   }
 
+  function predictedHtml(m) {
+    const options = Array.isArray(m.options) ? m.options : [];
+    if (!options.length) return esc(m.predicted);
+    const parts = options.map(option => {
+      const hitOption = m.hit === true && option.label === m.actual;
+      const cls = hitOption ? 'pred-option hit-option' : 'pred-option';
+      return `<span class="${cls}">${esc(option.label)} ${esc(option.prob)}%</span>`;
+    }).join(' / ');
+    return parts + (m.top ? `（首选 ${esc(m.top)}）` : '');
+  }
+
   function render(data) {
     const items = data.items || [];
     if (!items.length) {
@@ -588,11 +603,11 @@
     statusEl.textContent = `共 ${items.length} 场`;
     resultsEl.innerHTML = items.map(item => {
       const rows = (item.markets || []).map(m => {
-        const predicted = m.top ? `${m.predicted}（首选 ${m.top}）` : m.predicted;
+        const actualClass = m.hit === true ? ' class="actual hit-actual"' : ' class="actual"';
         return `<tr>
           <td>${esc(m.name)}</td>
-          <td>${esc(predicted)}</td>
-          <td>${esc(m.actual)}</td>
+          <td>${predictedHtml(m)}</td>
+          <td${actualClass}>${esc(m.actual)}</td>
           <td>${hitBadge(m.hit)}</td>
         </tr>`;
       }).join('');

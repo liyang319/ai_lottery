@@ -154,8 +154,15 @@ def _crs_label(gf, ga):
     return "胜其他" if gf > ga else "平其他" if gf == ga else "负其他"
 
 
-def _market(name, predicted, actual, hit, top=None):
-    return {"name": name, "predicted": predicted, "actual": actual or "—", "hit": hit, "top": top}
+def _market(name, predicted, actual, hit, top=None, options=None):
+    return {
+        "name": name,
+        "predicted": predicted,
+        "actual": actual or "—",
+        "hit": hit,
+        "top": top,
+        "options": options or [],
+    }
 
 
 def evaluate(row):
@@ -186,7 +193,10 @@ def evaluate(row):
     if had and sum(had.values()) > 0:
         top = _top_label(had)
         actual = _outcome(gf, ga) if result else None
-        markets.append(_market("胜平负", _prob_text(had), actual, (top == actual) if actual else None, top))
+        markets.append(_market(
+            "胜平负", _prob_text(had), actual, (top == actual) if actual else None, top,
+            [{"label": label, "prob": had[label]} for label in ("胜", "平", "负") if label in had],
+        ))
     else:
         markets.append(_market("胜平负", "未开售", "—", None))
 
@@ -198,7 +208,10 @@ def evaluate(row):
     if hhad and sum(hhad.values()) > 0:
         top = _top_label(hhad)
         actual = _outcome(gf + line, ga) if result else None
-        markets.append(_market(f"让球({line_text})", _prob_text(hhad), actual, (top == actual) if actual else None, top))
+        markets.append(_market(
+            f"让球({line_text})", _prob_text(hhad), actual, (top == actual) if actual else None, top,
+            [{"label": label, "prob": hhad[label]} for label in ("胜", "平", "负") if label in hhad],
+        ))
     else:
         markets.append(_market("让球胜平负", "未开售", "—", None))
 
@@ -208,7 +221,7 @@ def evaluate(row):
         actual = None
         if result and ht_home is not None and ht_away is not None:
             actual = _outcome(ht_home, ht_away) + _outcome(gf, ga)
-        markets.append(_market("半全场", predicted, actual, (actual in labels) if actual else None))
+        markets.append(_market("半全场", predicted, actual, (actual in labels) if actual else None, options=hafu))
     else:
         markets.append(_market("半全场", "无预测", "—", None))
 
@@ -219,7 +232,7 @@ def evaluate(row):
         if result:
             total = gf + ga
             actual = str(total) if total < 7 else "7+"
-        markets.append(_market("总进球", predicted, actual, (actual in labels) if actual else None))
+        markets.append(_market("总进球", predicted, actual, (actual in labels) if actual else None, options=ttg))
     else:
         markets.append(_market("总进球", "无预测", "—", None))
 
@@ -227,7 +240,7 @@ def evaluate(row):
         predicted = _list_text(crs)
         labels = [item["label"] for item in crs]
         actual = _crs_label(gf, ga) if result else None
-        markets.append(_market("比分", predicted, actual, (actual in labels) if actual else None))
+        markets.append(_market("比分", predicted, actual, (actual in labels) if actual else None, options=crs))
     else:
         markets.append(_market("比分", "无预测", "—", None))
 

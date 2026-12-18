@@ -46,8 +46,10 @@ def history():
     away = (request.args.get("away") or "").strip()
     if not home or not away or len(home) > 40 or len(away) > 40:
         return jsonify({"error": "参数错误"}), 400
+    league = (request.args.get("league") or "").strip()[:30] or None
+    match_date = (request.args.get("date") or "").strip()[:10] or None
     try:
-        return jsonify(build_history(home, away))
+        return jsonify(build_history(home, away, league, match_date))
     except Exception as exc:
         return jsonify({"error": f"获取历史数据失败：{exc}"}), 500
 
@@ -84,7 +86,7 @@ def ai_predict():
     )
     if not match:
         return jsonify({"error": "未找到该场比赛，请刷新页面后重试"}), 404
-    history = build_history(match["home"], match["away"])
+    history = build_history(match["home"], match["away"], match["league"], match["date"])
     try:
         result = football_ai.predict_match(match, history, api_key, force=force)
     except Exception as exc:

@@ -26,10 +26,10 @@ LEAGUE_LABELS = {
     "E0": "英超", "SP1": "西甲", "I1": "意甲", "D1": "德甲", "F1": "法甲",
     "N1": "荷甲", "P1": "葡超", "B1": "比甲", "T1": "土超", "G1": "希腊超",
     "SC0": "苏超", "AUT": "奥甲", "NOR": "挪超", "CZ1": "捷甲", "AZ1": "阿塞拜疆超",
-    "E1": "英冠", "BRA": "巴甲", "MEX": "墨超", "POL": "波甲",
+    "E1": "英冠", "BRA": "巴甲", "MEX": "墨超", "POL": "波甲", "JPN": "日职",
 }
 DOMESTIC_LEAGUE_LABELS = set(LEAGUE_LABELS.values())
-EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超", "BRA": "巴甲", "MEX": "墨超", "POL": "波甲"}
+EXTRA_FD_CODES = {"AUT": "奥甲", "NOR": "挪超", "BRA": "巴甲", "MEX": "墨超", "POL": "波甲", "JPN": "日职"}
 CZ_URL = "https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2026-27_cz1.txt"
 SOCCERWAY_PAGES = {
     "AZ1": ("https://www.soccerway.com/azerbaijan/premier-league/", "阿塞拜疆超"),
@@ -37,6 +37,10 @@ SOCCERWAY_PAGES = {
     "EL": ("https://www.soccerway.com/europe/europa-league/", "欧罗巴"),
     "UECL": ("https://www.soccerway.com/europe/conference-league/", "欧协联"),
     "FIC": ("https://www.soccerway.com/world/fifa-intercontinental-cup/", "洲际杯"),
+    "J1": ("https://www.soccerway.com/japan/j1-league/", "日职"),
+    "ENGLC": ("https://www.soccerway.com/england/efl-cup/", "英联赛杯"),
+    "COPPA": ("https://www.soccerway.com/italy/coppa-italia/", "意大利杯"),
+    "KNVB": ("https://www.soccerway.com/netherlands/knvb-beker/", "荷兰杯"),
 }
 SOCCERWAY_TTL = 6 * 3600
 H2H_URL = "https://global.flashscore.ninja/2020/x/feed/df_hh_1_{event_id}"
@@ -68,6 +72,14 @@ COMPETITION_CN = {
     "FA Cup": "足总杯",
     "Coppa Italia": "意大利杯",
     "DFB Pokal": "德国杯",
+    "J1 League": "日职",
+    "J.League Cup": "日联杯",
+    "Emperors Cup": "天皇杯",
+    "League Cup": "英联赛杯",
+    "EFL Cup": "英联赛杯",
+    "Carabao Cup": "英联赛杯",
+    "KNVB Beker": "荷兰杯",
+    "KNVB Cup": "荷兰杯",
 }
 AZ_TEAM_CN = {
     "Sabah FC": "萨巴赫",
@@ -112,6 +124,7 @@ TEAMS = {
     "亚特兰大": {"league": "I1", "csv": ["Atalanta"], "cl": ["Atalanta"]},
     "拉齐奥": {"league": "I1", "csv": ["Lazio"], "cl": ["Lazio"]},
     "科莫": {"league": "I1", "csv": ["Como"], "cl": ["Como"]},
+    "佛罗伦萨": {"league": "I1", "csv": ["Fiorentina"], "cl": ["Fiorentina"]},
     # 德甲
     "拜仁": {"league": "D1", "csv": ["Bayern Munich"], "cl": ["Bayern"]},
     "莱红牛": {"league": "D1", "csv": ["RB Leipzig"], "cl": ["Leipzig"]},
@@ -155,6 +168,21 @@ TEAMS = {
     "博德闪耀": {"league": "NOR", "csv": ["Bodo/Glimt"], "cl": ["Bodø", "Bodo"]},
     "LASK林茨": {"league": "AUT", "csv": ["LASK"], "cl": ["LASK"]},
     "斯拉维亚": {"league": "CZ1", "csv": ["Slavia Praha"], "cl": ["Slavia"]},
+    # 日职
+    "大阪钢巴": {"league": "JPN", "csv": ["Gamba Osaka"], "cl": ["Gamba Osaka"]},
+    "柏太阳神": {"league": "JPN", "csv": ["Kashiwa Reysol"], "cl": ["Kashiwa Reysol"]},
+    "鹿岛鹿角": {"league": "JPN", "csv": ["Kashima Antlers"], "cl": ["Kashima Antlers"]},
+    "町田泽维": {"league": "JPN", "csv": ["Machida"], "cl": ["Machida"]},
+    "川崎前锋": {"league": "JPN", "csv": ["Kawasaki Frontale"], "cl": ["Kawasaki Frontale"]},
+    "横滨水手": {"league": "JPN", "csv": ["Yokohama F. Marinos"], "cl": ["Yokohama F. Marinos"]},
+    "浦和红钻": {"league": "JPN", "csv": ["Urawa Reds"], "cl": ["Urawa Reds"]},
+    "神户胜利船": {"league": "JPN", "csv": ["Vissel Kobe"], "cl": ["Vissel Kobe"]},
+    "名古屋鲸": {"league": "JPN", "csv": ["Nagoya Grampus"], "cl": ["Nagoya Grampus"]},
+    "广岛三箭": {"league": "JPN", "csv": ["Sanfrecce Hiroshima"], "cl": ["Sanfrecce Hiroshima"]},
+    "东京FC": {"league": "JPN", "csv": ["FC Tokyo"], "cl": ["FC Tokyo"]},
+    "大阪樱花": {"league": "JPN", "csv": ["Cerezo Osaka"], "cl": ["Cerezo Osaka"]},
+    "清水鼓动": {"league": "JPN", "csv": ["Shimizu S-Pulse"], "cl": ["Shimizu S-Pulse"]},
+    "福冈黄蜂": {"league": "JPN", "csv": ["Avispa Fukuoka"], "cl": ["Avispa Fukuoka"]},
     # 英冠
     "林肯城": {"league": "E1", "csv": ["Lincoln"], "cl": ["Lincoln"]},
     "斯托克城": {"league": "E1", "csv": ["Stoke"], "cl": ["Stoke"]},
@@ -178,6 +206,21 @@ TEAMS = {
     "弗赖堡": {"league": "D1", "csv": ["Freiburg"], "cl": ["Freiburg"]},
     "帕纳辛纳": {"league": "G1", "csv": ["Panathinaikos"], "cl": ["Panathinaikos"]},
     "圣图尔登": {"league": "B1", "csv": ["St Truiden"], "cl": ["Sint-Truiden", "St Truiden", "St. Truiden"]},
+    "马姆洛迪": {"league": None, "csv": [], "cl": ["Mamelodi Sundowns", "Mamelodi", "Sundowns"]},
+    "维迪斯": {"league": None, "csv": [], "cl": ["Vitesse"]},
+    "贝红星": {"league": None, "csv": [], "cl": ["Crvena zvezda", "Crvena Zvezda", "Red Star Belgrade"]},
+    "特拉布宗": {"league": "T1", "csv": ["Trabzonspor"], "cl": ["Trabzonspor"]},
+    "特温特": {"league": "N1", "csv": ["Twente"], "cl": ["Twente"]},
+    "阿拉木图": {"league": None, "csv": [], "cl": ["Kairat Almaty", "Kairat"]},
+    "中日德兰": {"league": None, "csv": [], "cl": ["Midtjylland"]},
+    "斯海杜克": {"league": None, "csv": [], "cl": ["Hajduk Split"]},
+    "米亚尔比": {"league": None, "csv": [], "cl": ["Mjallby", "Mjällby"]},
+    "北西兰": {"league": None, "csv": [], "cl": ["Nordsjaelland", "Nordsjælland"]},
+    "库奥皮奥": {"league": None, "csv": [], "cl": ["KuPS"]},
+    "红色小鬼": {"league": None, "csv": [], "cl": ["Lincoln Red Imps"]},
+    "根特": {"league": "B1", "csv": ["Gent"], "cl": ["Gent", "KAA Gent"]},
+    "布兰": {"league": "NOR", "csv": ["Brann"], "cl": ["Brann"]},
+    "赫塔费": {"league": "SP1", "csv": ["Getafe"], "cl": ["Getafe"]},
     # 数据源未覆盖联赛（仅保留欧冠交锋关键字）
     "萨巴赫": {"league": "AZ1", "csv": ["Sabah FC"], "cl": ["Sabah"]},
 }
@@ -425,7 +468,7 @@ def _matches_keywords(name, keywords):
     return any(keyword.lower() in lowered for keyword in keywords)
 
 
-def _flashscore_h2h(home_name, away_name):
+def _flashscore_h2h(home_name, away_name, league=None, match_date=None):
     home_spec = TEAMS.get(home_name)
     away_spec = TEAMS.get(away_name)
     if not home_spec or not away_spec:
@@ -433,17 +476,40 @@ def _flashscore_h2h(home_name, away_name):
     home_kw = [keyword.lower() for keyword in home_spec["cl"]]
     away_kw = [keyword.lower() for keyword in away_spec["cl"]]
 
+    league_sources = {
+        "欧冠": ("CL",),
+        "欧罗巴": ("EL",),
+        "欧协联": ("UECL",),
+        "洲际杯": ("FIC",),
+        "杯赛": ("FIC", "CL", "EL", "UECL"),
+        "英联赛杯": ("ENGLC",),
+        "日职": ("J1",),
+        "意大利杯": ("COPPA",),
+        "荷兰杯": ("KNVB",),
+        "阿塞拜疆超": ("AZ1",),
+    }
+    keys = league_sources.get(league, tuple(SOCCERWAY_PAGES.keys()))
+
     try:
-        candidates = []
-        for item in _soccerway_records("CL"):
-            direct = _matches_keywords(item["home"], home_kw) and _matches_keywords(item["away"], away_kw)
-            reverse = _matches_keywords(item["home"], away_kw) and _matches_keywords(item["away"], home_kw)
-            if direct or reverse:
-                candidates.append(item)
+        candidates = {}
+        for key in keys:
+            try:
+                records = _soccerway_records(key)
+            except Exception:
+                continue
+            for item in records:
+                direct = _matches_keywords(item["home"], home_kw) and _matches_keywords(item["away"], away_kw)
+                reverse = _matches_keywords(item["home"], away_kw) and _matches_keywords(item["away"], home_kw)
+                if direct or reverse:
+                    candidates[item["id"]] = item
         if not candidates:
             return []
-        candidates.sort(key=lambda item: item["date"], reverse=True)
-        event_id = candidates[0]["id"]
+        try:
+            target = datetime.strptime(match_date, "%Y-%m-%d").date() if match_date else datetime.now().date()
+        except (TypeError, ValueError):
+            target = datetime.now().date()
+        ordered = sorted(candidates.values(), key=lambda item: abs((item["date"] - target).days))
+        event_id = ordered[0]["id"]
         text = _download(
             H2H_URL.format(event_id=event_id),
             CSV_DIR.parent / "football_h2h" / f"{event_id}.txt",
@@ -574,6 +640,11 @@ def find_result(home_name, away_name, match_date, league=None):
         "欧协联": ("UECL",),
         "洲际杯": ("FIC", "CL", "EL"),
         "杯赛": ("FIC", "CL", "EL", "UECL"),
+        "英联赛杯": ("ENGLC",),
+        "英格兰联赛杯": ("ENGLC",),
+        "日职": ("J1",),
+        "意大利杯": ("COPPA",),
+        "荷兰杯": ("KNVB",),
         "阿塞拜疆超": ("AZ1",),
     }
     keys = league_keys.get(league, ("CL", "EL", "FIC", "AZ1"))
@@ -864,12 +935,12 @@ def _cn_for_cl_name(name):
     return name
 
 
-def _cl_h2h(home_name, away_name):
+def _cl_h2h(home_name, away_name, league=None, match_date=None):
     home_spec = TEAMS.get(home_name)
     away_spec = TEAMS.get(away_name)
     if not home_spec or not away_spec:
         return []
-    flash = _flashscore_h2h(home_name, away_name)
+    flash = _flashscore_h2h(home_name, away_name, league, match_date)
     if flash:
         return flash[:20]
     home_keywords = [word.lower() for word in home_spec["cl"]]
@@ -919,7 +990,7 @@ def _cl_h2h(home_name, away_name):
     return result[:15]
 
 
-def build_history(home_name, away_name):
+def build_history(home_name, away_name, league=None, match_date=None):
     key = (home_name, away_name)
     cached = _HISTORY_CACHE.get(key)
     if cached and time.time() - cached[0] < HISTORY_TTL:
@@ -935,8 +1006,8 @@ def build_history(home_name, away_name):
         notes.append(f"{away_name} 暂无联赛数据（数据源未覆盖该球队或联赛）")
         away_form = {"name": away_name, "league": None, "rank_label": None, "form": [], "goals_for": 0, "goals_against": 0, "summary": "暂无数据"}
 
-    h2h = _cl_h2h(home_name, away_name)
-    notes.append("交锋数据来自 Soccerway/Flashscore（含友谊赛等全部赛事）及欧冠历史数据；近期战绩来自国内联赛当前赛季及本赛季欧冠。")
+    h2h = _cl_h2h(home_name, away_name, league, match_date)
+    notes.append("交锋数据来自 Soccerway/Flashscore（含友谊赛等全部赛事）及历史比赛数据；近期战绩来自各队国内联赛及部分杯赛/欧战赛事。")
     if not h2h:
         notes.append("两队暂无历史交锋记录。")
 

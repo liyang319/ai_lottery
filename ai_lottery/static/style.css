@@ -1532,7 +1532,22 @@ body.modal-open { overflow: hidden; }
 }
 
 .pred-history-hits {
-  color: #b91c1c;
+  color: #15803d;
+  font-weight: 700;
+}
+
+.pred-option.hit-option {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.pred-history-table td.actual.hit-actual {
+  color: #15803d;
   font-weight: 700;
 }
 
@@ -1568,7 +1583,7 @@ body.modal-open { overflow: hidden; }
   white-space: nowrap;
 }
 
-.pred-hit.yes { background: #dcfce7; color: #15803d; }
+.pred-hit.yes { background: #16a34a; color: #ffffff; }
 .pred-hit.no { background: #fee2e2; color: #b91c1c; }
 .pred-hit.none { background: #f1f5f9; color: #94a3b8; }
 
